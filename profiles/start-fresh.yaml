@@ -1,0 +1,47 @@
+# @purpose Named sets of weights for "best places to start fresh": each ranks countries, US states, metro areas and
+#          cities on the criteria with data, from 0 (worst of those shown) to 100 (best).
+# @why     A profile is a starting point, never a verdict. The ranking is computed from the data and these weights,
+#          never picked by hand; a place without enough data is listed apart, not ranked. People change the weights
+#          in the explorer; a profile that many people would share belongs here.
+profiles:
+  - id: start-fresh
+    label: A fresh start
+    description: A balance of wellbeing, health, safety and cost, with nature and culture close behind.
+    levels: [country, region, metro, city]
+    weights: {wellbeing: 4, health: 4, safety: 4, cost: 3, quality: 3, environment: 3, connectivity: 3, nature: 2, culture: 2, economy: 2, taxes: 2, risk: 2, residency: 1}
+  - id: nature
+    label: Close to nature
+    description: Parks, protected land, coastline and clean air count most.
+    levels: [country, region, metro, city]
+    weights: {nature: 5, environment: 4, safety: 2, health: 2, risk: 2, cost: 2, culture: 1}
+  - id: culture
+    label: Culture and history
+    description: World Heritage and other culture count most, then safety and getting around.
+    levels: [country, region, metro, city]
+    weights: {culture: 5, safety: 3, wellbeing: 2, connectivity: 2, transport: 2, cost: 1}
+  - id: family
+    label: Raising a family
+    description: Safety and health care count most, then quality of life, wellbeing and clean air.
+    levels: [country, region, metro, city]
+    weights: {safety: 5, health: 5, quality: 4, wellbeing: 4, environment: 3, cost: 3, nature: 2, legal: 1}
+  - id: retiree
+    label: Retiring
+    description: Health care, safety, cost and tax count most.
+    levels: [country, region, metro, city]
+    weights: {health: 5, safety: 4, cost: 4, taxes: 4, environment: 3, wellbeing: 3, risk: 3, nature: 2}
+  - id: remote-worker
+    label: Working remotely
+    description: Fast internet and a visa for remote work count most, then cost and tax.
+    levels: [country, region, metro, city]
+    weights: {connectivity: 5, residency: 5, cost: 4, taxes: 3, safety: 3, nomad: 3, wellbeing: 2, transport: 2}
+  - id: founder
+    label: Starting a company
+    description: Company tax, fees and the rules for employing people count most, with income and connection.
+    lens: both
+    levels: [country, region, metro, city]
+    weights: {company-tax: 4, company-fees: 4, employing: 3, economy: 3, connectivity: 3, taxes: 3, legal: 3, safety: 2}
+  - id: budget
+    label: On a budget
+    description: Low prices count most, then safety and health care.
+    levels: [country, region, metro, city]
+    weights: {cost: 5, safety: 3, health: 2, connectivity: 2}

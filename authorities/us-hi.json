@@ -1,0 +1,49 @@
+{
+ "jurisdiction": {
+  "id": "us-hi",
+  "name": "Hawaii",
+  "level": "state",
+  "cc": "US",
+  "parent": "us",
+  "place": "US-HI",
+  "admin_name": "State",
+  "summary": "Hawaii: who handles what. Started with driver licensing; add more authorities with their sources."
+ },
+ "authorities": [
+  {
+   "id": "us-hi-honolulu-driver-licensing",
+   "name": "City of Honolulu",
+   "kind": "executive",
+   "level": "municipality",
+   "jurisdiction": "us-hi",
+   "website": "http://www.honolulu.gov/csd/dllicense.html",
+   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL). In Hawaii, driver licences are issued by the counties; FMCSA lists the City and County of Honolulu.",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-hi-honolulu-driver-licensing",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
+   "url": "http://www.honolulu.gov/csd/dllicense.html",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

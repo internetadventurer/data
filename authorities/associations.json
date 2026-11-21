@@ -1,0 +1,1219 @@
+{
+  "jurisdiction": {
+    "id": "intl",
+    "name": "International",
+    "level": "international",
+    "cc": null,
+    "summary": "Recognized international, US, Spanish and Catalan bodies for outdoor and adventure sports, and the regulators where law applies.",
+    "website": null
+  },
+  "levels": [],
+  "legal_framework": [
+    {
+      "title": "14 CFR Part 103 - Ultralight Vehicles (US)",
+      "kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-103",
+      "summary": "US federal rules for single-occupant recreational ultralights (paragliders, hang gliders, paramotors): no pilot certificate or registration; operating limits.",
+      "topics": [
+        "paragliding",
+        "hang_gliding"
+      ]
+    }
+  ],
+  "authorities": [
+    {
+      "id": "intl-fai",
+      "name": "Fédération Aéronautique Internationale (FAI)",
+      "local_name": "Fédération Aéronautique Internationale",
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.fai.org",
+      "summary": "World governing body for air sports and keeper of aviation records. Non-governmental, non-profit; over 100 member countries, each represented by its National Air Sport Control (NAC). Does not license pilots; represents air sports at ICAO.",
+      "contact": {
+        "phone": "+41 21 345 1070",
+        "address": "Maison du Sport International, Av. de Rhodanie 54, CH-1007 Lausanne, Switzerland",
+        "contact_url": "https://www.fai.org/contact"
+      },
+      "sources": [
+        {
+          "url": "https://fai.org/sites/default/files/about-fai_to-whom-it-may-concern_2020_secgen.pdf",
+          "title": "About FAI (Secretary General letter, 2020)"
+        },
+        {
+          "url": "https://old.fai.org/about-fai/structure",
+          "title": "FAI structure"
+        },
+        {
+          "url": "https://fai.org/office",
+          "title": "FAI Secretariat"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "intl-fai-civl",
+      "name": "FAI Hang Gliding and Paragliding Commission (CIVL)",
+      "local_name": null,
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": "intl-fai",
+      "wikidata": null,
+      "website": "https://www.fai.org/page/civl-news",
+      "summary": "FAI air sport commission for hang gliding and paragliding: international competitions, records, safety, and the IPPI pilot proficiency card.",
+      "sources": [
+        {
+          "url": "https://www.fai.org/page/civl-news",
+          "title": "FAI Hang Gliding and Paragliding Commission (CIVL)"
+        },
+        {
+          "url": "https://fai.org/node/21599",
+          "title": "IPPI Card: A New Scheme"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "intl-fai-isc",
+      "name": "FAI International Skydiving Commission (ISC, World Skydiving)",
+      "local_name": null,
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": "intl-fai",
+      "wikidata": null,
+      "website": "https://www.fai.org/page/about-fai-skydiving-commission",
+      "summary": "FAI air sport commission for parachuting and skydiving: international competitions (outdoor and indoor), records, judges and FAI certificates of proficiency.",
+      "sources": [
+        {
+          "url": "https://www.fai.org/page/about-fai-skydiving-commission",
+          "title": "About the FAI Skydiving Commission"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "intl-fai-ciam",
+      "name": "FAI Aeromodelling Commission (CIAM)",
+      "local_name": null,
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": "intl-fai",
+      "wikidata": null,
+      "website": "https://www.fai.org/page/drone-sports",
+      "summary": "FAI air sport commission for model aircraft and, since 2019, drone sport (class F9, FPV drone racing World Cup).",
+      "sources": [
+        {
+          "url": "https://www.fai.org/page/drone-sports",
+          "title": "FAI Drone Sports"
+        },
+        {
+          "url": "https://www.fai.org/page/ciam-code",
+          "title": "CIAM Sporting Code"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "intl-world-climbing",
+      "name": "World Climbing (formerly IFSC, International Federation of Sport Climbing)",
+      "local_name": null,
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.worldclimbing.com",
+      "summary": "International federation for competition climbing (boulder, lead, speed, para climbing). Founded 2007 as the IFSC; renamed World Climbing on 10 December 2025. Legal seat in Bern, headquarters in Turin.",
+      "contact": {
+        "phone": "+39 011 3853995",
+        "email": "office@worldclimbing.com",
+        "address": "Corso Tassoni 24, 10143 Torino, Italy (legal seat: Effingerstrasse 1, 3001 Bern, Switzerland)",
+        "hours": "Mon-Fri 09:00-17:00 CET",
+        "contact_url": "https://www.worldclimbing.com/contact/index"
+      },
+      "sources": [
+        {
+          "url": "https://www.worldclimbing.com/ifsc/index",
+          "title": "About World Climbing"
+        },
+        {
+          "url": "https://www.worldclimbing.com/contact/index",
+          "title": "World Climbing contact"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "intl-uiaa",
+      "name": "International Climbing and Mountaineering Federation (UIAA)",
+      "local_name": "Union Internationale des Associations d'Alpinisme",
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.theuiaa.org",
+      "summary": "International federation of national alpine and mountaineering associations. Sets climbing and mountaineering equipment standards (UIAA Safety Label), training standards, mountain medicine and mountain protection programmes.",
+      "contact": {
+        "email": "office@theuiaa.org",
+        "address": "c/o Schweizer Alpen-Club SAC, Monbijoustrasse 61, Postfach, CH-3000 Bern 14, Switzerland"
+      },
+      "digital": [
+        {
+          "name": "UIAA Safety Label database",
+          "kind": "database",
+          "url": "https://theuiaa.org/safety-label/",
+          "notes": "Search certified climbing equipment."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://theuiaa.org/safety-label/",
+          "title": "UIAA Safety Label"
+        },
+        {
+          "url": "https://www.theuiaa.org/?p=1277",
+          "title": "UIAA Safety Resources"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "intl-world-sailing",
+      "name": "World Sailing",
+      "local_name": null,
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.sailing.org",
+      "summary": "IOC-recognised international governing body for sailing. Writes the Racing Rules of Sailing and competition regulations, trains judges and umpires; its members are the national federations (Member National Authorities) and about 120 class associations.",
+      "contact": {
+        "email": "office@sailing.org",
+        "address": "4th Floor, 3 Shortlands, London W6 8DA, United Kingdom",
+        "contact_url": "https://www.sailing.org/inside-world-sailing/contact-us/"
+      },
+      "sources": [
+        {
+          "url": "https://www.sailing.org/inside-world-sailing/about-us/",
+          "title": "World Sailing: About us"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "intl-cmas",
+      "name": "World Underwater Federation (CMAS)",
+      "local_name": "Confédération Mondiale des Activités Subaquatiques",
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.cmas.org",
+      "summary": "International federation of underwater activities, founded 1959, with over 130 member federations. Sets diver training standards (one of the oldest diver training systems), runs underwater sports and scientific committees.",
+      "sources": [
+        {
+          "url": "https://archives.cmas.org/cmas/about",
+          "title": "CMAS: About"
+        },
+        {
+          "url": "https://www.cmas.org/faq%E2%80%99s.html",
+          "title": "CMAS FAQs"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "intl-padi",
+      "name": "PADI (Professional Association of Diving Instructors)",
+      "local_name": null,
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.padi.com",
+      "summary": "Private dive training agency founded in 1966, the largest diver certification agency: over 6,600 dive centres and resorts in 186 countries. Its recreational courses are certified as ISO-compliant (e.g. Open Water Diver = ISO 24801-2). A training agency, not a federation.",
+      "sources": [
+        {
+          "url": "https://blog.padi.com/what-is-padi/",
+          "title": "What is PADI?"
+        },
+        {
+          "url": "https://padi.com/about/padi-difference",
+          "title": "The PADI Difference"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "intl-isa",
+      "name": "International Surfing Association (ISA)",
+      "local_name": null,
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://isasurf.org",
+      "summary": "IOC-recognised world governing authority for surfing, founded 1964, based in La Jolla, California. 116 member national federations as of February 2024.",
+      "sources": [
+        {
+          "url": "https://isasurf.org/sup/2018/es/pre-event-day-3/",
+          "title": "About the International Surfing Association (event release)"
+        },
+        {
+          "url": "https://isasurf.org/isa-adds-new-members-on-three-continents-expanding-global-reach-of-surfing/",
+          "title": "ISA adds new members on three continents (13 Feb 2024)"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "intl-uci",
+      "name": "Union Cycliste Internationale (UCI)",
+      "local_name": null,
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.uci.org",
+      "summary": "International governing body for cycling: road, track, mountain bike, BMX, trials, cyclo-cross, indoor, para cycling and Cycling for All.",
+      "contact": {
+        "phone": "+41 24 468 58 11",
+        "address": "Allée Ferdi Kübler 12, 1860 Aigle, Switzerland"
+      },
+      "sources": [
+        {
+          "url": "https://uci.org/",
+          "title": "UCI website"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "intl-fis",
+      "name": "International Ski and Snowboard Federation (FIS)",
+      "local_name": "Fédération Internationale de Ski et de Snowboard",
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.fis-ski.com",
+      "summary": "International federation for alpine, cross-country, ski jumping, Nordic combined, freestyle, snowboard, para snow sports, telemark, grass and speed skiing. Founded 1924; 141 member national ski associations; over 39,000 licensed athletes.",
+      "contact": {
+        "phone": "+41 33 244 6161",
+        "email": "mail@fis-ski.com",
+        "address": "Marc Hodler House, Blochstrasse 2, 3653 Oberhofen am Thunersee, Switzerland",
+        "hours": "Reception 08:30-12:30 CET",
+        "contact_url": "https://www.fis-ski.com/contact"
+      },
+      "sources": [
+        {
+          "url": "https://www.fis-ski.com/en/inside-fis/about-fis/general/facts-figures",
+          "title": "FIS facts and figures"
+        },
+        {
+          "url": "https://www.fis-ski.com/contact",
+          "title": "FIS contact"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "intl-fia",
+      "name": "Fédération Internationale de l'Automobile (FIA)",
+      "local_name": null,
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.fia.com",
+      "summary": "Governing body for world motor sport and federation of mobility (motoring) clubs. Founded 1904; 246 member organisations in 149 countries; offices in Paris, Geneva, Valleiry and London.",
+      "sources": [
+        {
+          "url": "https://www.fia.com/organisation",
+          "title": "FIA organisation"
+        },
+        {
+          "url": "https://www.fia.com/members/country",
+          "title": "FIA members"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "intl-fim",
+      "name": "Fédération Internationale de Motocyclisme (FIM)",
+      "local_name": null,
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.fim-moto.com",
+      "summary": "IOC-recognised governing body for motorcycle sport; also works on road safety, touring and the environment. Founded 1904 in Paris, based in Mies, Switzerland; about 125 national federations (FMNs) in 6 continental unions.",
+      "contact": {
+        "contact_url": "https://www.fim-moto.com/en/contact-us"
+      },
+      "sources": [
+        {
+          "url": "https://www.fim-moto.com/en/fim/about",
+          "title": "About the FIM"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "intl-issf",
+      "name": "International Shooting Sport Federation (ISSF)",
+      "local_name": null,
+      "kind": "association",
+      "level": "international",
+      "jurisdiction": "intl",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.issf-sports.org",
+      "summary": "International federation for Olympic shooting sport (rifle, pistol, shotgun). Founded 1907, based in Munich since 1980.",
+      "contact": {
+        "phone": "+49 89 5443550",
+        "email": "office@issf-sports.org",
+        "address": "Widenmayerstrasse 16, 80538 München, Germany"
+      },
+      "sources": [
+        {
+          "url": "https://www.issf-sports.org/issf/organisation/headquarters",
+          "title": "ISSF headquarters"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "us-faa",
+      "name": "Federal Aviation Administration (FAA)",
+      "local_name": null,
+      "kind": "regulator",
+      "level": "national",
+      "jurisdiction": "us",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.faa.gov",
+      "summary": "US civil aviation regulator. Sets the rules for ultralight vehicles (14 CFR Part 103), which cover paragliders, hang gliders and paramotors flown solo for sport.",
+      "sources": [
+        {
+          "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-103",
+          "title": "14 CFR Part 103 - Ultralight Vehicles"
+        },
+        {
+          "url": "https://www.faa.gov/faq/do-i-need-pilot-license-certificate-fly-ultralights",
+          "title": "FAA: Do I need a pilot license to fly ultralights?"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "us-ushpa",
+      "name": "United States Hang Gliding and Paragliding Association (USHPA)",
+      "local_name": null,
+      "kind": "association",
+      "level": "national",
+      "jurisdiction": "us",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.ushpa.org",
+      "summary": "US national association for hang gliding, paragliding and speed flying. Runs the pilot rating system, certifies instructors and provides members' third-party liability insurance; represents pilots with the FAA.",
+      "contact": {
+        "address": "PO Box 1330, Colorado Springs, CO 80901",
+        "contact_url": "https://www.ushpa.org/contact"
+      },
+      "sources": [
+        {
+          "url": "https://www.ushpa.org/Public/PilotResources/ratings-and-skills.aspx",
+          "title": "USHPA ratings and skills"
+        },
+        {
+          "url": "https://www.ushpa.org/public/pilotresources/membership-levels.aspx",
+          "title": "USHPA membership levels and benefits"
+        },
+        {
+          "url": "https://www.ushpa.org/Public/pilotresources/international-pilot-information.aspx",
+          "title": "USHPA international pilot information"
+        },
+        {
+          "url": "https://www.ushpa.org/Public/LearnToFly/become-a-pilot.aspx",
+          "title": "USHPA: Become a pilot"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "us-uspa",
+      "name": "United States Parachute Association (USPA)",
+      "local_name": null,
+      "kind": "association",
+      "level": "national",
+      "jurisdiction": "us",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.uspa.org",
+      "summary": "Not-for-profit membership organisation for skydiving. Issues A-D skydiving licences (authorised by the NAA and FAI), instructor ratings, and the Basic Safety Requirements followed by its Group Member drop zones.",
+      "contact": {
+        "phone": "+1 540 604 9740",
+        "address": "5401 Southpoint Centre Blvd., Fredericksburg, VA 22407",
+        "hours": "Mon-Fri 09:00-17:00 Eastern"
+      },
+      "sources": [
+        {
+          "url": "https://www.uspa.org/sim/3-1",
+          "title": "USPA Skydiver's Information Manual, 3-1 Licenses"
+        },
+        {
+          "url": "https://www.uspa.org/FAQs",
+          "title": "USPA FAQs"
+        },
+        {
+          "url": "https://www.uspa.org/members/licenses/a-license-requirements-and-forms",
+          "title": "USPA A-License requirements"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "us-us-sailing",
+      "name": "US Sailing",
+      "local_name": null,
+      "kind": "association",
+      "level": "national",
+      "jurisdiction": "us",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://www.ussailing.org",
+      "summary": "US national governing body for sailing (USOPC sport). Publishes the US edition of the Racing Rules of Sailing with prescriptions, certifies race officials, trains sailing instructors, runs the Keelboat Certification System for schools and the Safety at Sea programme.",
+      "sources": [
+        {
+          "url": "https://www.ussailing.org/wp-content/uploads/2022/06/US-Sailing-Regulations-7.18.22.pdf",
+          "title": "US Sailing Regulations (2022)"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "us-usa-shooting",
+      "name": "USA Shooting",
+      "local_name": null,
+      "kind": "association",
+      "level": "national",
+      "jurisdiction": "us",
+      "parent": null,
+      "wikidata": null,
+      "website": "http://www.usashooting.org",
+      "summary": "US member federation of the ISSF for Olympic shooting sport.",
+      "contact": {
+        "phone": "+1 719 866 4670",
+        "address": "1 Olympic Plaza, Colorado Springs, CO 80909"
+      },
+      "sources": [
+        {
+          "url": "https://www.issf-sports.org/issf/organisation/member-federations",
+          "title": "ISSF member federations"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "us-accus",
+      "name": "Automobile Competition Committee for the United States FIA Inc. (ACCUS)",
+      "local_name": null,
+      "kind": "association",
+      "level": "national",
+      "jurisdiction": "us",
+      "parent": null,
+      "wikidata": null,
+      "website": null,
+      "summary": "The FIA sport member (national sporting authority) for the United States.",
+      "contact": {
+        "address": "825 Ballough Road, Suite 200-C, Daytona Beach, Florida"
+      },
+      "sources": [
+        {
+          "url": "https://www.fia.com/members/country",
+          "title": "FIA members"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "es-rfedeto",
+      "name": "Real Federación Española de Tiro Olímpico (RFEDETO)",
+      "local_name": "Real Federación Española de Tiro Olímpico",
+      "kind": "association",
+      "level": "national",
+      "jurisdiction": "es",
+      "parent": null,
+      "wikidata": null,
+      "website": "http://www.tirolimpico.org",
+      "summary": "Spanish national federation for Olympic shooting sport; Spain's ISSF member.",
+      "contact": {
+        "phone": "+34 91 506 2830",
+        "email": "federacion@tirolimpico.org",
+        "address": "C/ Tinamus 20 bajo D (acceso por Benito Prieto), 28019 Madrid"
+      },
+      "sources": [
+        {
+          "url": "https://www.issf-sports.org/issf/organisation/member-federations",
+          "title": "ISSF member federations"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "es-rfeda",
+      "name": "Real Federación Española de Automovilismo (RFEDA)",
+      "local_name": "Real Federación Española de Automovilismo",
+      "kind": "association",
+      "level": "national",
+      "jurisdiction": "es",
+      "parent": null,
+      "wikidata": null,
+      "website": null,
+      "summary": "Spanish national federation for motor sport; Spain's FIA sport member.",
+      "sources": [
+        {
+          "url": "https://www.fia.com/members/country",
+          "title": "FIA members"
+        }
+      ],
+      "checked": "2026-11-19"
+    }
+  ],
+  "responsibilities": [
+    {
+      "authority": "intl-fai-civl",
+      "topic": "paragliding",
+      "audience": [
+        "person"
+      ],
+      "what": "Sets the IPPI card, the international reference for hang gliding and paragliding pilot proficiency (ParaPro/DeltaPro stages).",
+      "how": "Ask your national federation or association; FAI does not accept individual applications. The card is valid only with a current national licence or rating and includes no insurance.",
+      "url": "https://www.fai.org/page/order-ippi-cards",
+      "fees": "Paid by the issuing association: CHF 2-3 per card (by quantity) or CHF 0.20 per pilot per year (minimum CHF 50); the association may add its own fee.",
+      "sources": [
+        {
+          "url": "https://fai.org/node/21599",
+          "title": "IPPI Card: A New Scheme"
+        },
+        {
+          "url": "https://www.fai.org/page/order-ippi-cards",
+          "title": "Order IPPI Cards"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-fai-civl",
+      "topic": "hang_gliding",
+      "audience": [
+        "person"
+      ],
+      "what": "Sets the IPPI card for hang glider pilots (DeltaPro stages) and runs international hang gliding competitions and records.",
+      "how": "Get the card through your national association; carry it with your national rating when flying abroad.",
+      "url": "https://www.fai.org/page/order-ippi-cards",
+      "sources": [
+        {
+          "url": "https://fai.org/node/21599",
+          "title": "IPPI Card: A New Scheme"
+        },
+        {
+          "url": "https://www.fai.org/page/order-ippi-cards",
+          "title": "Order IPPI Cards"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-fai-isc",
+      "topic": "skydiving",
+      "audience": [
+        "person"
+      ],
+      "what": "Runs international skydiving competitions and records; national bodies issue FAI-recognised certificates of proficiency.",
+      "how": "Licences come from your national body (in the US, USPA); FAI competitions are entered through your national federation.",
+      "url": "https://www.fai.org/page/about-fai-skydiving-commission",
+      "sources": [
+        {
+          "url": "https://www.fai.org/page/about-fai-skydiving-commission",
+          "title": "About the FAI Skydiving Commission"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-fai-ciam",
+      "topic": "drone",
+      "audience": [
+        "person",
+        "company"
+      ],
+      "what": "Sets the FAI sporting code for model aircraft and drone sport (F9, FPV drone racing) and sanctions World Cup events.",
+      "how": "Compete through your national aeromodelling federation or club; drone flying rules themselves come from the national aviation authority.",
+      "url": "https://www.fai.org/page/drone-sports",
+      "sources": [
+        {
+          "url": "https://www.fai.org/page/drone-sports",
+          "title": "FAI Drone Sports"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-world-climbing",
+      "topic": "climbing",
+      "audience": [
+        "person",
+        "company"
+      ],
+      "what": "Sets competition rules, licenses international events, trains officials and applies anti-doping rules for competition climbing.",
+      "how": "Climbers enter international competitions through their national federation.",
+      "url": "https://www.worldclimbing.com/ifsc/index",
+      "sources": [
+        {
+          "url": "https://www.worldclimbing.com/ifsc/index",
+          "title": "About World Climbing"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-uiaa",
+      "topic": "mountaineering",
+      "audience": [
+        "person",
+        "company"
+      ],
+      "what": "Sets international safety standards for climbing and mountaineering equipment (UIAA Safety Label) and training standards for member associations.",
+      "how": "Check that gear carries the UIAA Safety Label; join a UIAA member association (your national alpine club or federation) for training and insurance.",
+      "url": "https://theuiaa.org/safety-label/",
+      "sources": [
+        {
+          "url": "https://theuiaa.org/safety-label/",
+          "title": "UIAA Safety Label"
+        },
+        {
+          "url": "https://www.theuiaa.org/?p=1277",
+          "title": "UIAA Safety Resources"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-uiaa",
+      "topic": "climbing",
+      "audience": [
+        "company"
+      ],
+      "what": "Accredits climbing equipment through the UIAA Safety Label, tested by accredited independent labs; over 2,500 labels to more than 130 manufacturers.",
+      "how": "Manufacturers apply to the UIAA for a Safety Label.",
+      "url": "https://theuiaa.org/safety-label/",
+      "sources": [
+        {
+          "url": "https://theuiaa.org/safety-label/",
+          "title": "UIAA Safety Label"
+        },
+        {
+          "url": "https://www.theuiaa.org/?p=1277",
+          "title": "UIAA Safety Resources"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-world-sailing",
+      "topic": "sailing",
+      "audience": [
+        "person",
+        "company"
+      ],
+      "what": "Writes the Racing Rules of Sailing and competition regulations and certifies international judges and umpires.",
+      "how": "Race under your national federation, World Sailing's Member National Authority.",
+      "url": "https://www.sailing.org/inside-world-sailing/about-us/",
+      "sources": [
+        {
+          "url": "https://www.sailing.org/inside-world-sailing/about-us/",
+          "title": "World Sailing: About us"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-cmas",
+      "topic": "diving",
+      "audience": [
+        "person",
+        "company"
+      ],
+      "what": "Sets CMAS diver training standards (through its Technical Committee) and runs international underwater sports.",
+      "how": "Train at a CMAS diving school or a club affiliated with your national CMAS federation.",
+      "url": "https://www.cmas.org/faq%E2%80%99s.html",
+      "sources": [
+        {
+          "url": "https://archives.cmas.org/cmas/about",
+          "title": "CMAS: About"
+        },
+        {
+          "url": "https://www.cmas.org/faq%E2%80%99s.html",
+          "title": "CMAS FAQs"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-padi",
+      "topic": "diving",
+      "audience": [
+        "person",
+        "company"
+      ],
+      "what": "Certifies recreational divers (from Open Water Diver) and dive professionals through PADI dive centres and instructors; courses certified as ISO-compliant.",
+      "how": "Take a course at a PADI dive centre or resort; certification cards are accepted by dive operators worldwide. PADI certification is private, not a government licence.",
+      "url": "https://padi.com/about/padi-difference",
+      "sources": [
+        {
+          "url": "https://blog.padi.com/what-is-padi/",
+          "title": "What is PADI?"
+        },
+        {
+          "url": "https://padi.com/about/padi-difference",
+          "title": "The PADI Difference"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-isa",
+      "topic": "surfing",
+      "audience": [
+        "person"
+      ],
+      "what": "World governing authority for competitive surfing; runs world championships through its member national federations.",
+      "how": "Compete internationally through your national surfing federation.",
+      "url": "https://isasurf.org",
+      "sources": [
+        {
+          "url": "https://isasurf.org/sup/2018/es/pre-event-day-3/",
+          "title": "About the International Surfing Association (event release)"
+        },
+        {
+          "url": "https://isasurf.org/isa-adds-new-members-on-three-continents-expanding-global-reach-of-surfing/",
+          "title": "ISA adds new members on three continents (13 Feb 2024)"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-uci",
+      "topic": "cycling",
+      "audience": [
+        "person",
+        "company"
+      ],
+      "what": "Sets rules for international cycling competition in all disciplines and recognises national federations.",
+      "how": "Compete through your national cycling federation, a UCI member.",
+      "url": "https://uci.org/",
+      "sources": [
+        {
+          "url": "https://uci.org/",
+          "title": "UCI website"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-fis",
+      "topic": "skiing",
+      "audience": [
+        "person"
+      ],
+      "what": "Sets rules and calendars for international ski and snowboard competition; over 39,000 FIS-licensed athletes.",
+      "how": "Compete through your national ski association, a FIS member.",
+      "url": "https://www.fis-ski.com/en/inside-fis/about-fis/general/facts-figures",
+      "sources": [
+        {
+          "url": "https://www.fis-ski.com/en/inside-fis/about-fis/general/facts-figures",
+          "title": "FIS facts and figures"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-fia",
+      "topic": "motorsport",
+      "audience": [
+        "person",
+        "company"
+      ],
+      "what": "Governs international car motor sport and sets its safety standards.",
+      "how": "Compete through your country's FIA sport member (ASN).",
+      "url": "https://www.fia.com/organisation",
+      "sources": [
+        {
+          "url": "https://www.fia.com/organisation",
+          "title": "FIA organisation"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-fim",
+      "topic": "motorsport",
+      "audience": [
+        "person",
+        "company"
+      ],
+      "what": "Supreme international authority for motorcycle sport events under its jurisdiction.",
+      "how": "Compete through your national motorcycle federation (FMN), an FIM member.",
+      "url": "https://www.fim-moto.com/en/fim/about",
+      "sources": [
+        {
+          "url": "https://www.fim-moto.com/en/fim/about",
+          "title": "About the FIM"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "intl-issf",
+      "topic": "shooting_sport",
+      "audience": [
+        "person"
+      ],
+      "what": "Sets rules for Olympic rifle, pistol and shotgun competition.",
+      "how": "Compete through your national ISSF member federation; firearm licensing is a matter for national law.",
+      "url": "https://www.issf-sports.org/issf/organisation/headquarters",
+      "sources": [
+        {
+          "url": "https://www.issf-sports.org/issf/organisation/headquarters",
+          "title": "ISSF headquarters"
+        },
+        {
+          "url": "https://www.issf-sports.org/issf/organisation/member-federations",
+          "title": "ISSF member federations"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "us-faa",
+      "topic": "paragliding",
+      "audience": [
+        "person"
+      ],
+      "what": "Part 103 covers single-seat recreational ultralights, including paragliders and paramotors: no pilot certificate, medical, registration or airworthiness certificate is required.",
+      "how": "Fly in daylight, never over congested areas or crowds, and get ATC authorization before entering Class A, B, C or D airspace or an airport's Class E surface area. Powered: under 254 lb empty, 5 US gal fuel, 55 knots; unpowered: under 155 lb.",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-103",
+      "sources": [
+        {
+          "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-103",
+          "title": "14 CFR Part 103 - Ultralight Vehicles"
+        },
+        {
+          "url": "https://www.faa.gov/faq/do-i-need-pilot-license-certificate-fly-ultralights",
+          "title": "FAA: Do I need a pilot license to fly ultralights?"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "us-faa",
+      "topic": "hang_gliding",
+      "audience": [
+        "person"
+      ],
+      "what": "Part 103 covers solo hang gliders as unpowered ultralights (under 155 lb): no FAA pilot certificate or registration required.",
+      "how": "Follow the Part 103 operating rules (daylight, airspace authorization, no flying over congested areas). For tandem flights, USHPA says its student rating satisfies the FAA tandem exemption.",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-103",
+      "sources": [
+        {
+          "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-103",
+          "title": "14 CFR Part 103 - Ultralight Vehicles"
+        },
+        {
+          "url": "https://www.faa.gov/faq/do-i-need-pilot-license-certificate-fly-ultralights",
+          "title": "FAA: Do I need a pilot license to fly ultralights?"
+        },
+        {
+          "url": "https://www.ushpa.org/Public/PilotResources/ratings-and-skills.aspx",
+          "title": "USHPA ratings and skills"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "us-ushpa",
+      "topic": "paragliding",
+      "audience": [
+        "person"
+      ],
+      "what": "Issues USHPA pilot ratings (P0 student to P5 master) and provides third-party liability insurance with Pilot membership.",
+      "how": "Train with a USHPA-certified instructor; ratings are issued by instructors and observers. Most US flying sites require USHPA membership (for its insurance) and a site-specific rating. Visitors can get a 10-day membership and must carry their home rating and an IPPI card.",
+      "url": "https://www.ushpa.org/Public/PilotResources/ratings-and-skills.aspx",
+      "fees": "Pilot $199/year; Student (60 days) $50; Temporary (10 days) $6.",
+      "sources": [
+        {
+          "url": "https://www.ushpa.org/Public/PilotResources/ratings-and-skills.aspx",
+          "title": "USHPA ratings and skills"
+        },
+        {
+          "url": "https://www.ushpa.org/public/pilotresources/membership-levels.aspx",
+          "title": "USHPA membership levels and benefits"
+        },
+        {
+          "url": "https://www.ushpa.org/Public/pilotresources/international-pilot-information.aspx",
+          "title": "USHPA international pilot information"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "us-ushpa",
+      "topic": "hang_gliding",
+      "audience": [
+        "person"
+      ],
+      "what": "Issues USHPA pilot ratings (H0 student to H5 master) and provides third-party liability insurance with Pilot membership.",
+      "how": "Train with a USHPA-certified instructor; ratings are issued by instructors and observers. Most US flying sites require USHPA membership (for its insurance) and a site-specific rating. Visitors can get a 10-day membership and must carry their home rating and an IPPI card.",
+      "url": "https://www.ushpa.org/Public/PilotResources/ratings-and-skills.aspx",
+      "fees": "Pilot $199/year; Student (60 days) $50; Temporary (10 days) $6.",
+      "sources": [
+        {
+          "url": "https://www.ushpa.org/Public/PilotResources/ratings-and-skills.aspx",
+          "title": "USHPA ratings and skills"
+        },
+        {
+          "url": "https://www.ushpa.org/public/pilotresources/membership-levels.aspx",
+          "title": "USHPA membership levels and benefits"
+        },
+        {
+          "url": "https://www.ushpa.org/Public/pilotresources/international-pilot-information.aspx",
+          "title": "USHPA international pilot information"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "us-ushpa",
+      "topic": "paragliding",
+      "audience": [
+        "company"
+      ],
+      "what": "Certifies instructors and schools (Rogallo membership lets instructors issue ratings and 10-day memberships).",
+      "how": "Instructors join as Rogallo members and earn instructor certification.",
+      "url": "https://www.ushpa.org/public/pilotresources/membership-levels.aspx",
+      "fees": "Rogallo (instructor) $425/year.",
+      "sources": [
+        {
+          "url": "https://www.ushpa.org/public/pilotresources/membership-levels.aspx",
+          "title": "USHPA membership levels and benefits"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "us-uspa",
+      "topic": "skydiving",
+      "audience": [
+        "person"
+      ],
+      "what": "Issues A, B, C and D skydiving licences, recognised by FAI member countries as certificates of proficiency. The D licence counts as the 'Master Parachute License' in FAA regulations.",
+      "how": "Join USPA, train at a drop zone; the A licence needs 25 jumps, a check dive, a written exam (75%) and an oral exam (100%). Licences are valid only while your membership is current.",
+      "url": "https://www.uspa.org/sim/3-1",
+      "sources": [
+        {
+          "url": "https://www.uspa.org/sim/3-1",
+          "title": "USPA Skydiver's Information Manual, 3-1 Licenses"
+        },
+        {
+          "url": "https://www.uspa.org/members/licenses/a-license-requirements-and-forms",
+          "title": "USPA A-License requirements"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "us-uspa",
+      "topic": "skydiving",
+      "audience": [
+        "company"
+      ],
+      "what": "Group Member drop zones pledge to follow USPA Basic Safety Requirements, use current USPA instructors and required equipment.",
+      "how": "Drop zones apply to USPA as Group Members.",
+      "url": "https://www.uspa.org/FAQs",
+      "sources": [
+        {
+          "url": "https://www.uspa.org/FAQs",
+          "title": "USPA FAQs"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "us-us-sailing",
+      "topic": "sailing",
+      "audience": [
+        "person",
+        "company"
+      ],
+      "what": "Publishes the US Racing Rules of Sailing, certifies judges and race officers, trains instructors and certifies keelboat schools.",
+      "how": "Sailors and schools join US Sailing; schools certify through the Keelboat Certification System.",
+      "url": "https://www.ussailing.org",
+      "sources": [
+        {
+          "url": "https://www.ussailing.org/wp-content/uploads/2022/06/US-Sailing-Regulations-7.18.22.pdf",
+          "title": "US Sailing Regulations (2022)"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "us-usa-shooting",
+      "topic": "shooting_sport",
+      "audience": [
+        "person"
+      ],
+      "what": "US national federation for Olympic shooting; entry point to ISSF competition.",
+      "how": "Contact USA Shooting to join and compete.",
+      "url": "http://www.usashooting.org",
+      "sources": [
+        {
+          "url": "https://www.issf-sports.org/issf/organisation/member-federations",
+          "title": "ISSF member federations"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "us-accus",
+      "topic": "motorsport",
+      "audience": [
+        "company"
+      ],
+      "what": "US national sporting authority within the FIA for international motor sport events.",
+      "how": "International events in the US are sanctioned through ACCUS.",
+      "url": "https://www.fia.com/members/country",
+      "sources": [
+        {
+          "url": "https://www.fia.com/members/country",
+          "title": "FIA members"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-rfedeto",
+      "topic": "shooting_sport",
+      "audience": [
+        "person"
+      ],
+      "what": "Spanish federation for Olympic shooting; Spain's member of the ISSF.",
+      "how": "Join through a federated shooting club to compete.",
+      "url": "http://www.tirolimpico.org",
+      "sources": [
+        {
+          "url": "https://www.issf-sports.org/issf/organisation/member-federations",
+          "title": "ISSF member federations"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-rfeda",
+      "topic": "motorsport",
+      "audience": [
+        "person",
+        "company"
+      ],
+      "what": "Spain's FIA sport member; governs car motor sport in Spain.",
+      "how": "Contact the RFEDA to compete in Spain.",
+      "url": "https://www.fia.com/members/country",
+      "sources": [
+        {
+          "url": "https://www.fia.com/members/country",
+          "title": "FIA members"
+        }
+      ],
+      "checked": "2026-11-19"
+    }
+  ],
+  "rates": [
+    {
+      "authority": "us-ushpa",
+      "topic": "paragliding",
+      "name": "USHPA Pilot membership",
+      "value": 199,
+      "unit": "usd_per_year",
+      "applies_to": "Flight-rated pilots; includes third-party liability insurance and ratings",
+      "period": "2026",
+      "url": "https://www.ushpa.org/public/pilotresources/membership-levels.aspx",
+      "notes": "Applies to hang gliding too.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "us-ushpa",
+      "topic": "paragliding",
+      "name": "USHPA Contributing membership",
+      "value": 82,
+      "unit": "usd_per_year",
+      "applies_to": "Non-flying members",
+      "period": "2026",
+      "url": "https://www.ushpa.org/public/pilotresources/membership-levels.aspx",
+      "notes": "Applies to hang gliding too.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "us-ushpa",
+      "topic": "paragliding",
+      "name": "USHPA Rogallo (instructor) membership",
+      "value": 425,
+      "unit": "usd_per_year",
+      "applies_to": "Instructors",
+      "period": "2026",
+      "url": "https://www.ushpa.org/public/pilotresources/membership-levels.aspx",
+      "notes": "Applies to hang gliding too.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "us-ushpa",
+      "topic": "paragliding",
+      "name": "USHPA Student membership (60 days)",
+      "value": 50,
+      "unit": "usd",
+      "applies_to": "Students in training",
+      "period": "2026",
+      "url": "https://www.ushpa.org/public/pilotresources/membership-levels.aspx",
+      "notes": "Applies to hang gliding too.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "us-ushpa",
+      "topic": "paragliding",
+      "name": "USHPA Temporary membership (10 days)",
+      "value": 6,
+      "unit": "usd",
+      "applies_to": "Visiting pilots, from instructors or officials",
+      "period": "2026",
+      "url": "https://www.ushpa.org/public/pilotresources/membership-levels.aspx",
+      "notes": "Applies to hang gliding too.",
+      "checked": "2026-11-19"
+    }
+  ],
+  "districts": []
+}

@@ -1,0 +1,500 @@
+# US states, DC and the largest metro areas (CBSA). Add places here.
+places:
+- id: US
+  level: country
+  country: us
+  parent: null
+  name: United States
+  wikidata: Q30
+- id: US-AK
+  level: region
+  country: us
+  parent: US
+  name: Alaska
+- id: US-AL
+  level: region
+  country: us
+  parent: US
+  name: Alabama
+- id: US-AR
+  level: region
+  country: us
+  parent: US
+  name: Arkansas
+- id: US-AZ
+  level: region
+  country: us
+  parent: US
+  name: Arizona
+- id: US-CA
+  level: region
+  country: us
+  parent: US
+  name: California
+- id: US-CO
+  level: region
+  country: us
+  parent: US
+  name: Colorado
+- id: US-CT
+  level: region
+  country: us
+  parent: US
+  name: Connecticut
+- id: US-DC
+  level: region
+  country: us
+  parent: US
+  name: District of Columbia
+- id: US-DE
+  level: region
+  country: us
+  parent: US
+  name: Delaware
+- id: US-FL
+  level: region
+  country: us
+  parent: US
+  name: Florida
+- id: US-GA
+  level: region
+  country: us
+  parent: US
+  name: Georgia
+- id: US-HI
+  level: region
+  country: us
+  parent: US
+  name: Hawaii
+- id: US-IA
+  level: region
+  country: us
+  parent: US
+  name: Iowa
+- id: US-ID
+  level: region
+  country: us
+  parent: US
+  name: Idaho
+- id: US-IL
+  level: region
+  country: us
+  parent: US
+  name: Illinois
+- id: US-IN
+  level: region
+  country: us
+  parent: US
+  name: Indiana
+- id: US-KS
+  level: region
+  country: us
+  parent: US
+  name: Kansas
+- id: US-KY
+  level: region
+  country: us
+  parent: US
+  name: Kentucky
+- id: US-LA
+  level: region
+  country: us
+  parent: US
+  name: Louisiana
+- id: US-MA
+  level: region
+  country: us
+  parent: US
+  name: Massachusetts
+- id: US-MD
+  level: region
+  country: us
+  parent: US
+  name: Maryland
+- id: US-ME
+  level: region
+  country: us
+  parent: US
+  name: Maine
+- id: US-MI
+  level: region
+  country: us
+  parent: US
+  name: Michigan
+- id: US-MN
+  level: region
+  country: us
+  parent: US
+  name: Minnesota
+- id: US-MO
+  level: region
+  country: us
+  parent: US
+  name: Missouri
+- id: US-MS
+  level: region
+  country: us
+  parent: US
+  name: Mississippi
+- id: US-MT
+  level: region
+  country: us
+  parent: US
+  name: Montana
+- id: US-NC
+  level: region
+  country: us
+  parent: US
+  name: North Carolina
+- id: US-ND
+  level: region
+  country: us
+  parent: US
+  name: North Dakota
+- id: US-NE
+  level: region
+  country: us
+  parent: US
+  name: Nebraska
+- id: US-NH
+  level: region
+  country: us
+  parent: US
+  name: New Hampshire
+- id: US-NJ
+  level: region
+  country: us
+  parent: US
+  name: New Jersey
+- id: US-NM
+  level: region
+  country: us
+  parent: US
+  name: New Mexico
+- id: US-NV
+  level: region
+  country: us
+  parent: US
+  name: Nevada
+- id: US-NY
+  level: region
+  country: us
+  parent: US
+  name: New York
+- id: US-OH
+  level: region
+  country: us
+  parent: US
+  name: Ohio
+- id: US-OK
+  level: region
+  country: us
+  parent: US
+  name: Oklahoma
+- id: US-OR
+  level: region
+  country: us
+  parent: US
+  name: Oregon
+- id: US-PA
+  level: region
+  country: us
+  parent: US
+  name: Pennsylvania
+- id: US-RI
+  level: region
+  country: us
+  parent: US
+  name: Rhode Island
+- id: US-SC
+  level: region
+  country: us
+  parent: US
+  name: South Carolina
+- id: US-SD
+  level: region
+  country: us
+  parent: US
+  name: South Dakota
+- id: US-TN
+  level: region
+  country: us
+  parent: US
+  name: Tennessee
+- id: US-TX
+  level: region
+  country: us
+  parent: US
+  name: Texas
+- id: US-UT
+  level: region
+  country: us
+  parent: US
+  name: Utah
+- id: US-VA
+  level: region
+  country: us
+  parent: US
+  name: Virginia
+- id: US-VT
+  level: region
+  country: us
+  parent: US
+  name: Vermont
+- id: US-WA
+  level: region
+  country: us
+  parent: US
+  name: Washington
+- id: US-WI
+  level: region
+  country: us
+  parent: US
+  name: Wisconsin
+- id: US-WV
+  level: region
+  country: us
+  parent: US
+  name: West Virginia
+- id: US-WY
+  level: region
+  country: us
+  parent: US
+  name: Wyoming
+- id: msa-12060
+  level: metro
+  country: us
+  parent: US
+  name: Atlanta-Sandy Springs-Roswell, GA
+  codes:
+    cbsa: '12060'
+  regions:
+  - US-GA
+- id: msa-12420
+  level: metro
+  country: us
+  parent: US
+  name: Austin-Round Rock-San Marcos, TX
+  codes:
+    cbsa: '12420'
+  regions:
+  - US-TX
+- id: msa-12580
+  level: metro
+  country: us
+  parent: US
+  name: Baltimore-Columbia-Towson, MD
+  codes:
+    cbsa: '12580'
+  regions:
+  - US-MD
+- id: msa-14460
+  level: metro
+  country: us
+  parent: US
+  name: Boston-Cambridge-Newton, MA-NH
+  codes:
+    cbsa: '14460'
+  regions:
+  - US-MA
+  - US-NH
+- id: msa-16740
+  level: metro
+  country: us
+  parent: US
+  name: Charlotte-Concord-Gastonia, NC-SC
+  codes:
+    cbsa: '16740'
+  regions:
+  - US-NC
+  - US-SC
+- id: msa-16980
+  level: metro
+  country: us
+  parent: US
+  name: Chicago-Naperville-Elgin, IL-IN
+  codes:
+    cbsa: '16980'
+  regions:
+  - US-IL
+  - US-IN
+- id: msa-19100
+  level: metro
+  country: us
+  parent: US
+  name: Dallas-Fort Worth-Arlington, TX
+  codes:
+    cbsa: '19100'
+  regions:
+  - US-TX
+- id: msa-19740
+  level: metro
+  country: us
+  parent: US
+  name: Denver-Aurora-Centennial, CO
+  codes:
+    cbsa: '19740'
+  regions:
+  - US-CO
+- id: msa-19820
+  level: metro
+  country: us
+  parent: US
+  name: Detroit-Warren-Dearborn, MI
+  codes:
+    cbsa: '19820'
+  regions:
+  - US-MI
+- id: msa-26420
+  level: metro
+  country: us
+  parent: US
+  name: Houston-Pasadena-The Woodlands, TX
+  codes:
+    cbsa: '26420'
+  regions:
+  - US-TX
+- id: msa-31080
+  level: metro
+  country: us
+  parent: US
+  name: Los Angeles-Long Beach-Anaheim, CA
+  codes:
+    cbsa: '31080'
+  regions:
+  - US-CA
+- id: msa-33100
+  level: metro
+  country: us
+  parent: US
+  name: Miami-Fort Lauderdale-West Palm Beach, FL
+  codes:
+    cbsa: '33100'
+  regions:
+  - US-FL
+- id: msa-33460
+  level: metro
+  country: us
+  parent: US
+  name: Minneapolis-St. Paul-Bloomington, MN-WI
+  codes:
+    cbsa: '33460'
+  regions:
+  - US-MN
+  - US-WI
+- id: msa-35620
+  level: metro
+  country: us
+  parent: US
+  name: New York-Newark-Jersey City, NY-NJ
+  codes:
+    cbsa: '35620'
+  regions:
+  - US-NY
+  - US-NJ
+- id: msa-36740
+  level: metro
+  country: us
+  parent: US
+  name: Orlando-Kissimmee-Sanford, FL
+  codes:
+    cbsa: '36740'
+  regions:
+  - US-FL
+- id: msa-37980
+  level: metro
+  country: us
+  parent: US
+  name: Philadelphia-Camden-Wilmington, PA-NJ-DE-MD
+  codes:
+    cbsa: '37980'
+  regions:
+  - US-PA
+  - US-NJ
+  - US-DE
+  - US-MD
+- id: msa-38060
+  level: metro
+  country: us
+  parent: US
+  name: Phoenix-Mesa-Chandler, AZ
+  codes:
+    cbsa: '38060'
+  regions:
+  - US-AZ
+- id: msa-40140
+  level: metro
+  country: us
+  parent: US
+  name: Riverside-San Bernardino-Ontario, CA
+  codes:
+    cbsa: '40140'
+  regions:
+  - US-CA
+- id: msa-41180
+  level: metro
+  country: us
+  parent: US
+  name: St. Louis, MO-IL
+  codes:
+    cbsa: '41180'
+  regions:
+  - US-MO
+  - US-IL
+- id: msa-41700
+  level: metro
+  country: us
+  parent: US
+  name: San Antonio-New Braunfels, TX
+  codes:
+    cbsa: '41700'
+  regions:
+  - US-TX
+- id: msa-41740
+  level: metro
+  country: us
+  parent: US
+  name: San Diego-Chula Vista-Carlsbad, CA
+  codes:
+    cbsa: '41740'
+  regions:
+  - US-CA
+- id: msa-41860
+  level: metro
+  country: us
+  parent: US
+  name: San Francisco-Oakland-Fremont, CA
+  codes:
+    cbsa: '41860'
+  regions:
+  - US-CA
+- id: msa-42660
+  level: metro
+  country: us
+  parent: US
+  name: Seattle-Tacoma-Bellevue, WA
+  codes:
+    cbsa: '42660'
+  regions:
+  - US-WA
+- id: msa-45300
+  level: metro
+  country: us
+  parent: US
+  name: Tampa-St. Petersburg-Clearwater, FL
+  codes:
+    cbsa: '45300'
+  regions:
+  - US-FL
+- id: msa-47900
+  level: metro
+  country: us
+  parent: US
+  name: Washington-Arlington-Alexandria, DC-VA-MD-WV
+  codes:
+    cbsa: '47900'
+  regions:
+  - US-DC
+  - US-VA
+  - US-MD
+  - US-WV

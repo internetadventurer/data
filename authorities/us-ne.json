@@ -1,0 +1,49 @@
+{
+ "jurisdiction": {
+  "id": "us-ne",
+  "name": "Nebraska",
+  "level": "state",
+  "cc": "US",
+  "parent": "us",
+  "place": "US-NE",
+  "admin_name": "State",
+  "summary": "Nebraska: who handles what. Started with driver licensing; add more authorities with their sources."
+ },
+ "authorities": [
+  {
+   "id": "us-ne-driver-licensing",
+   "name": "Nebraska Department of Motor Vehicles",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ne",
+   "website": "https://dmv.nebraska.gov/",
+   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-ne-driver-licensing",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
+   "url": "https://dmv.nebraska.gov/",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

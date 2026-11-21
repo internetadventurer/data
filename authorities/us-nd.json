@@ -1,0 +1,49 @@
+{
+ "jurisdiction": {
+  "id": "us-nd",
+  "name": "North Dakota",
+  "level": "state",
+  "cc": "US",
+  "parent": "us",
+  "place": "US-ND",
+  "admin_name": "State",
+  "summary": "North Dakota: who handles what. Started with driver licensing; add more authorities with their sources."
+ },
+ "authorities": [
+  {
+   "id": "us-nd-driver-licensing",
+   "name": "North Dakota Department of Transportation",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nd",
+   "website": "http://www.dot.nd.gov/divisions/driverslicense/driver.htm",
+   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-nd-driver-licensing",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
+   "url": "http://www.dot.nd.gov/divisions/driverslicense/driver.htm",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

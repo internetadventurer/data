@@ -1,0 +1,49 @@
+{
+ "jurisdiction": {
+  "id": "us-pa",
+  "name": "Pennsylvania",
+  "level": "state",
+  "cc": "US",
+  "parent": "us",
+  "place": "US-PA",
+  "admin_name": "State",
+  "summary": "Pennsylvania: who handles what. Started with driver licensing; add more authorities with their sources."
+ },
+ "authorities": [
+  {
+   "id": "us-pa-driver-licensing",
+   "name": "Pennsylvania Department of Transportation",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-pa",
+   "website": "https://www.dmv.pa.gov/Driver-Services/Pages/Driver-Services.aspx",
+   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-pa-driver-licensing",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
+   "url": "https://www.dmv.pa.gov/Driver-Services/Pages/Driver-Services.aspx",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

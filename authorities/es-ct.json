@@ -1,0 +1,438 @@
+{
+  "jurisdiction": {
+    "id": "es-ct",
+    "name": "Catalonia",
+    "local_name": "Catalunya",
+    "level": "state",
+    "cc": "ES",
+    "parent": "es",
+    "wikidata": "Q5705",
+    "admin_name": "Comunitat autònoma",
+    "summary": "Autonomous community of Spain governed by the Generalitat de Catalunya. It sets and collects its own taxes (such as the tourist stay tax) and the regional parts of shared taxes (such as the property transfer tax and the regional IRPF scale).",
+    "website": "https://web.gencat.cat"
+  },
+  "levels": [],
+  "legal_framework": [
+    {
+      "title": "Llei 2/2026, de 6 de març, de modificació de l'impost sobre les estades en establiments turístics",
+      "kind": "statute",
+      "url": "https://www.boe.es/boe/dias/2026/03/23/pdfs/BOE-A-2026-6642.pdf",
+      "summary": "Raises the Catalan tourist stay tax from 1 April 2026, sets separate tariffs for Barcelona city and the rest of Catalonia, lets Barcelona add a municipal surcharge of up to 8 euros and other towns up to 4 euros (from 1 October 2026, by agreement with the Generalitat). Published in the DOGC on 10 March 2026.",
+      "topics": [
+        "tourist_tax"
+      ]
+    },
+    {
+      "title": "Decret llei 5/2025, de 25 de març, de mesures urgents en matèria fiscal, de despeses de personal i altres administratives",
+      "kind": "statute",
+      "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1253633",
+      "summary": "Amends book six of the Codi tributari de Catalunya: a new regional IRPF scale (art. 611-1) and a progressive property transfer tax tariff (art. 641-1). Published in the DOGC on 26 March 2025.",
+      "topics": [
+        "income_tax",
+        "property_tax"
+      ]
+    }
+  ],
+  "authorities": [
+    {
+      "id": "es-ct-generalitat",
+      "name": "Government of Catalonia",
+      "local_name": "Generalitat de Catalunya",
+      "kind": "executive",
+      "level": "state",
+      "jurisdiction": "es-ct",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://web.gencat.cat",
+      "summary": "The Catalan regional government. Adopts decree-laws (for example on taxes) and runs regional services and procedures through its departments.",
+      "contact": {},
+      "digital": [
+        {
+          "name": "Tràmits gencat",
+          "kind": "portal",
+          "url": "https://tramits.gencat.cat",
+          "notes": "Catalogue of Generalitat procedures, with online filing links."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1253633",
+          "title": "INAP: Decreto ley 5/2025, de 25 de marzo, medidas urgentes en materia fiscal (Cataluña)"
+        },
+        {
+          "url": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Impost-estades-turistiques",
+          "title": "Tràmits gencat: Impost sobre les estades en establiments turístics"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "es-ct-economia",
+      "name": "Department of Economy and Finance",
+      "local_name": "Departament d'Economia i Finances",
+      "kind": "agency",
+      "level": "state",
+      "jurisdiction": "es-ct",
+      "parent": "es-ct-generalitat",
+      "wikidata": null,
+      "website": "https://economia.gencat.cat",
+      "summary": "Generalitat department responsible for tax policy; publishes Catalan tax regulations and guidance on the tourist stay tax.",
+      "contact": {},
+      "digital": [
+        {
+          "name": "Tax regulations",
+          "kind": "portal",
+          "url": "https://economia.gencat.cat/ca/ambits-actuacio/tributs/normativa/",
+          "notes": "Catalan tax legislation."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Impost-estades-turistiques",
+          "title": "Tràmits gencat: Impost sobre les estades en establiments turístics"
+        },
+        {
+          "url": "https://record.bibliotecadigital.gencat.cat/handle/20.500.14345/2687",
+          "title": "Generalitat, Departament d'Economia i Finances: Preguntes freqüents, impost sobre les estades en establiments turístics (March 2026)"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "es-ct-atc",
+      "name": "Catalan Tax Agency",
+      "local_name": "Agència Tributària de Catalunya (ATC)",
+      "kind": "tax_authority",
+      "level": "state",
+      "jurisdiction": "es-ct",
+      "parent": "es-ct-economia",
+      "wikidata": null,
+      "website": "https://atc.gencat.cat",
+      "summary": "Manages and collects Catalan taxes, including the tourist stay tax (and the municipal surcharges on it) and the property transfer and stamp duty tax (ITPAJD).",
+      "contact": {
+        "contact_url": "https://web.gencat.cat/ca/adreces-i-telefons/detall/index.html?codInf=16456"
+      },
+      "digital": [
+        {
+          "name": "ATC electronic office",
+          "kind": "portal",
+          "url": "https://atc.gencat.cat",
+          "notes": "Online self-assessment and payment of Catalan taxes."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Impost-estades-turistiques",
+          "title": "Tràmits gencat: Impost sobre les estades en establiments turístics"
+        },
+        {
+          "url": "https://tramits.gencat.cat/ca/tramits/tramits-temes/ITPAJD-Transmissions-patrimonials-oneroses",
+          "title": "Tràmits gencat: ITPAJD - Transmissions patrimonials oneroses"
+        },
+        {
+          "url": "https://www.boe.es/ccaa/dogc/2026/9621/f00001-00009.pdf",
+          "title": "Llei 2/2026 as published in the DOGC (copy on boe.es)"
+        }
+      ],
+      "checked": "2026-11-19"
+    }
+  ],
+  "responsibilities": [
+    {
+      "authority": "es-ct-atc",
+      "topic": "tourist_tax",
+      "audience": [
+        "company"
+      ],
+      "what": "Collects the tax on stays in tourist accommodation (hotels, tourist flats, campsites, youth hostels, cruise ships) and the municipal surcharges on it.",
+      "how": "The establishment charges the guest, shows the tax on the invoice and files an online self-assessment with the ATC twice a year: 1-20 April (stays October to March) and 1-20 October (stays April to September).",
+      "url": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Impost-estades-turistiques",
+      "fees": "No fee for the procedure.",
+      "sources": [
+        {
+          "url": "https://tramits.gencat.cat/ca/tramits/tramits-temes/Impost-estades-turistiques",
+          "title": "Tràmits gencat: Impost sobre les estades en establiments turístics"
+        },
+        {
+          "url": "https://www.boe.es/ccaa/dogc/2026/9621/f00001-00009.pdf",
+          "title": "Llei 2/2026 as published in the DOGC (copy on boe.es)"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-atc",
+      "topic": "property_tax",
+      "audience": [
+        "person",
+        "company"
+      ],
+      "what": "Collects the property transfer tax (Impost sobre transmissions patrimonials oneroses) when you buy property or rights from a seller who is not a business acting in its trade.",
+      "how": "File and pay online with the ATC within one month of the deed or private contract. Late filing adds surcharges.",
+      "url": "https://tramits.gencat.cat/ca/tramits/tramits-temes/ITPAJD-Transmissions-patrimonials-oneroses",
+      "fees": "No fee for the procedure; the tax itself is a percentage of the value (see rates).",
+      "sources": [
+        {
+          "url": "https://tramits.gencat.cat/ca/tramits/tramits-temes/ITPAJD-Transmissions-patrimonials-oneroses",
+          "title": "Tràmits gencat: ITPAJD - Transmissions patrimonials oneroses"
+        }
+      ],
+      "checked": "2026-11-19"
+    }
+  ],
+  "rates": [
+    {
+      "authority": "es-ct-atc",
+      "topic": "tourist_tax",
+      "name": "Tourist stay tax, Barcelona city: 5-star, gran luxe and luxury campsites",
+      "value": 7.0,
+      "unit": "eur",
+      "applies_to": "Each stay (estada) in Barcelona city",
+      "period": "From 1 April 2026",
+      "url": "https://www.boe.es/boe/dias/2026/03/23/pdfs/BOE-A-2026-6642.pdf",
+      "notes": "Generalitat tariff; a 'tarifa especial' of 10.00 EUR also appears in the law for this category. Barcelona adds its own municipal surcharge (see es-ct-barcelona).",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-atc",
+      "topic": "tourist_tax",
+      "name": "Tourist stay tax, rest of Catalonia: 5-star, gran luxe and luxury campsites",
+      "value": 4.5,
+      "unit": "eur",
+      "applies_to": "Each stay (estada) outside Barcelona city",
+      "period": "1 April 2026 - 31 March 2027",
+      "url": "https://www.boe.es/boe/dias/2026/03/23/pdfs/BOE-A-2026-6642.pdf",
+      "notes": "Rises to 6.00 EUR from 1 April 2027. Towns may add up to 4 EUR from 1 October 2026 by agreement with the Generalitat.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-atc",
+      "topic": "tourist_tax",
+      "name": "Tourist stay tax, Barcelona city: 4-star and 4-star superior",
+      "value": 3.4,
+      "unit": "eur",
+      "applies_to": "Each stay (estada) in Barcelona city",
+      "period": "From 1 April 2026",
+      "url": "https://www.boe.es/boe/dias/2026/03/23/pdfs/BOE-A-2026-6642.pdf",
+      "notes": "Generalitat tariff; a 'tarifa especial' of 7.00 EUR also appears in the law for this category. Barcelona adds its own municipal surcharge (see es-ct-barcelona).",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-atc",
+      "topic": "tourist_tax",
+      "name": "Tourist stay tax, rest of Catalonia: 4-star and 4-star superior",
+      "value": 1.8,
+      "unit": "eur",
+      "applies_to": "Each stay (estada) outside Barcelona city",
+      "period": "1 April 2026 - 31 March 2027",
+      "url": "https://www.boe.es/boe/dias/2026/03/23/pdfs/BOE-A-2026-6642.pdf",
+      "notes": "Rises to 2.40 EUR from 1 April 2027. Towns may add up to 4 EUR from 1 October 2026 by agreement with the Generalitat.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-atc",
+      "topic": "tourist_tax",
+      "name": "Tourist stay tax, Barcelona city: Other campsites and other establishments",
+      "value": 2.0,
+      "unit": "eur",
+      "applies_to": "Each stay (estada) in Barcelona city",
+      "period": "From 1 April 2026",
+      "url": "https://www.boe.es/boe/dias/2026/03/23/pdfs/BOE-A-2026-6642.pdf",
+      "notes": "Generalitat tariff; a 'tarifa especial' of 5.00 EUR also appears in the law for this category. Barcelona adds its own municipal surcharge (see es-ct-barcelona).",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-atc",
+      "topic": "tourist_tax",
+      "name": "Tourist stay tax, rest of Catalonia: Other campsites and other establishments",
+      "value": 0.9,
+      "unit": "eur",
+      "applies_to": "Each stay (estada) outside Barcelona city",
+      "period": "1 April 2026 - 31 March 2027",
+      "url": "https://www.boe.es/boe/dias/2026/03/23/pdfs/BOE-A-2026-6642.pdf",
+      "notes": "Rises to 1.20 EUR from 1 April 2027. Towns may add up to 4 EUR from 1 October 2026 by agreement with the Generalitat.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-atc",
+      "topic": "tourist_tax",
+      "name": "Tourist stay tax, rest of Catalonia: Tourist flats (habitatges d'ús turístic)",
+      "value": 1.75,
+      "unit": "eur",
+      "applies_to": "Each stay (estada) outside Barcelona city",
+      "period": "1 April 2026 - 31 March 2027",
+      "url": "https://www.boe.es/boe/dias/2026/03/23/pdfs/BOE-A-2026-6642.pdf",
+      "notes": "Rises to 2.50 EUR from 1 April 2027. The Barcelona city figure for this category is in art. 34.1 of the law; the copy read did not show its column clearly, so it is left out.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-atc",
+      "topic": "tourist_tax",
+      "name": "Tourist stay tax, rest of Catalonia: Youth hostels",
+      "value": 0.8,
+      "unit": "eur",
+      "applies_to": "Each stay (estada) outside Barcelona city",
+      "period": "1 April 2026 - 31 March 2027",
+      "url": "https://www.boe.es/boe/dias/2026/03/23/pdfs/BOE-A-2026-6642.pdf",
+      "notes": "Rises to 1.00 EUR from 1 April 2027. The Barcelona city figure for this category is in art. 34.1 of the law; the copy read did not show its column clearly, so it is left out.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-atc",
+      "topic": "tourist_tax",
+      "name": "Tourist stay tax, rest of Catalonia: Cruise ship, stay over 12 hours",
+      "value": 3.0,
+      "unit": "eur",
+      "applies_to": "Each stay (estada) outside Barcelona city",
+      "period": "1 April 2026 - 31 March 2027",
+      "url": "https://www.boe.es/boe/dias/2026/03/23/pdfs/BOE-A-2026-6642.pdf",
+      "notes": "Rises to 4.00 EUR from 1 April 2027. The Barcelona city figure for this category is in art. 34.1 of the law; the copy read did not show its column clearly, so it is left out.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-atc",
+      "topic": "tourist_tax",
+      "name": "Tourist stay tax, rest of Catalonia: Cruise ship, stay of 12 hours or less",
+      "value": 4.5,
+      "unit": "eur",
+      "applies_to": "Each stay (estada) outside Barcelona city",
+      "period": "1 April 2026 - 31 March 2027",
+      "url": "https://www.boe.es/boe/dias/2026/03/23/pdfs/BOE-A-2026-6642.pdf",
+      "notes": "Rises to 6.00 EUR from 1 April 2027. The Barcelona city figure for this category is in art. 34.1 of the law; the copy read did not show its column clearly, so it is left out.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-atc",
+      "topic": "property_tax",
+      "name": "Property transfer tax (ITP), real estate, general tariff: first bracket",
+      "value": 10,
+      "unit": "percent",
+      "applies_to": "Onerous transfers of real estate, taxable base up to 600,000 EUR",
+      "period": "Taxable events from Decree-law 5/2025 onward (2025-2026)",
+      "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1253633",
+      "notes": "Progressive tariff (art. 641-1 Codi tributari): 11% on the part from 600,000 to 900,000 EUR, 12% from 900,000 to 1,500,000 EUR, and a further bracket above 1,500,000 EUR (check its rate with the ATC). Reduced and higher special rates exist (young buyers, large families, protected housing, large holders); check with the ATC.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-atc",
+      "topic": "property_tax",
+      "name": "Property transfer tax (ITP), real estate: 600,000-900,000 EUR bracket",
+      "value": 11,
+      "unit": "percent",
+      "applies_to": "Part of the taxable base between 600,000 and 900,000 EUR",
+      "period": "2025-2026",
+      "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1253633",
+      "notes": "Decree-law 5/2025.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-atc",
+      "topic": "property_tax",
+      "name": "Property transfer tax (ITP), real estate: 900,000-1,500,000 EUR bracket",
+      "value": 12,
+      "unit": "percent",
+      "applies_to": "Part of the taxable base between 900,000 and 1,500,000 EUR",
+      "period": "2025-2026",
+      "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1253633",
+      "notes": "Decree-law 5/2025.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-generalitat",
+      "topic": "income_tax",
+      "name": "Catalan regional IRPF scale: 0 to 12,500 EUR",
+      "value": 9.5,
+      "unit": "percent",
+      "applies_to": "Part of the general taxable base 0 to 12,500 EUR",
+      "period": "2025",
+      "url": "https://portalmantenimiento.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2025.pdf",
+      "notes": "Regional half of personal income tax (art. 611-1 Codi tributari, as set by Decree-law 5/2025). Added to the state scale; the tax is collected by the Spanish Tax Agency (AEAT).",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-generalitat",
+      "topic": "income_tax",
+      "name": "Catalan regional IRPF scale: 12,500 to 22,000 EUR",
+      "value": 12.5,
+      "unit": "percent",
+      "applies_to": "Part of the general taxable base 12,500 to 22,000 EUR",
+      "period": "2025",
+      "url": "https://portalmantenimiento.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2025.pdf",
+      "notes": "Regional half of personal income tax (art. 611-1 Codi tributari, as set by Decree-law 5/2025). Added to the state scale; the tax is collected by the Spanish Tax Agency (AEAT).",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-generalitat",
+      "topic": "income_tax",
+      "name": "Catalan regional IRPF scale: 22,000 to 33,000 EUR",
+      "value": 16,
+      "unit": "percent",
+      "applies_to": "Part of the general taxable base 22,000 to 33,000 EUR",
+      "period": "2025",
+      "url": "https://portalmantenimiento.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2025.pdf",
+      "notes": "Regional half of personal income tax (art. 611-1 Codi tributari, as set by Decree-law 5/2025). Added to the state scale; the tax is collected by the Spanish Tax Agency (AEAT).",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-generalitat",
+      "topic": "income_tax",
+      "name": "Catalan regional IRPF scale: 33,000 to 53,000 EUR",
+      "value": 19,
+      "unit": "percent",
+      "applies_to": "Part of the general taxable base 33,000 to 53,000 EUR",
+      "period": "2025",
+      "url": "https://portalmantenimiento.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2025.pdf",
+      "notes": "Regional half of personal income tax (art. 611-1 Codi tributari, as set by Decree-law 5/2025). Added to the state scale; the tax is collected by the Spanish Tax Agency (AEAT).",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-generalitat",
+      "topic": "income_tax",
+      "name": "Catalan regional IRPF scale: 53,000 to 90,000 EUR",
+      "value": 21.5,
+      "unit": "percent",
+      "applies_to": "Part of the general taxable base 53,000 to 90,000 EUR",
+      "period": "2025",
+      "url": "https://portalmantenimiento.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2025.pdf",
+      "notes": "Regional half of personal income tax (art. 611-1 Codi tributari, as set by Decree-law 5/2025). Added to the state scale; the tax is collected by the Spanish Tax Agency (AEAT).",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-generalitat",
+      "topic": "income_tax",
+      "name": "Catalan regional IRPF scale: 90,000 to 120,000 EUR",
+      "value": 23.5,
+      "unit": "percent",
+      "applies_to": "Part of the general taxable base 90,000 to 120,000 EUR",
+      "period": "2025",
+      "url": "https://portalmantenimiento.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2025.pdf",
+      "notes": "Regional half of personal income tax (art. 611-1 Codi tributari, as set by Decree-law 5/2025). Added to the state scale; the tax is collected by the Spanish Tax Agency (AEAT).",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-generalitat",
+      "topic": "income_tax",
+      "name": "Catalan regional IRPF scale: 120,000 to 175,000 EUR",
+      "value": 24.5,
+      "unit": "percent",
+      "applies_to": "Part of the general taxable base 120,000 to 175,000 EUR",
+      "period": "2025",
+      "url": "https://portalmantenimiento.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2025.pdf",
+      "notes": "Regional half of personal income tax (art. 611-1 Codi tributari, as set by Decree-law 5/2025). Added to the state scale; the tax is collected by the Spanish Tax Agency (AEAT).",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-generalitat",
+      "topic": "income_tax",
+      "name": "Catalan regional IRPF scale: over 175,000 EUR",
+      "value": 25.5,
+      "unit": "percent",
+      "applies_to": "Part of the general taxable base over 175,000 EUR",
+      "period": "2025",
+      "url": "https://portalmantenimiento.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2025.pdf",
+      "notes": "Regional half of personal income tax (art. 611-1 Codi tributari, as set by Decree-law 5/2025). Added to the state scale; the tax is collected by the Spanish Tax Agency (AEAT).",
+      "checked": "2026-11-19"
+    }
+  ],
+  "districts": []
+}

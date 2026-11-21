@@ -1,0 +1,8 @@
+name: Propose a criterion
+description: Something places should be compared on.
+labels: [criteria]
+body:
+  - {type: input, id: label, attributes: {label: What it measures}, validations: {required: true}}
+  - {type: input, id: unit, attributes: {label: Unit, description: "percent, USD, years, a list…"}}
+  - {type: dropdown, id: better, attributes: {label: Which way is better, options: [Higher, Lower, Shown only]}}
+  - {type: textarea, id: sources, attributes: {label: Open sources that publish it, description: "With their licence if you know it"}}

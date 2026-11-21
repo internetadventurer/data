@@ -1,0 +1,34 @@
+# @purpose The data repository's Python package: the `ia-data` command that validates, builds and queues research.
+# @why     One small tool everyone runs the same way (uv), so a contribution is checked on a laptop exactly as it is
+#          checked before it merges.
+[project]
+name = "ia-data"
+version = "1.0.0"
+description = "Internet Adventurer's open place research: criteria, sourced values, profiles and the tools that check them."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = ["pydantic>=2.9", "pyyaml>=6.0"]
+
+[project.scripts]
+ia-data = "ia_data.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ia_data"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

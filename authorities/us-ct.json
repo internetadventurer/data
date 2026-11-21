@@ -1,0 +1,49 @@
+{
+ "jurisdiction": {
+  "id": "us-ct",
+  "name": "Connecticut",
+  "level": "state",
+  "cc": "US",
+  "parent": "us",
+  "place": "US-CT",
+  "admin_name": "State",
+  "summary": "Connecticut: who handles what. Started with driver licensing; add more authorities with their sources."
+ },
+ "authorities": [
+  {
+   "id": "us-ct-driver-licensing",
+   "name": "Connecticut Department of Motor Vehicles",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ct",
+   "website": "https://www.ct.gov/dmv/cwp/view.asp?a=803&q=583186",
+   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-ct-driver-licensing",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
+   "url": "https://www.ct.gov/dmv/cwp/view.asp?a=803&q=583186",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

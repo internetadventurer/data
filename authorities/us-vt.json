@@ -1,0 +1,49 @@
+{
+ "jurisdiction": {
+  "id": "us-vt",
+  "name": "Vermont",
+  "level": "state",
+  "cc": "US",
+  "parent": "us",
+  "place": "US-VT",
+  "admin_name": "State",
+  "summary": "Vermont: who handles what. Started with driver licensing; add more authorities with their sources."
+ },
+ "authorities": [
+  {
+   "id": "us-vt-driver-licensing",
+   "name": "Vermont Department of Motor Vehicles",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-vt",
+   "website": "http://dmv.vermont.gov/licenses",
+   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-vt-driver-licensing",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
+   "url": "http://dmv.vermont.gov/licenses",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

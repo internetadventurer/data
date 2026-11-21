@@ -1,0 +1,235 @@
+{
+ "jurisdiction": {
+  "id": "es",
+  "name": "Spain",
+  "local_name": "España",
+  "level": "national",
+  "cc": "ES",
+  "parent": null,
+  "wikidata": "Q29",
+  "place": "ES",
+  "admin_name": "Parliamentary monarchy",
+  "summary": "A state of 17 autonomous communities and 2 autonomous cities (Ceuta and Melilla), 50 provinces and 8,132 municipalities. The state handles driving licences, nautical and aviation licences, immigration and most taxes; the communities run health, education and their own taxes; provinces and municipalities run local services.",
+  "website": "https://administracion.gob.es"
+ },
+ "levels": [
+  {
+   "level": "state",
+   "name": "Comunidades autónomas",
+   "count": 17,
+   "notes": "Plus the autonomous cities of Ceuta and Melilla."
+  },
+  {
+   "level": "province",
+   "name": "Provincias",
+   "count": 50
+  },
+  {
+   "level": "municipality",
+   "name": "Municipios",
+   "count": 8132,
+   "notes": "INE, municipalities by province and autonomous community: https://ine.es/daco/daco42/codmun/cod_num_muni_provincia_ccaa.htm"
+  }
+ ],
+ "legal_framework": [
+  {
+   "title": "Real Decreto 875/2014: titulaciones náuticas para el gobierno de las embarcaciones de recreo",
+   "kind": "regulation",
+   "url": "https://boe.gob.es/buscar/pdf/2014/BOE-A-2014-10344-consolidado.pdf",
+   "summary": "The nautical licences for recreational boats (such as the PER, Patrón de Embarcaciones de Recreo) and how to obtain them.",
+   "topics": [
+    "boater_license"
+   ]
+  },
+  {
+   "title": "Ley 28/2022 (Ley de startups): visa and residence for international remote workers",
+   "kind": "statute",
+   "url": "https://www.boe.es/eli/es/l/2022/12/21/28/con",
+   "summary": "Adds the international remote worker (teletrabajador de carácter internacional) to Ley 14/2013: a visa of up to one year, or a residence authorisation of up to three years.",
+   "topics": [
+    "immigration_visas",
+    "residency"
+   ]
+  }
+ ],
+ "authorities": [
+  {
+   "id": "es-dgt",
+   "name": "Dirección General de Tráfico (DGT)",
+   "local_name": "Dirección General de Tráfico",
+   "kind": "agency",
+   "level": "national",
+   "jurisdiction": "es",
+   "website": "https://www.dgt.es",
+   "summary": "Issues, renews and replaces driving licences, runs the driving tests and the vehicle register.",
+   "digital": [
+    {
+     "name": "Sede electrónica de la DGT",
+     "kind": "portal",
+     "url": "https://sede.dgt.gob.es"
+    },
+    {
+     "name": "miDGT app",
+     "kind": "app",
+     "url": "https://sede.dgt.gob.es/export/sites/dgt/en/appmidgt/index.html",
+     "notes": "Carries the driving licence and vehicle papers on a phone."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://sede.dgt.gob.es/es/permisos-de-conducir/obtencion-y-gestion-de-permisos/",
+     "title": "DGT: Obtención, renovación y duplicado de permisos"
+    },
+    {
+     "url": "https://www.dgt.es/nuestros-servicios/conoce-todos-los-tramites/",
+     "title": "DGT: Conoce todos los trámites"
+    }
+   ],
+   "checked": "2026-11-21"
+  },
+  {
+   "id": "es-dgmm",
+   "name": "Dirección General de la Marina Mercante",
+   "kind": "agency",
+   "level": "national",
+   "jurisdiction": "es",
+   "website": "https://www.transportes.gob.es/marina-mercante",
+   "summary": "Part of the Ministry of Transport and Sustainable Mobility. Sets and examines the nautical licences for recreational boats, through the maritime captaincies.",
+   "sources": [
+    {
+     "url": "https://boe.es/boe/dias/2026/01/09/pdfs/BOE-A-2026-510.pdf",
+     "title": "BOE-A-2026-510: 2026 exams for recreational nautical licences"
+    },
+    {
+     "url": "https://boe.gob.es/buscar/pdf/2014/BOE-A-2014-10344-consolidado.pdf",
+     "title": "Real Decreto 875/2014 (consolidated)"
+    }
+   ],
+   "checked": "2026-11-21"
+  },
+  {
+   "id": "es-aesa",
+   "name": "Agencia Estatal de Seguridad Aérea (AESA)",
+   "kind": "regulator",
+   "level": "national",
+   "jurisdiction": "es",
+   "website": "https://www.seguridadaerea.gob.es",
+   "summary": "Spain's aviation safety agency: issues pilot licences under the EU rules (Part-FCL) and national ones such as the ultralight (ULM) licence.",
+   "sources": [
+    {
+     "url": "https://www.seguridadaerea.gob.es/es/ambitos/licencias-y-medicina-aeronautica/licencias-al-personal-de-vuelo/licencia-de-piloto-de-ulm",
+     "title": "AESA: Licencia de piloto de ULM"
+    },
+    {
+     "url": "https://www.boe.es/boe/dias/2025/09/06/pdfs/BOE-A-2025-17756.pdf",
+     "title": "BOE-A-2025-17756: AESA theory exams for licences"
+    }
+   ],
+   "checked": "2026-11-21"
+  },
+  {
+   "id": "es-uge",
+   "name": "Unidad de Grandes Empresas y Colectivos Estratégicos (UGE)",
+   "kind": "agency",
+   "level": "national",
+   "jurisdiction": "es",
+   "website": "https://www.inclusion.gob.es/web/unidadgrandesempresas",
+   "summary": "Part of the Ministry of Inclusion, Social Security and Migration. Decides residence authorisations for international remote workers applying from inside Spain.",
+   "sources": [
+    {
+     "url": "https://bibliovirtual.inclusion.gob.es/documents/d/unidadgrandesempresas/nomadas-digitales-faqs-espanol",
+     "title": "UGE: Preguntas frecuentes, teletrabajadores internacionales"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "es-dgt",
+   "topic": "driver_license",
+   "audience": [
+    "person"
+   ],
+   "what": "Issues, renews and replaces driving licences and runs the theory and practical tests.",
+   "how": "Book the test through a driving school or on the DGT's electronic office; renew before the licence expires; the licence is posted home.",
+   "url": "https://sede.dgt.gob.es/es/permisos-de-conducir/obtencion-y-gestion-de-permisos/",
+   "sources": [
+    {
+     "url": "https://sede.dgt.gob.es/es/permisos-de-conducir/obtencion-y-gestion-de-permisos/",
+     "title": "DGT: Obtención, renovación y duplicado de permisos"
+    }
+   ],
+   "checked": "2026-11-21"
+  },
+  {
+   "authority": "es-dgt",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Registers vehicles and their transfers.",
+   "url": "https://www.dgt.es/nuestros-servicios/conoce-todos-los-tramites/",
+   "sources": [
+    {
+     "url": "https://www.dgt.es/nuestros-servicios/conoce-todos-los-tramites/",
+     "title": "DGT: Conoce todos los trámites"
+    }
+   ],
+   "checked": "2026-11-21"
+  },
+  {
+   "authority": "es-dgmm",
+   "topic": "boater_license",
+   "audience": [
+    "person"
+   ],
+   "what": "Recreational boat licences (such as the PER, Patrón de Embarcaciones de Recreo), set by Real Decreto 875/2014, with theory exams called each year.",
+   "url": "https://www.transportes.gob.es/marina-mercante/titulaciones/titulaciones-de-recreo",
+   "sources": [
+    {
+     "url": "https://boe.es/boe/dias/2026/01/09/pdfs/BOE-A-2026-510.pdf",
+     "title": "BOE-A-2026-510"
+    }
+   ],
+   "checked": "2026-11-21"
+  },
+  {
+   "authority": "es-aesa",
+   "topic": "pilot_license",
+   "audience": [
+    "person"
+   ],
+   "what": "Pilot licences: EU Part-FCL licences (LAPL, PPL, sailplane, balloon, CPL, ATPL) and the national ultralight (ULM) licence.",
+   "url": "https://www.seguridadaerea.gob.es",
+   "sources": [
+    {
+     "url": "https://www.seguridadaerea.gob.es/preguntas-frecuentes?page=42",
+     "title": "AESA: Preguntas frecuentes"
+    }
+   ],
+   "checked": "2026-11-21"
+  },
+  {
+   "authority": "es-uge",
+   "topic": "residency",
+   "audience": [
+    "person"
+   ],
+   "what": "Residence authorisation for international remote workers (often called the digital nomad visa): up to three years when applying from Spain; from abroad, a consulate issues a visa of up to one year.",
+   "url": "https://www.inclusion.gob.es/web/unidadgrandesempresas",
+   "sources": [
+    {
+     "url": "https://bibliovirtual.inclusion.gob.es/documents/d/unidadgrandesempresas/nomadas-digitales-faqs-espanol",
+     "title": "UGE FAQ"
+    },
+    {
+     "url": "https://exteriores.gob.es/Consulados/santiagodechile/es/ServiciosConsulares/Documents/Requisitos visado TEL.pdf",
+     "title": "Exteriores: Requisitos visado TEL"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

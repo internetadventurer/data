@@ -1,0 +1,118 @@
+# @purpose The criteria every country (and, through `inherit`, its regions and cities) is compared on.
+# @why     Most of these the app already gathers from open sources on a schedule (Wikidata, the World Bank, the final
+#          CIA World Factbook, the UNESCO lists, published rankings). `from` names that claim, so a run never sets it
+#          and the ranking reads the app's current value. The rest are researched in runs/, like any other criterion.
+groups:
+  - id: nature
+    label: Nature
+    description: Parks, protected land, forests, coastline and trails.
+  - id: culture
+    label: Culture and heritage
+    description: World Heritage sites and other recognised culture.
+  - id: wellbeing
+    label: Wellbeing
+    description: How people rate their lives, human development, and published liveability rankings.
+  - id: safety
+    label: Safety
+    description: Violent crime.
+  - id: connectivity
+    label: Connected
+    description: Internet, broadband, mobile and electricity.
+  - id: environment
+    label: Clean environment
+    description: Air quality and renewable energy.
+  - id: economy
+    label: Economy
+    description: Income per person.
+  - id: residency
+    label: Moving there
+    description: Routes to live there, such as a visa for remote workers.
+  - id: people
+    label: People and size
+    description: Population, area, density and how urban it is. Shown, not scored.
+  - id: visitors
+    label: Visitors
+    description: How many people visit. Shown, not scored.
+
+criteria:
+  # ---------------------------------------------------------------------------------------------- people and size
+  - {id: population, label: Population, description: "People living there. Countries and cities from the app's sources; US states and metros researched (Census estimates).", group: people, countries: ["*"], levels: [country, region, metro, city], unit: people, freshness: statistic, from: {claims: population, levels: [country, city]}}
+  - {id: area_km2, label: Area, description: "Total area.", group: people, countries: ["*"], levels: [country], unit: km², freshness: frozen, from: {claims: area_km2}}
+  - {id: density_per_km2, label: Population density, description: "People per square kilometre.", group: people, countries: ["*"], levels: [country], unit: people/km², freshness: statistic, from: {claims: density_per_km2}}
+  - {id: urban_pct, label: Living in cities, description: "Share of people in urban areas.", group: people, countries: ["*"], levels: [country], unit: percent, freshness: statistic, from: {claims: urban_pct}}
+  - {id: tourist_arrivals, label: International visitors, description: "Arrivals of international visitors in a year.", group: visitors, countries: ["*"], levels: [country], unit: arrivals, freshness: statistic, from: {claims: tourist_arrivals}}
+  # ------------------------------------------------------------------------------------------- economy and cost
+  - {id: gdp_per_capita, label: Income per person, description: "GDP per person, in US dollars.", group: economy, countries: ["*"], levels: [country], unit: USD, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: gdp_per_capita}}
+  - {id: price_level, label: Price level, description: "Prices compared with the US at market exchange rates (the US is 1). Lower is cheaper for someone earning in dollars.", group: cost, countries: ["*"], levels: [country], unit: ratio, better: lower, read: number, freshness: statistic, inherit: true, from: {claims: price_level}}
+  # ---------------------------------------------------------------------------------------------------- health
+  - {id: life_expectancy, label: Life expectancy, description: "Years at birth. Countries from the World Bank; US states researched (CDC state life tables).", group: health, countries: ["*"], levels: [country, region, metro], unit: years, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: life_expectancy, levels: [country]}}
+  - {id: infant_mortality_per_1000, label: Infant mortality, description: "Deaths before age 1 per 1,000 live births.", group: health, countries: ["*"], levels: [country], unit: "per 1,000 live births", better: lower, read: number, freshness: statistic, inherit: true, from: {claims: infant_mortality_per_1000}}
+  - {id: physicians_per_1000, label: Doctors, description: "Physicians per 1,000 people.", group: health, countries: ["*"], levels: [country], unit: "per 1,000 people", better: higher, read: number, freshness: statistic, inherit: true, from: {claims: physicians_per_1000}}
+  - {id: hospital_beds_per_1000, label: Hospital beds, description: "Beds per 1,000 people.", group: health, countries: ["*"], levels: [country], unit: "per 1,000 people", better: higher, read: number, freshness: statistic, inherit: true, from: {claims: hospital_beds_per_1000}}
+  - {id: safe_water_pct, label: Safe drinking water, description: "Share of people with safely managed drinking water.", group: health, countries: ["*"], levels: [country], unit: percent, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: safe_water_pct}}
+  # ---------------------------------------------------------------------------------------------------- safety
+  - {id: homicides_per_100k, label: Homicide rate, description: "Intentional homicides per 100,000 people.", group: safety, countries: ["*"], levels: [country], unit: "per 100,000 people", better: lower, read: number, freshness: statistic, inherit: true, from: {claims: homicides_per_100k}}
+  # ------------------------------------------------------------------------------------------------- wellbeing
+  - {id: hdi, label: Human Development Index, description: "UNDP's index of health, education and income, 0 to 1.", group: wellbeing, countries: ["*"], levels: [country], unit: index 0-1, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: hdi}}
+  - {id: happiness_rank, label: World Happiness Report rank, description: "Rank in the World Happiness Report (life evaluations). Rank and year only.", group: wellbeing, countries: ["*"], levels: [country], unit: rank, better: lower, read: number, freshness: ranking, inherit: true, from: {claims: rank.world_happiness, field: rank}}
+  - {id: happy_city_rank, label: Happy City Index rank, description: "Rank in the Happy City Index. Rank and year only.", group: wellbeing, countries: ["*"], levels: [city], unit: rank, better: lower, read: number, freshness: ranking, from: {claims: rank.happy_city, field: rank}}
+  - {id: eiu_liveability_rank, label: EIU Global Liveability rank, description: "Rank in the Economist Intelligence Unit's Global Liveability Index. Rank and year only.", group: wellbeing, countries: ["*"], levels: [city], unit: rank, better: lower, read: number, freshness: ranking, from: {claims: rank.eiu_liveability, field: rank}}
+  - {id: monocle_rank, label: Monocle Quality of Life rank, description: "Rank in Monocle's Quality of Life Survey. Rank and year only.", group: wellbeing, countries: ["*"], levels: [city], unit: rank, better: lower, read: number, freshness: ranking, from: {claims: rank.monocle_qol, field: rank}}
+  - {id: oxford_cities_rank, label: Oxford Economics Global Cities rank, description: "Rank in the Oxford Economics Global Cities Index. Rank and year only.", group: wellbeing, countries: ["*"], levels: [city], unit: rank, better: lower, read: number, freshness: ranking, from: {claims: rank.oxford_cities, field: rank}}
+  - {id: usnews_states_rank, label: US News Best States rank, description: "Rank in US News & World Report's Best States. Rank and year only.", group: wellbeing, countries: [us], levels: [region], unit: rank, better: lower, read: number, freshness: ranking, from: {claims: rank.usnews_states, field: rank}}
+  - {id: wallethub_happiest_rank, label: WalletHub happiest states rank, description: "Rank in WalletHub's Happiest States. Rank and year only.", group: wellbeing, countries: [us], levels: [region], unit: rank, better: lower, read: number, freshness: ranking, from: {claims: rank.wallethub_happiest, field: rank}}
+  # ---------------------------------------------------------------------------------------------- connectivity
+  - {id: internet_users_pct, label: People online, description: "Share of people using the internet.", group: connectivity, countries: ["*"], levels: [country], unit: percent, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: internet_users_pct}}
+  - {id: broadband_per_100, label: Home broadband, description: "Fixed broadband subscriptions per 100 people.", group: connectivity, countries: ["*"], levels: [country], unit: per 100 people, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: broadband_per_100}}
+  - {id: mobile_per_100, label: Mobile phones, description: "Mobile subscriptions per 100 people.", group: connectivity, countries: ["*"], levels: [country], unit: per 100 people, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: mobile_per_100}}
+  - {id: electricity_access_pct, label: Electricity, description: "Share of people with electricity.", group: connectivity, countries: ["*"], levels: [country], unit: percent, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: electricity_access_pct}}
+  # ----------------------------------------------------------------------------------------------- environment
+  - {id: pm25, label: Fine-particle air pollution, description: "Mean yearly exposure to PM2.5.", group: environment, countries: ["*"], levels: [country], unit: µg/m³, better: lower, read: number, freshness: statistic, inherit: true, from: {claims: pm25}}
+  - {id: renewable_energy_pct, label: Renewable energy, description: "Share of final energy use from renewables.", group: environment, countries: ["*"], levels: [country], unit: percent, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: renewable_energy_pct}}
+  # ---------------------------------------------------------------------------------------------------- nature
+  - {id: forest_pct, label: Forest, description: "Share of land under forest.", group: nature, countries: ["*"], levels: [country], unit: percent, better: higher, read: number, freshness: statistic, from: {claims: forest_pct}}
+  - {id: national_parks_count, label: National parks, description: "National parks recorded in Wikidata.", group: nature, countries: ["*"], levels: [country], unit: parks, better: higher, read: number, freshness: count, from: {claims: national_parks}}
+  - {id: natural_heritage_sites, label: Natural World Heritage sites, description: "Natural and mixed sites on UNESCO's World Heritage List.", group: nature, countries: ["*"], levels: [country], unit: sites, better: higher, read: number, freshness: count, from: {claims: unesco_natural_sites}}
+  - {id: biosphere_reserves, label: UNESCO Biosphere Reserves, description: "Reserves in UNESCO's Man and the Biosphere programme.", group: nature, countries: ["*"], levels: [country], unit: reserves, better: higher, read: number, freshness: count, from: {claims: biosphere_reserves}}
+  - {id: global_geoparks, label: UNESCO Global Geoparks, description: "Geoparks UNESCO recognises.", group: nature, countries: ["*"], levels: [country], unit: geoparks, better: higher, read: number, freshness: count, from: {claims: global_geoparks}}
+  - {id: botanical_gardens, label: Botanical gardens, description: "Botanical gardens recorded in Wikidata.", group: nature, countries: ["*"], levels: [country], unit: gardens, better: higher, read: number, freshness: count, from: {claims: botanical_gardens}}
+  - {id: coastline_km, label: Coastline, description: "Length of coastline (the final Factbook).", group: nature, countries: ["*"], levels: [country], unit: km, better: higher, read: number, freshness: frozen, from: {claims: coastline_km}}
+  - {id: long_distance_trails, label: Long-distance trails, description: "Long-distance walking routes mapped in OpenStreetMap.", group: nature, countries: ["*"], levels: [country], unit: trails, better: higher, read: number, freshness: count, from: {claims: long_distance_trails}}
+  # --------------------------------------------------------------------------------------------------- culture
+  - {id: world_heritage_sites, label: World Heritage sites, description: "Every site on UNESCO's World Heritage List.", group: culture, countries: ["*"], levels: [country], unit: sites, better: higher, read: number, freshness: count, from: {claims: world_heritage_sites}}
+  - {id: cultural_heritage_sites, label: Cultural World Heritage sites, description: "Cultural sites on UNESCO's World Heritage List.", group: culture, countries: ["*"], levels: [country], unit: sites, better: higher, read: number, freshness: count, from: {claims: unesco_cultural_sites}}
+  - {id: tentative_sites, label: UNESCO Tentative List, description: "Sites a country has put forward for the World Heritage List.", group: culture, countries: ["*"], levels: [country], unit: sites, freshness: count, from: {claims: unesco_tentative_sites}}
+  # ---------------------------------------------------------------------------------------------- researched
+  - id: digital_nomad_visa
+    label: Visa for remote workers
+    description: "Whether the country offers a visa or permit for people who work remotely for employers or clients abroad (often called a digital nomad visa). The value names the scheme."
+    group: residency
+    countries: ["*"]
+    levels: [country]
+    unit: text
+    better: higher
+    read: presence
+    freshness: rule
+    suggested_sources: ["The government's immigration or foreign ministry page for the scheme"]
+  - id: us_national_parks
+    label: National parks (NPS)
+    description: "The National Park Service's national parks (the parks named National Park, not every NPS unit) that lie at least partly in the state."
+    group: nature
+    countries: [us]
+    levels: [region]
+    unit: list
+    better: higher
+    read: count
+    freshness: count
+    suggested_sources: ["nps.gov", "Wikipedia: List of national parks of the United States"]
+  - id: us_world_heritage_sites
+    label: World Heritage sites
+    description: "Sites on UNESCO's World Heritage List that lie at least partly in the state."
+    group: culture
+    countries: [us]
+    levels: [region]
+    unit: list
+    better: higher
+    read: count
+    freshness: count
+    suggested_sources: ["whc.unesco.org", "Wikipedia: List of World Heritage Sites in the United States"]

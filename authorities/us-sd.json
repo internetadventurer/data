@@ -1,0 +1,49 @@
+{
+ "jurisdiction": {
+  "id": "us-sd",
+  "name": "South Dakota",
+  "level": "state",
+  "cc": "US",
+  "parent": "us",
+  "place": "US-SD",
+  "admin_name": "State",
+  "summary": "South Dakota: who handles what. Started with driver licensing; add more authorities with their sources."
+ },
+ "authorities": [
+  {
+   "id": "us-sd-driver-licensing",
+   "name": "South Dakota Driver Services",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-sd",
+   "website": "https://dps.sd.gov/driver-licensing",
+   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-sd-driver-licensing",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
+   "url": "https://dps.sd.gov/driver-licensing",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+name: A value is wrong or out of date
+description: Tell us which place, which fact, and where the right value is published.
+labels: [data]
+body:
+  - {type: input, id: place, attributes: {label: Place, description: "Name or id (US-FL, FR, msa-41860)"}, validations: {required: true}}
+  - {type: input, id: criterion, attributes: {label: Fact, description: "The criterion id or its label on the site"}, validations: {required: true}}
+  - {type: input, id: value, attributes: {label: The right value}}
+  - {type: input, id: source, attributes: {label: Source, description: "A link to the page that shows it (an official one if you can)"}, validations: {required: true}}

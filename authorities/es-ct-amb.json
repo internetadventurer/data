@@ -1,0 +1,20 @@
+{
+  "jurisdiction": {
+    "id": "es-ct-amb",
+    "name": "Barcelona Metropolitan Area",
+    "local_name": "Àrea Metropolitana de Barcelona (AMB)",
+    "level": "metropolitan",
+    "cc": "ES",
+    "parent": "es-ct-barcelona-province",
+    "wikidata": null,
+    "admin_name": "Àrea metropolitana",
+    "summary": "Metropolitan administration for Barcelona and neighbouring municipalities. Entries for its services (transport, water cycle, waste, planning, metropolitan tax) still need official sources.",
+    "website": null
+  },
+  "levels": [],
+  "legal_framework": [],
+  "authorities": [],
+  "responsibilities": [],
+  "rates": [],
+  "districts": []
+}

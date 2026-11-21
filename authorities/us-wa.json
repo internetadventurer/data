@@ -1,0 +1,49 @@
+{
+ "jurisdiction": {
+  "id": "us-wa",
+  "name": "Washington",
+  "level": "state",
+  "cc": "US",
+  "parent": "us",
+  "place": "US-WA",
+  "admin_name": "State",
+  "summary": "Washington: who handles what. Started with driver licensing; add more authorities with their sources."
+ },
+ "authorities": [
+  {
+   "id": "us-wa-driver-licensing",
+   "name": "Washington Department of Licensing",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wa",
+   "website": "https://www.dol.wa.gov/",
+   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-wa-driver-licensing",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
+   "url": "https://www.dol.wa.gov/",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

@@ -1,0 +1,586 @@
+# Imported from Alyrova's open places data by scripts/import_alyrova.py. Edit here; re-importing rewrites it.
+groups:
+- id: taxes
+  label: Tax burden
+  description: 'What a person pays: income, gains, estate, sales and property taxes.'
+- id: legal
+  label: Legal protections
+  description: How the law protects a home, a domicile and a trust.
+- id: cost
+  label: Cost of living
+  description: Prices, homes, rent and income.
+- id: quality
+  label: Quality of life
+  description: Life expectancy, crime, clean air, broadband and commutes.
+- id: health
+  label: Health care
+  description: Doctors, health insurance and how to buy it.
+- id: risk
+  label: Natural hazards
+  description: Floods, storms, fire and other natural hazards.
+- id: transport
+  label: Travel, boats and aircraft
+  description: Boats, aircraft and the big airports.
+- id: nomad
+  label: Living on the road
+  description: Registering a car and voting from a mail address, for people who live on the road.
+- id: company-tax
+  label: Company taxes
+  description: 'What a company pays: corporate, gross receipts, franchise and pass-through taxes.'
+- id: company-fees
+  label: Company fees
+  description: What it costs to form and keep a company.
+- id: employing
+  label: Employing people
+  description: Minimum wage, unemployment insurance and non-compete rules.
+- id: standard
+  label: Standard metrics
+  description: 'Population, heating and cooling days: shown, not scored.'
+criteria:
+- id: income_tax_top_rate
+  label: Top income tax rate
+  description: The state's top rate on wages. 0 if it has none.
+  group: taxes
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  unit: percent
+  better: lower
+  read: number
+  set_by: region
+  freshness: tax-rate
+- id: capital_gains
+  label: Tax on capital gains
+  description: 'Scored as yes or no: whether the state taxes gains.'
+  group: taxes
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  unit: text
+  better: lower
+  read: presence
+  set_by: region
+  freshness: tax-rate
+- id: estate_tax
+  label: Estate tax
+  description: 'Scored as yes or no: whether the state has one.'
+  group: taxes
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  unit: text
+  better: lower
+  read: presence
+  set_by: region
+  freshness: tax-rate
+- id: inheritance_tax
+  label: Inheritance tax
+  description: 'Scored as yes or no: whether the state has one.'
+  group: taxes
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  unit: text
+  better: lower
+  read: presence
+  set_by: region
+  freshness: tax-rate
+- id: sales_tax_state_rate
+  label: State sales tax
+  description: The state's own rate.
+  group: taxes
+  lens: both
+  countries:
+  - us
+  levels:
+  - region
+  unit: percent
+  better: lower
+  read: number
+  set_by: region
+  freshness: tax-rate
+- id: sales_tax_avg_local_rate
+  label: Average local sales tax
+  description: Added by counties and cities, on average.
+  group: taxes
+  lens: both
+  countries:
+  - us
+  levels:
+  - region
+  unit: percent
+  better: lower
+  read: number
+  set_by: city
+  freshness: tax-rate
+- id: property_tax_effective_rate
+  label: Property tax, effective rate
+  description: Median tax paid as a share of median home value.
+  group: taxes
+  lens: both
+  countries:
+  - us
+  levels:
+  - region
+  unit: percent
+  better: lower
+  read: number
+  set_by: city
+  freshness: tax-rate
+- id: local_income_tax
+  label: City or county income tax
+  description: Scored as yes or no.
+  group: taxes
+  lens: person
+  countries:
+  - us
+  levels:
+  - metro
+  unit: text
+  better: lower
+  read: presence
+  set_by: city
+  freshness: tax-rate
+- id: homestead_protection
+  label: Homestead protection
+  description: How far the home is protected from creditors.
+  group: legal
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  unit: text
+  set_by: region
+  freshness: rule
+- id: domicile_declaration
+  label: Declaration of domicile
+  description: Whether the state has a filing to declare it home.
+  group: legal
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  unit: text
+  set_by: region
+  freshness: rule
+- id: trust_friendly
+  label: Trust law
+  description: Notable trust law, with its statutes.
+  group: legal
+  lens: both
+  countries:
+  - us
+  levels:
+  - region
+  unit: text
+  set_by: region
+  freshness: rule
+- id: llc_formation_fee
+  label: LLC formation fee
+  description: The state's fee to form an LLC.
+  group: company-fees
+  lens: both
+  countries:
+  - us
+  levels:
+  - region
+  unit: usd
+  better: lower
+  read: number
+  set_by: region
+  freshness: fee
+- id: llc_annual_fee
+  label: LLC annual fee
+  description: The yearly report or tax, and when it is due.
+  group: company-fees
+  lens: both
+  countries:
+  - us
+  levels:
+  - region
+  unit: usd
+  better: lower
+  read: number
+  set_by: region
+  freshness: fee
+- id: corporate_formation_fee
+  label: Corporation formation fee
+  description: The state's fee to incorporate.
+  group: company-fees
+  lens: company
+  countries:
+  - us
+  levels:
+  - region
+  unit: usd
+  better: lower
+  read: number
+  set_by: region
+  freshness: fee
+- id: corporate_annual_fee
+  label: Corporation annual fee
+  description: The yearly report fee.
+  group: company-fees
+  lens: company
+  countries:
+  - us
+  levels:
+  - region
+  unit: usd
+  better: lower
+  read: number
+  set_by: region
+  freshness: fee
+- id: corporate_income_tax_top_rate
+  label: Top corporate income tax rate
+  description: 0 if the state has none.
+  group: company-tax
+  lens: company
+  countries:
+  - us
+  levels:
+  - region
+  unit: percent
+  better: lower
+  read: number
+  set_by: region
+  freshness: tax-rate
+- id: gross_receipts_tax
+  label: Gross receipts tax
+  description: 'Scored as yes or no: a tax on sales, not profit.'
+  group: company-tax
+  lens: company
+  countries:
+  - us
+  levels:
+  - region
+  unit: text
+  better: lower
+  read: presence
+  set_by: region
+  freshness: tax-rate
+- id: franchise_tax
+  label: Franchise tax
+  description: Scored as yes or no.
+  group: company-tax
+  lens: company
+  countries:
+  - us
+  levels:
+  - region
+  unit: text
+  better: lower
+  read: presence
+  set_by: region
+  freshness: tax-rate
+- id: pass_through_entity_tax
+  label: Pass-through entity tax
+  description: 'Shown, not scored: a state with no income tax has no need for one.'
+  group: company-tax
+  lens: company
+  countries:
+  - us
+  levels:
+  - region
+  unit: text
+  set_by: region
+  freshness: rule
+- id: minimum_wage_state
+  label: State minimum wage
+  description: 'Scored from the employer''s side: a lower floor costs less. It says nothing about what is fair.'
+  group: employing
+  lens: company
+  countries:
+  - us
+  levels:
+  - region
+  unit: usd-hour
+  better: lower
+  read: number
+  set_by: region
+  freshness: tax-rate
+- id: unemployment_insurance_wage_base
+  label: Unemployment insurance wage base
+  description: The pay per worker the state's unemployment tax applies to.
+  group: employing
+  lens: company
+  countries:
+  - us
+  levels:
+  - region
+  unit: usd
+  better: lower
+  read: number
+  set_by: region
+  freshness: tax-rate
+- id: noncompete_enforceability
+  label: Non-compete rules
+  description: 'Shown, not scored: better or worse depends on who you are.'
+  group: employing
+  lens: company
+  countries:
+  - us
+  levels:
+  - region
+  unit: text
+  set_by: region
+  freshness: rule
+- id: vehicle_registration_nomad
+  label: Registering a vehicle from a mail address
+  description: Whether a mail-forwarding address is enough, and any inspection.
+  group: nomad
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  unit: text
+  set_by: region
+  freshness: rule
+- id: voter_registration_nomad
+  label: Registering to vote with no fixed address
+  description: Whether a mail-forwarding address is enough.
+  group: nomad
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  unit: text
+  set_by: region
+  freshness: rule
+- id: vessel_tax_registration
+  label: 'Boats: tax and registration'
+  description: Sales or use tax, title and registration.
+  group: transport
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  unit: text
+  set_by: region
+  freshness: rule
+- id: aircraft_tax_registration
+  label: 'Aircraft: tax and registration'
+  description: Sales or use tax and state registration.
+  group: transport
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  unit: text
+  set_by: region
+  freshness: rule
+- id: large_hub_airports
+  label: Large-hub airports
+  description: FAA large hubs in or nearest the place. More scores higher.
+  group: transport
+  lens: both
+  countries:
+  - us
+  levels:
+  - region
+  - metro
+  unit: list
+  better: higher
+  read: count
+  freshness: statistic
+- id: rpp_all_items
+  label: Price level
+  description: Regional price parity. The US is 100.
+  group: cost
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  - metro
+  unit: index
+  better: lower
+  read: number
+  freshness: statistic
+- id: median_home_value
+  label: Median home value
+  description: Census ACS.
+  group: cost
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  - metro
+  unit: usd
+  better: lower
+  read: number
+  freshness: statistic
+- id: median_gross_rent
+  label: Median rent
+  description: Per month, Census ACS.
+  group: cost
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  - metro
+  unit: usd-month
+  better: lower
+  read: number
+  freshness: statistic
+- id: median_household_income
+  label: Median household income
+  description: Census ACS. Higher scores higher.
+  group: cost
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  - metro
+  unit: usd
+  better: higher
+  read: number
+  freshness: statistic
+- id: nri_risk_score
+  label: Natural hazard risk
+  description: FEMA National Risk Index. Lower is less risk.
+  group: risk
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  - metro
+  unit: score
+  better: lower
+  read: number
+  freshness: statistic
+- id: nri_top_hazards
+  label: Top hazards
+  description: The three largest, from FEMA.
+  group: risk
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  - metro
+  unit: list
+  freshness: statistic
+- id: violent_crime_rate
+  label: Violent crime
+  description: Per 100,000 people, FBI. Reporting coverage varies.
+  group: quality
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  unit: per-100k
+  better: lower
+  read: number
+  freshness: statistic
+- id: air_quality_days_good
+  label: Days with good air
+  description: Share of days, EPA.
+  group: quality
+  lens: person
+  countries:
+  - us
+  levels:
+  - metro
+  unit: percent
+  better: higher
+  read: number
+  freshness: statistic
+- id: broadband_coverage
+  label: Fast broadband
+  description: Share with 100/20 Mbps or more, FCC.
+  group: quality
+  lens: both
+  countries:
+  - us
+  levels:
+  - region
+  unit: percent
+  better: higher
+  read: number
+  freshness: statistic
+- id: mean_commute_minutes
+  label: Average commute
+  description: Minutes one way, Census ACS.
+  group: quality
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  - metro
+  unit: minutes
+  better: lower
+  read: number
+  freshness: statistic
+- id: cooling_heating_degree_days
+  label: Heating and cooling days
+  description: Shown, not scored.
+  group: standard
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  - metro
+  unit: number
+  freshness: statistic
+- id: physicians_per_100k
+  label: Doctors
+  description: Per 100,000 people.
+  group: health
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  unit: per-100k
+  better: higher
+  read: number
+  freshness: statistic
+- id: uninsured_rate
+  label: People without health insurance
+  description: Share of people, Census ACS.
+  group: health
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  - metro
+  unit: percent
+  better: lower
+  read: number
+  freshness: statistic
+- id: health_insurance_exchange
+  label: Health insurance exchange
+  description: HealthCare.gov or the state's own.
+  group: health
+  lens: person
+  countries:
+  - us
+  levels:
+  - region
+  - metro
+  unit: text
+  set_by: region
+  freshness: rule

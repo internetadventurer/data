@@ -1,0 +1,1389 @@
+{
+ "format": "ia-research/1",
+ "id": "us-states-parks-heritage",
+ "title": "US states: national parks and World Heritage sites",
+ "by": "agent:claude",
+ "method": "agent",
+ "prompt": "research/PROMPT.md",
+ "date": "2026-11-21",
+ "notes": "Lists read from Wikipedia tables (an aggregator, so 'found'): upgrade to 'read' by checking each park on nps.gov and each site on whc.unesco.org. An empty list means the table names none in the state.",
+ "values": {
+  "US-AK": {
+   "us_national_parks": {
+    "value": [
+     "Denali",
+     "Gates of the Arctic",
+     "Glacier Bay",
+     "Katmai",
+     "Kenai Fjords",
+     "Kobuk Valley",
+     "Lake Clark",
+     "Wrangell–St. Elias"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Kluane / Wrangell–St. Elias / Glacier Bay / Tatshenshini-Alsek"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-AL": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-AR": {
+   "us_national_parks": {
+    "value": [
+     "Hot Springs"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-AZ": {
+   "us_national_parks": {
+    "value": [
+     "Grand Canyon",
+     "Petrified Forest",
+     "Saguaro"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Grand Canyon National Park",
+     "The 20th-Century Architecture of Frank Lloyd Wright"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-CA": {
+   "us_national_parks": {
+    "value": [
+     "Channel Islands",
+     "Death Valley",
+     "Joshua Tree",
+     "Kings Canyon",
+     "Lassen Volcanic",
+     "Pinnacles",
+     "Redwood",
+     "Sequoia",
+     "Yosemite"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Redwood National and State Parks",
+     "The 20th-Century Architecture of Frank Lloyd Wright",
+     "Yosemite National Park"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-CO": {
+   "us_national_parks": {
+    "value": [
+     "Black Canyon of the Gunnison",
+     "Great Sand Dunes",
+     "Mesa Verde",
+     "Rocky Mountain"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Mesa Verde National Park"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-CT": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-DC": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-DE": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-FL": {
+   "us_national_parks": {
+    "value": [
+     "Biscayne",
+     "Dry Tortugas",
+     "Everglades"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Everglades National Park",
+     "Okefenokee National Wildlife Refuge"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-GA": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Okefenokee National Wildlife Refuge"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-HI": {
+   "us_national_parks": {
+    "value": [
+     "Haleakalā",
+     "Hawaiʻi Volcanoes"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Hawaii Volcanoes National Park",
+     "Papahānaumokuākea"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-IA": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-ID": {
+   "us_national_parks": {
+    "value": [
+     "Yellowstone"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Yellowstone National Park"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-IL": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Cahokia Mounds State Historic Site",
+     "The 20th-Century Architecture of Frank Lloyd Wright"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-IN": {
+   "us_national_parks": {
+    "value": [
+     "Indiana Dunes"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-KS": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-KY": {
+   "us_national_parks": {
+    "value": [
+     "Mammoth Cave"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Mammoth Cave National Park"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-LA": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Monumental Earthworks of Poverty Point"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-MA": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-MD": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-ME": {
+   "us_national_parks": {
+    "value": [
+     "Acadia"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-MI": {
+   "us_national_parks": {
+    "value": [
+     "Isle Royale"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-MN": {
+   "us_national_parks": {
+    "value": [
+     "Voyageurs"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-MO": {
+   "us_national_parks": {
+    "value": [
+     "Gateway Arch"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-MS": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-MT": {
+   "us_national_parks": {
+    "value": [
+     "Glacier",
+     "Yellowstone"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Waterton Glacier International Peace Park",
+     "Yellowstone National Park"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-NC": {
+   "us_national_parks": {
+    "value": [
+     "Great Smoky Mountains"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Great Smoky Mountains National Park"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-ND": {
+   "us_national_parks": {
+    "value": [
+     "Theodore Roosevelt"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-NE": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-NH": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-NJ": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-NM": {
+   "us_national_parks": {
+    "value": [
+     "Carlsbad Caverns",
+     "White Sands"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Carlsbad Caverns National Park",
+     "Chaco Culture",
+     "Taos Pueblo"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-NV": {
+   "us_national_parks": {
+    "value": [
+     "Death Valley",
+     "Great Basin"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-NY": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Statue of Liberty",
+     "The 20th-Century Architecture of Frank Lloyd Wright"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-OH": {
+   "us_national_parks": {
+    "value": [
+     "Cuyahoga Valley"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Hopewell Ceremonial Earthworks"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-OK": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-OR": {
+   "us_national_parks": {
+    "value": [
+     "Crater Lake"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-PA": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Independence Hall",
+     "Moravian Church Settlements",
+     "The 20th-Century Architecture of Frank Lloyd Wright"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-RI": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-SC": {
+   "us_national_parks": {
+    "value": [
+     "Congaree"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-SD": {
+   "us_national_parks": {
+    "value": [
+     "Badlands",
+     "Wind Cave"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-TN": {
+   "us_national_parks": {
+    "value": [
+     "Great Smoky Mountains"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Great Smoky Mountains National Park"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-TX": {
+   "us_national_parks": {
+    "value": [
+     "Big Bend",
+     "Guadalupe Mountains"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "San Antonio Missions"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-UT": {
+   "us_national_parks": {
+    "value": [
+     "Arches",
+     "Bryce Canyon",
+     "Canyonlands",
+     "Capitol Reef",
+     "Zion"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-VA": {
+   "us_national_parks": {
+    "value": [
+     "Shenandoah"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Monticello and the University of Virginia in Charlottesville"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-VT": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-WA": {
+   "us_national_parks": {
+    "value": [
+     "Mount Rainier",
+     "North Cascades",
+     "Olympic"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Olympic National Park"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-WI": {
+   "us_national_parks": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "The 20th-Century Architecture of Frank Lloyd Wright"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-WV": {
+   "us_national_parks": {
+    "value": [
+     "New River Gorge"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "US-WY": {
+   "us_national_parks": {
+    "value": [
+     "Grand Teton",
+     "Yellowstone"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list (63 parks in its table; its introduction counts 64, so a newly designated park may be missing). A park across states counts in each.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+     "publisher": "Wikipedia (list of national parks, citing the NPS)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   },
+   "us_world_heritage_sites": {
+    "value": [
+     "Yellowstone National Park"
+    ],
+    "as_of": "2026-11",
+    "note": "Read from Wikipedia's list of inscribed sites (27). A serial or cross-border site counts in each state it lies in.",
+    "source": {
+     "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_the_United_States",
+     "publisher": "Wikipedia (list of World Heritage Sites in the United States, citing UNESCO)",
+     "status": "found",
+     "checked": "2026-11-21"
+    }
+   }
+  }
+ }
+}

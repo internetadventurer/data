@@ -1,0 +1,2049 @@
+# Every country and territory with an ISO 3166-1 code, from the country-codes dataset (ODC-PDDL)
+# by scripts/countries.py. The US is in us.yaml.
+places:
+- id: AD
+  level: country
+  country: ad
+  parent: null
+  name: Andorra
+  codes:
+    iso3: AND
+    m49: '20'
+- id: AE
+  level: country
+  country: ae
+  parent: null
+  name: United Arab Emirates
+  codes:
+    iso3: ARE
+    m49: '784'
+- id: AF
+  level: country
+  country: af
+  parent: null
+  name: Afghanistan
+  codes:
+    iso3: AFG
+    m49: '4'
+- id: AG
+  level: country
+  country: ag
+  parent: null
+  name: Antigua & Barbuda
+  codes:
+    iso3: ATG
+    m49: '28'
+- id: AI
+  level: country
+  country: ai
+  parent: null
+  name: Anguilla
+  codes:
+    iso3: AIA
+    m49: '660'
+    status: Territory of GB
+- id: AL
+  level: country
+  country: al
+  parent: null
+  name: Albania
+  codes:
+    iso3: ALB
+    m49: '8'
+- id: AM
+  level: country
+  country: am
+  parent: null
+  name: Armenia
+  codes:
+    iso3: ARM
+    m49: '51'
+- id: AO
+  level: country
+  country: ao
+  parent: null
+  name: Angola
+  codes:
+    iso3: AGO
+    m49: '24'
+- id: AQ
+  level: country
+  country: aq
+  parent: null
+  name: Antarctica
+  codes:
+    iso3: ATA
+    m49: '10'
+    status: International
+- id: AR
+  level: country
+  country: ar
+  parent: null
+  name: Argentina
+  codes:
+    iso3: ARG
+    m49: '32'
+- id: AS
+  level: country
+  country: as
+  parent: null
+  name: American Samoa
+  codes:
+    iso3: ASM
+    m49: '16'
+    status: Territory of US
+- id: AT
+  level: country
+  country: at
+  parent: null
+  name: Austria
+  codes:
+    iso3: AUT
+    m49: '40'
+- id: AU
+  level: country
+  country: au
+  parent: null
+  name: Australia
+  codes:
+    iso3: AUS
+    m49: '36'
+- id: AW
+  level: country
+  country: aw
+  parent: null
+  name: Aruba
+  codes:
+    iso3: ABW
+    m49: '533'
+    status: Part of NL
+- id: AX
+  level: country
+  country: ax
+  parent: null
+  name: Åland Islands
+  codes:
+    iso3: ALA
+    m49: '248'
+    status: Part of FI
+- id: AZ
+  level: country
+  country: az
+  parent: null
+  name: Azerbaijan
+  codes:
+    iso3: AZE
+    m49: '31'
+- id: BA
+  level: country
+  country: ba
+  parent: null
+  name: Bosnia
+  codes:
+    iso3: BIH
+    m49: '70'
+- id: BB
+  level: country
+  country: bb
+  parent: null
+  name: Barbados
+  codes:
+    iso3: BRB
+    m49: '52'
+- id: BD
+  level: country
+  country: bd
+  parent: null
+  name: Bangladesh
+  codes:
+    iso3: BGD
+    m49: '50'
+- id: BE
+  level: country
+  country: be
+  parent: null
+  name: Belgium
+  codes:
+    iso3: BEL
+    m49: '56'
+- id: BF
+  level: country
+  country: bf
+  parent: null
+  name: Burkina Faso
+  codes:
+    iso3: BFA
+    m49: '854'
+- id: BG
+  level: country
+  country: bg
+  parent: null
+  name: Bulgaria
+  codes:
+    iso3: BGR
+    m49: '100'
+- id: BH
+  level: country
+  country: bh
+  parent: null
+  name: Bahrain
+  codes:
+    iso3: BHR
+    m49: '48'
+- id: BI
+  level: country
+  country: bi
+  parent: null
+  name: Burundi
+  codes:
+    iso3: BDI
+    m49: '108'
+- id: BJ
+  level: country
+  country: bj
+  parent: null
+  name: Benin
+  codes:
+    iso3: BEN
+    m49: '204'
+- id: BL
+  level: country
+  country: bl
+  parent: null
+  name: St. Barthélemy
+  codes:
+    iso3: BLM
+    m49: '652'
+    status: Part of FR
+- id: BM
+  level: country
+  country: bm
+  parent: null
+  name: Bermuda
+  codes:
+    iso3: BMU
+    m49: '60'
+    status: Territory of GB
+- id: BN
+  level: country
+  country: bn
+  parent: null
+  name: Brunei
+  codes:
+    iso3: BRN
+    m49: '96'
+- id: BO
+  level: country
+  country: bo
+  parent: null
+  name: Bolivia
+  codes:
+    iso3: BOL
+    m49: '68'
+- id: BQ
+  level: country
+  country: bq
+  parent: null
+  name: Caribbean Netherlands
+  codes:
+    iso3: BES
+    m49: '535'
+    status: Part of NL
+- id: BR
+  level: country
+  country: br
+  parent: null
+  name: Brazil
+  codes:
+    iso3: BRA
+    m49: '76'
+- id: BS
+  level: country
+  country: bs
+  parent: null
+  name: Bahamas
+  codes:
+    iso3: BHS
+    m49: '44'
+- id: BT
+  level: country
+  country: bt
+  parent: null
+  name: Bhutan
+  codes:
+    iso3: BTN
+    m49: '64'
+- id: BV
+  level: country
+  country: bv
+  parent: null
+  name: Bouvet Island
+  codes:
+    iso3: BVT
+    m49: '74'
+    status: Territory of NO
+- id: BW
+  level: country
+  country: bw
+  parent: null
+  name: Botswana
+  codes:
+    iso3: BWA
+    m49: '72'
+- id: BY
+  level: country
+  country: by
+  parent: null
+  name: Belarus
+  codes:
+    iso3: BLR
+    m49: '112'
+- id: BZ
+  level: country
+  country: bz
+  parent: null
+  name: Belize
+  codes:
+    iso3: BLZ
+    m49: '84'
+- id: CA
+  level: country
+  country: ca
+  parent: null
+  name: Canada
+  codes:
+    iso3: CAN
+    m49: '124'
+- id: CC
+  level: country
+  country: cc
+  parent: null
+  name: Cocos Islands
+  codes:
+    iso3: CCK
+    m49: '166'
+    status: Territory of AU
+- id: CD
+  level: country
+  country: cd
+  parent: null
+  name: Congo - Kinshasa
+  codes:
+    iso3: COD
+    m49: '180'
+- id: CF
+  level: country
+  country: cf
+  parent: null
+  name: Central African Republic
+  codes:
+    iso3: CAF
+    m49: '140'
+- id: CG
+  level: country
+  country: cg
+  parent: null
+  name: Congo - Brazzaville
+  codes:
+    iso3: COG
+    m49: '178'
+- id: CH
+  level: country
+  country: ch
+  parent: null
+  name: Switzerland
+  codes:
+    iso3: CHE
+    m49: '756'
+- id: CI
+  level: country
+  country: ci
+  parent: null
+  name: Côte d’Ivoire
+  codes:
+    iso3: CIV
+    m49: '384'
+- id: CK
+  level: country
+  country: ck
+  parent: null
+  name: Cook Islands
+  codes:
+    iso3: COK
+    m49: '184'
+    status: Associated with NZ
+- id: CL
+  level: country
+  country: cl
+  parent: null
+  name: Chile
+  codes:
+    iso3: CHL
+    m49: '152'
+- id: CM
+  level: country
+  country: cm
+  parent: null
+  name: Cameroon
+  codes:
+    iso3: CMR
+    m49: '120'
+- id: CN
+  level: country
+  country: cn
+  parent: null
+  name: China
+  codes:
+    iso3: CHN
+    m49: '156'
+- id: CO
+  level: country
+  country: co
+  parent: null
+  name: Colombia
+  codes:
+    iso3: COL
+    m49: '170'
+- id: CR
+  level: country
+  country: cr
+  parent: null
+  name: Costa Rica
+  codes:
+    iso3: CRI
+    m49: '188'
+- id: CU
+  level: country
+  country: cu
+  parent: null
+  name: Cuba
+  codes:
+    iso3: CUB
+    m49: '192'
+- id: CV
+  level: country
+  country: cv
+  parent: null
+  name: Cape Verde
+  codes:
+    iso3: CPV
+    m49: '132'
+- id: CW
+  level: country
+  country: cw
+  parent: null
+  name: Curaçao
+  codes:
+    iso3: CUW
+    m49: '531'
+    status: Part of NL
+- id: CX
+  level: country
+  country: cx
+  parent: null
+  name: Christmas Island
+  codes:
+    iso3: CXR
+    m49: '162'
+    status: Territory of AU
+- id: CY
+  level: country
+  country: cy
+  parent: null
+  name: Cyprus
+  codes:
+    iso3: CYP
+    m49: '196'
+- id: CZ
+  level: country
+  country: cz
+  parent: null
+  name: Czechia
+  codes:
+    iso3: CZE
+    m49: '203'
+- id: DE
+  level: country
+  country: de
+  parent: null
+  name: Germany
+  codes:
+    iso3: DEU
+    m49: '276'
+- id: DJ
+  level: country
+  country: dj
+  parent: null
+  name: Djibouti
+  codes:
+    iso3: DJI
+    m49: '262'
+- id: DK
+  level: country
+  country: dk
+  parent: null
+  name: Denmark
+  codes:
+    iso3: DNK
+    m49: '208'
+- id: DM
+  level: country
+  country: dm
+  parent: null
+  name: Dominica
+  codes:
+    iso3: DMA
+    m49: '212'
+- id: DO
+  level: country
+  country: do
+  parent: null
+  name: Dominican Republic
+  codes:
+    iso3: DOM
+    m49: '214'
+- id: DZ
+  level: country
+  country: dz
+  parent: null
+  name: Algeria
+  codes:
+    iso3: DZA
+    m49: '12'
+- id: EC
+  level: country
+  country: ec
+  parent: null
+  name: Ecuador
+  codes:
+    iso3: ECU
+    m49: '218'
+- id: EE
+  level: country
+  country: ee
+  parent: null
+  name: Estonia
+  codes:
+    iso3: EST
+    m49: '233'
+- id: EG
+  level: country
+  country: eg
+  parent: null
+  name: Egypt
+  codes:
+    iso3: EGY
+    m49: '818'
+- id: EH
+  level: country
+  country: eh
+  parent: null
+  name: Western Sahara
+  codes:
+    iso3: ESH
+    m49: '732'
+    status: In contention
+- id: ER
+  level: country
+  country: er
+  parent: null
+  name: Eritrea
+  codes:
+    iso3: ERI
+    m49: '232'
+- id: ES
+  level: country
+  country: es
+  parent: null
+  name: Spain
+  codes:
+    iso3: ESP
+    m49: '724'
+- id: ET
+  level: country
+  country: et
+  parent: null
+  name: Ethiopia
+  codes:
+    iso3: ETH
+    m49: '231'
+- id: FI
+  level: country
+  country: fi
+  parent: null
+  name: Finland
+  codes:
+    iso3: FIN
+    m49: '246'
+- id: FJ
+  level: country
+  country: fj
+  parent: null
+  name: Fiji
+  codes:
+    iso3: FJI
+    m49: '242'
+- id: FK
+  level: country
+  country: fk
+  parent: null
+  name: Falkland Islands
+  codes:
+    iso3: FLK
+    m49: '238'
+    status: Territory of GB
+- id: FM
+  level: country
+  country: fm
+  parent: null
+  name: Micronesia
+  codes:
+    iso3: FSM
+    m49: '583'
+- id: FO
+  level: country
+  country: fo
+  parent: null
+  name: Faroe Islands
+  codes:
+    iso3: FRO
+    m49: '234'
+    status: Part of DK
+- id: FR
+  level: country
+  country: fr
+  parent: null
+  name: France
+  codes:
+    iso3: FRA
+    m49: '250'
+- id: GA
+  level: country
+  country: ga
+  parent: null
+  name: Gabon
+  codes:
+    iso3: GAB
+    m49: '266'
+- id: GB
+  level: country
+  country: gb
+  parent: null
+  name: UK
+  codes:
+    iso3: GBR
+    m49: '826'
+- id: GD
+  level: country
+  country: gd
+  parent: null
+  name: Grenada
+  codes:
+    iso3: GRD
+    m49: '308'
+- id: GE
+  level: country
+  country: ge
+  parent: null
+  name: Georgia
+  codes:
+    iso3: GEO
+    m49: '268'
+- id: GF
+  level: country
+  country: gf
+  parent: null
+  name: French Guiana
+  codes:
+    iso3: GUF
+    m49: '254'
+    status: Part of FR
+- id: GG
+  level: country
+  country: gg
+  parent: null
+  name: Guernsey
+  codes:
+    iso3: GGY
+    m49: '831'
+    status: Crown dependency of GB
+- id: GH
+  level: country
+  country: gh
+  parent: null
+  name: Ghana
+  codes:
+    iso3: GHA
+    m49: '288'
+- id: GI
+  level: country
+  country: gi
+  parent: null
+  name: Gibraltar
+  codes:
+    iso3: GIB
+    m49: '292'
+    status: Territory of GB
+- id: GL
+  level: country
+  country: gl
+  parent: null
+  name: Greenland
+  codes:
+    iso3: GRL
+    m49: '304'
+    status: Part of DK
+- id: GM
+  level: country
+  country: gm
+  parent: null
+  name: Gambia
+  codes:
+    iso3: GMB
+    m49: '270'
+- id: GN
+  level: country
+  country: gn
+  parent: null
+  name: Guinea
+  codes:
+    iso3: GIN
+    m49: '324'
+- id: GP
+  level: country
+  country: gp
+  parent: null
+  name: Guadeloupe
+  codes:
+    iso3: GLP
+    m49: '312'
+    status: Part of FR
+- id: GQ
+  level: country
+  country: gq
+  parent: null
+  name: Equatorial Guinea
+  codes:
+    iso3: GNQ
+    m49: '226'
+- id: GR
+  level: country
+  country: gr
+  parent: null
+  name: Greece
+  codes:
+    iso3: GRC
+    m49: '300'
+- id: GS
+  level: country
+  country: gs
+  parent: null
+  name: South Georgia & South Sandwich Islands
+  codes:
+    iso3: SGS
+    m49: '239'
+    status: Territory of GB
+- id: GT
+  level: country
+  country: gt
+  parent: null
+  name: Guatemala
+  codes:
+    iso3: GTM
+    m49: '320'
+- id: GU
+  level: country
+  country: gu
+  parent: null
+  name: Guam
+  codes:
+    iso3: GUM
+    m49: '316'
+    status: Territory of US
+- id: GW
+  level: country
+  country: gw
+  parent: null
+  name: Guinea-Bissau
+  codes:
+    iso3: GNB
+    m49: '624'
+- id: GY
+  level: country
+  country: gy
+  parent: null
+  name: Guyana
+  codes:
+    iso3: GUY
+    m49: '328'
+- id: HK
+  level: country
+  country: hk
+  parent: null
+  name: Hong Kong
+  codes:
+    iso3: HKG
+    m49: '344'
+    status: Part of CN
+- id: HM
+  level: country
+  country: hm
+  parent: null
+  name: Heard & McDonald Islands
+  codes:
+    iso3: HMD
+    m49: '334'
+    status: Territory of AU
+- id: HN
+  level: country
+  country: hn
+  parent: null
+  name: Honduras
+  codes:
+    iso3: HND
+    m49: '340'
+- id: HR
+  level: country
+  country: hr
+  parent: null
+  name: Croatia
+  codes:
+    iso3: HRV
+    m49: '191'
+- id: HT
+  level: country
+  country: ht
+  parent: null
+  name: Haiti
+  codes:
+    iso3: HTI
+    m49: '332'
+- id: HU
+  level: country
+  country: hu
+  parent: null
+  name: Hungary
+  codes:
+    iso3: HUN
+    m49: '348'
+- id: ID
+  level: country
+  country: id
+  parent: null
+  name: Indonesia
+  codes:
+    iso3: IDN
+    m49: '360'
+- id: IE
+  level: country
+  country: ie
+  parent: null
+  name: Ireland
+  codes:
+    iso3: IRL
+    m49: '372'
+- id: IL
+  level: country
+  country: il
+  parent: null
+  name: Israel
+  codes:
+    iso3: ISR
+    m49: '376'
+- id: IM
+  level: country
+  country: im
+  parent: null
+  name: Isle of Man
+  codes:
+    iso3: IMN
+    m49: '833'
+    status: Crown dependency of GB
+- id: IN
+  level: country
+  country: in
+  parent: null
+  name: India
+  codes:
+    iso3: IND
+    m49: '356'
+- id: IO
+  level: country
+  country: io
+  parent: null
+  name: British Indian Ocean Territory
+  codes:
+    iso3: IOT
+    m49: '86'
+    status: Territory of GB
+- id: IQ
+  level: country
+  country: iq
+  parent: null
+  name: Iraq
+  codes:
+    iso3: IRQ
+    m49: '368'
+- id: IR
+  level: country
+  country: ir
+  parent: null
+  name: Iran
+  codes:
+    iso3: IRN
+    m49: '364'
+- id: IS
+  level: country
+  country: is
+  parent: null
+  name: Iceland
+  codes:
+    iso3: ISL
+    m49: '352'
+- id: IT
+  level: country
+  country: it
+  parent: null
+  name: Italy
+  codes:
+    iso3: ITA
+    m49: '380'
+- id: JE
+  level: country
+  country: je
+  parent: null
+  name: Jersey
+  codes:
+    iso3: JEY
+    m49: '832'
+    status: Crown dependency of GB
+- id: JM
+  level: country
+  country: jm
+  parent: null
+  name: Jamaica
+  codes:
+    iso3: JAM
+    m49: '388'
+- id: JO
+  level: country
+  country: jo
+  parent: null
+  name: Jordan
+  codes:
+    iso3: JOR
+    m49: '400'
+- id: JP
+  level: country
+  country: jp
+  parent: null
+  name: Japan
+  codes:
+    iso3: JPN
+    m49: '392'
+- id: KE
+  level: country
+  country: ke
+  parent: null
+  name: Kenya
+  codes:
+    iso3: KEN
+    m49: '404'
+- id: KG
+  level: country
+  country: kg
+  parent: null
+  name: Kyrgyzstan
+  codes:
+    iso3: KGZ
+    m49: '417'
+- id: KH
+  level: country
+  country: kh
+  parent: null
+  name: Cambodia
+  codes:
+    iso3: KHM
+    m49: '116'
+- id: KI
+  level: country
+  country: ki
+  parent: null
+  name: Kiribati
+  codes:
+    iso3: KIR
+    m49: '296'
+- id: KM
+  level: country
+  country: km
+  parent: null
+  name: Comoros
+  codes:
+    iso3: COM
+    m49: '174'
+- id: KN
+  level: country
+  country: kn
+  parent: null
+  name: St. Kitts & Nevis
+  codes:
+    iso3: KNA
+    m49: '659'
+- id: KP
+  level: country
+  country: kp
+  parent: null
+  name: North Korea
+  codes:
+    iso3: PRK
+    m49: '408'
+- id: KR
+  level: country
+  country: kr
+  parent: null
+  name: South Korea
+  codes:
+    iso3: KOR
+    m49: '410'
+- id: KW
+  level: country
+  country: kw
+  parent: null
+  name: Kuwait
+  codes:
+    iso3: KWT
+    m49: '414'
+- id: KY
+  level: country
+  country: ky
+  parent: null
+  name: Cayman Islands
+  codes:
+    iso3: CYM
+    m49: '136'
+    status: Territory of GB
+- id: KZ
+  level: country
+  country: kz
+  parent: null
+  name: Kazakhstan
+  codes:
+    iso3: KAZ
+    m49: '398'
+- id: LA
+  level: country
+  country: la
+  parent: null
+  name: Laos
+  codes:
+    iso3: LAO
+    m49: '418'
+- id: LB
+  level: country
+  country: lb
+  parent: null
+  name: Lebanon
+  codes:
+    iso3: LBN
+    m49: '422'
+- id: LC
+  level: country
+  country: lc
+  parent: null
+  name: St. Lucia
+  codes:
+    iso3: LCA
+    m49: '662'
+- id: LI
+  level: country
+  country: li
+  parent: null
+  name: Liechtenstein
+  codes:
+    iso3: LIE
+    m49: '438'
+- id: LK
+  level: country
+  country: lk
+  parent: null
+  name: Sri Lanka
+  codes:
+    iso3: LKA
+    m49: '144'
+- id: LR
+  level: country
+  country: lr
+  parent: null
+  name: Liberia
+  codes:
+    iso3: LBR
+    m49: '430'
+- id: LS
+  level: country
+  country: ls
+  parent: null
+  name: Lesotho
+  codes:
+    iso3: LSO
+    m49: '426'
+- id: LT
+  level: country
+  country: lt
+  parent: null
+  name: Lithuania
+  codes:
+    iso3: LTU
+    m49: '440'
+- id: LU
+  level: country
+  country: lu
+  parent: null
+  name: Luxembourg
+  codes:
+    iso3: LUX
+    m49: '442'
+- id: LV
+  level: country
+  country: lv
+  parent: null
+  name: Latvia
+  codes:
+    iso3: LVA
+    m49: '428'
+- id: LY
+  level: country
+  country: ly
+  parent: null
+  name: Libya
+  codes:
+    iso3: LBY
+    m49: '434'
+- id: MA
+  level: country
+  country: ma
+  parent: null
+  name: Morocco
+  codes:
+    iso3: MAR
+    m49: '504'
+- id: MC
+  level: country
+  country: mc
+  parent: null
+  name: Monaco
+  codes:
+    iso3: MCO
+    m49: '492'
+- id: MD
+  level: country
+  country: md
+  parent: null
+  name: Moldova
+  codes:
+    iso3: MDA
+    m49: '498'
+- id: ME
+  level: country
+  country: me
+  parent: null
+  name: Montenegro
+  codes:
+    iso3: MNE
+    m49: '499'
+- id: MF
+  level: country
+  country: mf
+  parent: null
+  name: St. Martin
+  codes:
+    iso3: MAF
+    m49: '663'
+    status: Part of FR
+- id: MG
+  level: country
+  country: mg
+  parent: null
+  name: Madagascar
+  codes:
+    iso3: MDG
+    m49: '450'
+- id: MH
+  level: country
+  country: mh
+  parent: null
+  name: Marshall Islands
+  codes:
+    iso3: MHL
+    m49: '584'
+- id: MK
+  level: country
+  country: mk
+  parent: null
+  name: North Macedonia
+  codes:
+    iso3: MKD
+    m49: '807'
+- id: ML
+  level: country
+  country: ml
+  parent: null
+  name: Mali
+  codes:
+    iso3: MLI
+    m49: '466'
+- id: MM
+  level: country
+  country: mm
+  parent: null
+  name: Myanmar
+  codes:
+    iso3: MMR
+    m49: '104'
+- id: MN
+  level: country
+  country: mn
+  parent: null
+  name: Mongolia
+  codes:
+    iso3: MNG
+    m49: '496'
+- id: MO
+  level: country
+  country: mo
+  parent: null
+  name: Macao
+  codes:
+    iso3: MAC
+    m49: '446'
+    status: Part of CN
+- id: MP
+  level: country
+  country: mp
+  parent: null
+  name: Northern Mariana Islands
+  codes:
+    iso3: MNP
+    m49: '580'
+    status: Commonwealth of US
+- id: MQ
+  level: country
+  country: mq
+  parent: null
+  name: Martinique
+  codes:
+    iso3: MTQ
+    m49: '474'
+    status: Part of FR
+- id: MR
+  level: country
+  country: mr
+  parent: null
+  name: Mauritania
+  codes:
+    iso3: MRT
+    m49: '478'
+- id: MS
+  level: country
+  country: ms
+  parent: null
+  name: Montserrat
+  codes:
+    iso3: MSR
+    m49: '500'
+    status: Territory of GB
+- id: MT
+  level: country
+  country: mt
+  parent: null
+  name: Malta
+  codes:
+    iso3: MLT
+    m49: '470'
+- id: MU
+  level: country
+  country: mu
+  parent: null
+  name: Mauritius
+  codes:
+    iso3: MUS
+    m49: '480'
+- id: MV
+  level: country
+  country: mv
+  parent: null
+  name: Maldives
+  codes:
+    iso3: MDV
+    m49: '462'
+- id: MW
+  level: country
+  country: mw
+  parent: null
+  name: Malawi
+  codes:
+    iso3: MWI
+    m49: '454'
+- id: MX
+  level: country
+  country: mx
+  parent: null
+  name: Mexico
+  codes:
+    iso3: MEX
+    m49: '484'
+- id: MY
+  level: country
+  country: my
+  parent: null
+  name: Malaysia
+  codes:
+    iso3: MYS
+    m49: '458'
+- id: MZ
+  level: country
+  country: mz
+  parent: null
+  name: Mozambique
+  codes:
+    iso3: MOZ
+    m49: '508'
+- id: NA
+  level: country
+  country: na
+  parent: null
+  name: Namibia
+  codes:
+    iso3: NAM
+    m49: '516'
+- id: NC
+  level: country
+  country: nc
+  parent: null
+  name: New Caledonia
+  codes:
+    iso3: NCL
+    m49: '540'
+    status: Territory of FR
+- id: NE
+  level: country
+  country: ne
+  parent: null
+  name: Niger
+  codes:
+    iso3: NER
+    m49: '562'
+- id: NF
+  level: country
+  country: nf
+  parent: null
+  name: Norfolk Island
+  codes:
+    iso3: NFK
+    m49: '574'
+    status: Territory of AU
+- id: NG
+  level: country
+  country: ng
+  parent: null
+  name: Nigeria
+  codes:
+    iso3: NGA
+    m49: '566'
+- id: NI
+  level: country
+  country: ni
+  parent: null
+  name: Nicaragua
+  codes:
+    iso3: NIC
+    m49: '558'
+- id: NL
+  level: country
+  country: nl
+  parent: null
+  name: Netherlands
+  codes:
+    iso3: NLD
+    m49: '528'
+- id: 'NO'
+  level: country
+  country: 'no'
+  parent: null
+  name: Norway
+  codes:
+    iso3: NOR
+    m49: '578'
+- id: NP
+  level: country
+  country: np
+  parent: null
+  name: Nepal
+  codes:
+    iso3: NPL
+    m49: '524'
+- id: NR
+  level: country
+  country: nr
+  parent: null
+  name: Nauru
+  codes:
+    iso3: NRU
+    m49: '520'
+- id: NU
+  level: country
+  country: nu
+  parent: null
+  name: Niue
+  codes:
+    iso3: NIU
+    m49: '570'
+    status: Associated with NZ
+- id: NZ
+  level: country
+  country: nz
+  parent: null
+  name: New Zealand
+  codes:
+    iso3: NZL
+    m49: '554'
+- id: OM
+  level: country
+  country: om
+  parent: null
+  name: Oman
+  codes:
+    iso3: OMN
+    m49: '512'
+- id: PA
+  level: country
+  country: pa
+  parent: null
+  name: Panama
+  codes:
+    iso3: PAN
+    m49: '591'
+- id: PE
+  level: country
+  country: pe
+  parent: null
+  name: Peru
+  codes:
+    iso3: PER
+    m49: '604'
+- id: PF
+  level: country
+  country: pf
+  parent: null
+  name: French Polynesia
+  codes:
+    iso3: PYF
+    m49: '258'
+    status: Territory of FR
+- id: PG
+  level: country
+  country: pg
+  parent: null
+  name: Papua New Guinea
+  codes:
+    iso3: PNG
+    m49: '598'
+- id: PH
+  level: country
+  country: ph
+  parent: null
+  name: Philippines
+  codes:
+    iso3: PHL
+    m49: '608'
+- id: PK
+  level: country
+  country: pk
+  parent: null
+  name: Pakistan
+  codes:
+    iso3: PAK
+    m49: '586'
+- id: PL
+  level: country
+  country: pl
+  parent: null
+  name: Poland
+  codes:
+    iso3: POL
+    m49: '616'
+- id: PM
+  level: country
+  country: pm
+  parent: null
+  name: St. Pierre & Miquelon
+  codes:
+    iso3: SPM
+    m49: '666'
+    status: Part of FR
+- id: PN
+  level: country
+  country: pn
+  parent: null
+  name: Pitcairn
+  codes:
+    iso3: PCN
+    m49: '612'
+    status: Territory of GB
+- id: PR
+  level: country
+  country: pr
+  parent: null
+  name: Puerto Rico
+  codes:
+    iso3: PRI
+    m49: '630'
+    status: Commonwealth of US
+- id: PS
+  level: country
+  country: ps
+  parent: null
+  name: Palestine
+  codes:
+    iso3: PSE
+    m49: '275'
+    status: In contention
+- id: PT
+  level: country
+  country: pt
+  parent: null
+  name: Portugal
+  codes:
+    iso3: PRT
+    m49: '620'
+- id: PW
+  level: country
+  country: pw
+  parent: null
+  name: Palau
+  codes:
+    iso3: PLW
+    m49: '585'
+- id: PY
+  level: country
+  country: py
+  parent: null
+  name: Paraguay
+  codes:
+    iso3: PRY
+    m49: '600'
+- id: QA
+  level: country
+  country: qa
+  parent: null
+  name: Qatar
+  codes:
+    iso3: QAT
+    m49: '634'
+- id: RE
+  level: country
+  country: re
+  parent: null
+  name: Réunion
+  codes:
+    iso3: REU
+    m49: '638'
+    status: Part of FR
+- id: RO
+  level: country
+  country: ro
+  parent: null
+  name: Romania
+  codes:
+    iso3: ROU
+    m49: '642'
+- id: RS
+  level: country
+  country: rs
+  parent: null
+  name: Serbia
+  codes:
+    iso3: SRB
+    m49: '688'
+- id: RU
+  level: country
+  country: ru
+  parent: null
+  name: Russia
+  codes:
+    iso3: RUS
+    m49: '643'
+- id: RW
+  level: country
+  country: rw
+  parent: null
+  name: Rwanda
+  codes:
+    iso3: RWA
+    m49: '646'
+- id: SA
+  level: country
+  country: sa
+  parent: null
+  name: Saudi Arabia
+  codes:
+    iso3: SAU
+    m49: '682'
+- id: SB
+  level: country
+  country: sb
+  parent: null
+  name: Solomon Islands
+  codes:
+    iso3: SLB
+    m49: '90'
+- id: SC
+  level: country
+  country: sc
+  parent: null
+  name: Seychelles
+  codes:
+    iso3: SYC
+    m49: '690'
+- id: SD
+  level: country
+  country: sd
+  parent: null
+  name: Sudan
+  codes:
+    iso3: SDN
+    m49: '729'
+- id: SE
+  level: country
+  country: se
+  parent: null
+  name: Sweden
+  codes:
+    iso3: SWE
+    m49: '752'
+- id: SG
+  level: country
+  country: sg
+  parent: null
+  name: Singapore
+  codes:
+    iso3: SGP
+    m49: '702'
+- id: SH
+  level: country
+  country: sh
+  parent: null
+  name: St. Helena
+  codes:
+    iso3: SHN
+    m49: '654'
+    status: Territory of GB
+- id: SI
+  level: country
+  country: si
+  parent: null
+  name: Slovenia
+  codes:
+    iso3: SVN
+    m49: '705'
+- id: SJ
+  level: country
+  country: sj
+  parent: null
+  name: Svalbard & Jan Mayen
+  codes:
+    iso3: SJM
+    m49: '744'
+    status: Territory of NO
+- id: SK
+  level: country
+  country: sk
+  parent: null
+  name: Slovakia
+  codes:
+    iso3: SVK
+    m49: '703'
+- id: SL
+  level: country
+  country: sl
+  parent: null
+  name: Sierra Leone
+  codes:
+    iso3: SLE
+    m49: '694'
+- id: SM
+  level: country
+  country: sm
+  parent: null
+  name: San Marino
+  codes:
+    iso3: SMR
+    m49: '674'
+- id: SN
+  level: country
+  country: sn
+  parent: null
+  name: Senegal
+  codes:
+    iso3: SEN
+    m49: '686'
+- id: SO
+  level: country
+  country: so
+  parent: null
+  name: Somalia
+  codes:
+    iso3: SOM
+    m49: '706'
+- id: SR
+  level: country
+  country: sr
+  parent: null
+  name: Suriname
+  codes:
+    iso3: SUR
+    m49: '740'
+- id: SS
+  level: country
+  country: ss
+  parent: null
+  name: South Sudan
+  codes:
+    iso3: SSD
+    m49: '728'
+- id: ST
+  level: country
+  country: st
+  parent: null
+  name: São Tomé & Príncipe
+  codes:
+    iso3: STP
+    m49: '678'
+- id: SV
+  level: country
+  country: sv
+  parent: null
+  name: El Salvador
+  codes:
+    iso3: SLV
+    m49: '222'
+- id: SX
+  level: country
+  country: sx
+  parent: null
+  name: Sint Maarten
+  codes:
+    iso3: SXM
+    m49: '534'
+    status: Part of NL
+- id: SY
+  level: country
+  country: sy
+  parent: null
+  name: Syria
+  codes:
+    iso3: SYR
+    m49: '760'
+- id: SZ
+  level: country
+  country: sz
+  parent: null
+  name: Eswatini
+  codes:
+    iso3: SWZ
+    m49: '748'
+- id: TC
+  level: country
+  country: tc
+  parent: null
+  name: Turks & Caicos Islands
+  codes:
+    iso3: TCA
+    m49: '796'
+    status: Territory of GB
+- id: TD
+  level: country
+  country: td
+  parent: null
+  name: Chad
+  codes:
+    iso3: TCD
+    m49: '148'
+- id: TF
+  level: country
+  country: tf
+  parent: null
+  name: French Southern Territories
+  codes:
+    iso3: ATF
+    m49: '260'
+    status: Territory of FR
+- id: TG
+  level: country
+  country: tg
+  parent: null
+  name: Togo
+  codes:
+    iso3: TGO
+    m49: '768'
+- id: TH
+  level: country
+  country: th
+  parent: null
+  name: Thailand
+  codes:
+    iso3: THA
+    m49: '764'
+- id: TJ
+  level: country
+  country: tj
+  parent: null
+  name: Tajikistan
+  codes:
+    iso3: TJK
+    m49: '762'
+- id: TK
+  level: country
+  country: tk
+  parent: null
+  name: Tokelau
+  codes:
+    iso3: TKL
+    m49: '772'
+    status: Territory of NZ
+- id: TL
+  level: country
+  country: tl
+  parent: null
+  name: Timor-Leste
+  codes:
+    iso3: TLS
+    m49: '626'
+- id: TM
+  level: country
+  country: tm
+  parent: null
+  name: Turkmenistan
+  codes:
+    iso3: TKM
+    m49: '795'
+- id: TN
+  level: country
+  country: tn
+  parent: null
+  name: Tunisia
+  codes:
+    iso3: TUN
+    m49: '788'
+- id: TO
+  level: country
+  country: to
+  parent: null
+  name: Tonga
+  codes:
+    iso3: TON
+    m49: '776'
+- id: TR
+  level: country
+  country: tr
+  parent: null
+  name: Türkiye
+  codes:
+    iso3: TUR
+    m49: '792'
+- id: TT
+  level: country
+  country: tt
+  parent: null
+  name: Trinidad & Tobago
+  codes:
+    iso3: TTO
+    m49: '780'
+- id: TV
+  level: country
+  country: tv
+  parent: null
+  name: Tuvalu
+  codes:
+    iso3: TUV
+    m49: '798'
+- id: TW
+  level: country
+  country: tw
+  parent: null
+  name: Taiwan
+  codes:
+    iso3: TWN
+    m49: '158'
+- id: TZ
+  level: country
+  country: tz
+  parent: null
+  name: Tanzania
+  codes:
+    iso3: TZA
+    m49: '834'
+- id: UA
+  level: country
+  country: ua
+  parent: null
+  name: Ukraine
+  codes:
+    iso3: UKR
+    m49: '804'
+- id: UG
+  level: country
+  country: ug
+  parent: null
+  name: Uganda
+  codes:
+    iso3: UGA
+    m49: '800'
+- id: UM
+  level: country
+  country: um
+  parent: null
+  name: U.S. Outlying Islands
+  codes:
+    iso3: UMI
+    m49: '581'
+    status: Territories of US
+- id: UY
+  level: country
+  country: uy
+  parent: null
+  name: Uruguay
+  codes:
+    iso3: URY
+    m49: '858'
+- id: UZ
+  level: country
+  country: uz
+  parent: null
+  name: Uzbekistan
+  codes:
+    iso3: UZB
+    m49: '860'
+- id: VA
+  level: country
+  country: va
+  parent: null
+  name: Vatican City
+  codes:
+    iso3: VAT
+    m49: '336'
+- id: VC
+  level: country
+  country: vc
+  parent: null
+  name: St. Vincent & Grenadines
+  codes:
+    iso3: VCT
+    m49: '670'
+- id: VE
+  level: country
+  country: ve
+  parent: null
+  name: Venezuela
+  codes:
+    iso3: VEN
+    m49: '862'
+- id: VG
+  level: country
+  country: vg
+  parent: null
+  name: British Virgin Islands
+  codes:
+    iso3: VGB
+    m49: '92'
+    status: Territory of GB
+- id: VI
+  level: country
+  country: vi
+  parent: null
+  name: U.S. Virgin Islands
+  codes:
+    iso3: VIR
+    m49: '850'
+    status: Territory of US
+- id: VN
+  level: country
+  country: vn
+  parent: null
+  name: Vietnam
+  codes:
+    iso3: VNM
+    m49: '704'
+- id: VU
+  level: country
+  country: vu
+  parent: null
+  name: Vanuatu
+  codes:
+    iso3: VUT
+    m49: '548'
+- id: WF
+  level: country
+  country: wf
+  parent: null
+  name: Wallis & Futuna
+  codes:
+    iso3: WLF
+    m49: '876'
+    status: Territory of FR
+- id: WS
+  level: country
+  country: ws
+  parent: null
+  name: Samoa
+  codes:
+    iso3: WSM
+    m49: '882'
+- id: XK
+  level: country
+  country: xk
+  parent: null
+  name: Kosovo
+  wikidata: Q1246
+  codes:
+    status: user-assigned code XK (not ISO 3166-1)
+- id: YE
+  level: country
+  country: ye
+  parent: null
+  name: Yemen
+  codes:
+    iso3: YEM
+    m49: '887'
+- id: YT
+  level: country
+  country: yt
+  parent: null
+  name: Mayotte
+  codes:
+    iso3: MYT
+    m49: '175'
+    status: Part of FR
+- id: ZA
+  level: country
+  country: za
+  parent: null
+  name: South Africa
+  codes:
+    iso3: ZAF
+    m49: '710'
+- id: ZM
+  level: country
+  country: zm
+  parent: null
+  name: Zambia
+  codes:
+    iso3: ZMB
+    m49: '894'
+- id: ZW
+  level: country
+  country: zw
+  parent: null
+  name: Zimbabwe
+  codes:
+    iso3: ZWE
+    m49: '716'

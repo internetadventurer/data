@@ -1,0 +1,93 @@
+{
+ "jurisdiction": {
+  "id": "us",
+  "name": "United States",
+  "level": "national",
+  "cc": "US",
+  "parent": null,
+  "wikidata": "Q30",
+  "place": "US",
+  "admin_name": "Federal republic",
+  "summary": "A federal republic of 50 states and the District of Columbia. The federal government handles passports, immigration, federal taxes, aviation and maritime safety; states license drivers, register vehicles and boats and set most rules for people and companies; counties, cities, townships and special districts run local services.",
+  "website": "https://www.usa.gov"
+ },
+ "levels": [
+  {
+   "level": "state",
+   "name": "States and the District of Columbia",
+   "count": 51,
+   "notes": "50 states plus the District of Columbia."
+  },
+  {
+   "level": "municipality",
+   "name": "Local governments (counties, municipalities, townships, special districts and school districts)",
+   "count": 91438,
+   "notes": "2025 count from the Census Bureau's Government Organization Summary Report (90,837 in the 2022 Census of Governments). Source: https://www.census.gov/library/publications/2026/econ/govtorg2225.html"
+  }
+ ],
+ "legal_framework": [
+  {
+   "title": "14 CFR Part 61: Certification of pilots, flight instructors and ground instructors",
+   "kind": "regulation",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2011-title14-vol2/pdf/CFR-2011-title14-vol2-sec61-3.pdf",
+   "summary": "No one may act as a required pilot of a US civil aircraft without the certificate the rule requires (§ 61.3).",
+   "topics": [
+    "pilot_license"
+   ]
+  }
+ ],
+ "authorities": [
+  {
+   "id": "us-fmcsa",
+   "name": "Federal Motor Carrier Safety Administration",
+   "kind": "regulator",
+   "level": "national",
+   "jurisdiction": "us",
+   "website": "https://www.fmcsa.dot.gov",
+   "summary": "Sets the national standards for commercial driver's licences that each state's licensing agency applies.",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-faa",
+   "topic": "pilot_license",
+   "audience": [
+    "person"
+   ],
+   "what": "Issues airman certificates: pilot, flight and ground instructor, sport pilot and remote (drone) pilot certificates, through the Airmen Certification Branch.",
+   "how": "Apply through IACRA (the Integrated Airman Certification and Rating Application) or FAA Form 8710-1 (8710-11 for sport pilots, 8710-13 for remote pilots).",
+   "url": "https://www.faa.gov/licenses_certificates/airmen_certification",
+   "sources": [
+    {
+     "url": "https://www.faa.gov/licenses_certificates/airmen_certification/",
+     "title": "FAA: Airmen Certification"
+    }
+   ],
+   "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-fmcsa",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Sets the federal standards for commercial driver's licences; the states issue them.",
+   "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+name: Claim a research batch
+description: Say what you'll research so nobody duplicates it.
+labels: [research]
+body:
+  - {type: input, id: criteria, attributes: {label: Criteria}, validations: {required: true}}
+  - {type: input, id: places, attributes: {label: Places, description: "A level and country, or a list"}, validations: {required: true}}
+  - {type: dropdown, id: how, attributes: {label: How, options: [By hand, With an agent following research/PROMPT.md, A script]}}

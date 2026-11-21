@@ -1,0 +1,15 @@
+# @purpose Check every pull request the way contributors check locally.
+# @why     So a broken file never merges. (Paused while the account's Actions billing is off; run the same commands locally.)
+name: check
+on: [pull_request, push]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync
+      - run: uv run ia-data check
+      - run: uv run pytest -q
+      - run: uv run ruff check
+      - run: uv run ia-data build && git diff --exit-code dist/

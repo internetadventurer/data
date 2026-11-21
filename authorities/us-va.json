@@ -1,0 +1,49 @@
+{
+ "jurisdiction": {
+  "id": "us-va",
+  "name": "Virginia",
+  "level": "state",
+  "cc": "US",
+  "parent": "us",
+  "place": "US-VA",
+  "admin_name": "State",
+  "summary": "Virginia: who handles what. Started with driver licensing; add more authorities with their sources."
+ },
+ "authorities": [
+  {
+   "id": "us-va-driver-licensing",
+   "name": "Virginia Department of Motor Vehicles",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-va",
+   "website": "https://www.dmv.virginia.gov/#/",
+   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-va-driver-licensing",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
+   "url": "https://www.dmv.virginia.gov/#/",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

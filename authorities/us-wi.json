@@ -1,0 +1,49 @@
+{
+ "jurisdiction": {
+  "id": "us-wi",
+  "name": "Wisconsin",
+  "level": "state",
+  "cc": "US",
+  "parent": "us",
+  "place": "US-WI",
+  "admin_name": "State",
+  "summary": "Wisconsin: who handles what. Started with driver licensing; add more authorities with their sources."
+ },
+ "authorities": [
+  {
+   "id": "us-wi-driver-licensing",
+   "name": "Wisconsin Department of Transportation",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wi",
+   "website": "https://wisconsindot.gov/Pages/online-srvcs/external/dmv.aspx",
+   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-wi-driver-licensing",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
+   "url": "https://wisconsindot.gov/Pages/online-srvcs/external/dmv.aspx",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+# Alyrova's situations and profiles for US states and metro areas, ported with their weights (travel is transport here).
+profiles:
+- id: us-person
+  label: A person
+  description: Cost of living and quality of life count most, then tax, health care and hazards. For someone choosing where
+    to live day to day.
+  lens: person
+  levels:
+  - region
+  - metro
+  weights:
+    taxes: 3
+    legal: 1
+    cost: 4
+    quality: 4
+    health: 3
+    risk: 3
+    transport: 1
+    company-tax: 1
+    company-fees: 1
+    employing: 1
+- id: us-traveler
+  label: A full-time traveler
+  description: 'The rules for a home base count most: registering a car and voting from a mail address, and income tax. Cost
+    and hazards matter less to someone rarely home.'
+  lens: person
+  levels:
+  - region
+  - metro
+  weights:
+    taxes: 4
+    legal: 1
+    cost: 1
+    health: 2
+    transport: 3
+    nomad: 5
+    company-tax: 1
+    company-fees: 1
+    employing: 1
+- id: us-water-air
+  label: A sailor or a pilot
+  description: How a state taxes and registers boats and aircraft counts most, with large airports and the home-base rules.
+  lens: person
+  levels:
+  - region
+  - metro
+  weights:
+    taxes: 3
+    legal: 1
+    cost: 1
+    quality: 1
+    health: 1
+    risk: 2
+    transport: 5
+    nomad: 4
+    company-tax: 1
+    company-fees: 1
+    employing: 1
+- id: us-abroad
+  label: A remote worker abroad
+  description: Tax counts most, because a US state may still tax you while you live abroad. The home-base rules come next.
+    Local cost hardly matters.
+  lens: person
+  levels:
+  - region
+  - metro
+  weights:
+    taxes: 5
+    legal: 1
+    health: 1
+    transport: 3
+    nomad: 5
+    company-tax: 1
+    company-fees: 1
+    employing: 1
+- id: us-owner
+  label: An owner with companies and a trust
+  description: Company fees, legal protections and trust law count most, with company and personal tax. Ranks a person and
+    their companies together.
+  lens: both
+  levels:
+  - region
+  - metro
+  weights:
+    taxes: 4
+    legal: 5
+    cost: 2
+    quality: 1
+    health: 1
+    risk: 1
+    transport: 1
+    nomad: 1
+    company-tax: 4
+    company-fees: 5
+    employing: 3
+- id: us-single
+  label: Single
+  description: Cost of living counts most, then quality of life and tax.
+  lens: person
+  levels:
+  - region
+  - metro
+  weights:
+    taxes: 3
+    legal: 1
+    cost: 5
+    quality: 4
+    health: 2
+    risk: 2
+    transport: 2
+    company-tax: 1
+    company-fees: 1
+    employing: 1
+- id: us-couple
+  label: A couple
+  description: Cost and quality of life count most, then tax, health care and hazards.
+  lens: person
+  levels:
+  - region
+  - metro
+  weights:
+    taxes: 3
+    legal: 2
+    cost: 4
+    quality: 4
+    health: 3
+    risk: 3
+    transport: 2
+    company-tax: 1
+    company-fees: 1
+    employing: 1
+- id: us-family
+  label: A family with children
+  description: Quality of life counts most, then cost, health care and hazards. Tax counts a little less.
+  lens: person
+  levels:
+  - region
+  - metro
+  weights:
+    taxes: 2
+    legal: 2
+    cost: 4
+    quality: 5
+    health: 4
+    risk: 4
+    transport: 1
+    company-tax: 1
+    company-fees: 1
+    employing: 1
+- id: us-retiree
+  label: A retiree
+  description: Health care counts most, then tax, including estate and inheritance tax, and quality of life.
+  lens: person
+  levels:
+  - region
+  - metro
+  weights:
+    taxes: 4
+    legal: 3
+    cost: 3
+    quality: 4
+    health: 5
+    risk: 3
+    transport: 1
+    company-tax: 1
+    company-fees: 1
+    employing: 1
+- id: us-single-company
+  label: Single, with a company
+  description: The single profile, plus company taxes, fees and the cost of employing people.
+  lens: both
+  levels:
+  - region
+  - metro
+  weights:
+    taxes: 3
+    legal: 1
+    cost: 5
+    quality: 4
+    health: 2
+    risk: 2
+    transport: 2
+    company-tax: 4
+    company-fees: 4
+    employing: 3
+- id: us-couple-company
+  label: A couple, with a company
+  description: The couple profile, plus company taxes, fees and the cost of employing people.
+  lens: both
+  levels:
+  - region
+  - metro
+  weights:
+    taxes: 3
+    legal: 2
+    cost: 4
+    quality: 4
+    health: 3
+    risk: 3
+    transport: 2
+    company-tax: 4
+    company-fees: 4
+    employing: 3
+- id: us-family-company
+  label: A family, with a company
+  description: The family profile, plus company taxes, fees and the cost of employing people.
+  lens: both
+  levels:
+  - region
+  - metro
+  weights:
+    taxes: 2
+    legal: 2
+    cost: 4
+    quality: 5
+    health: 4
+    risk: 4
+    transport: 1
+    company-tax: 4
+    company-fees: 4
+    employing: 3
+- id: us-retiree-company
+  label: A retiree, with a company
+  description: The retiree profile, plus company taxes, fees and the cost of employing people.
+  lens: both
+  levels:
+  - region
+  - metro
+  weights:
+    taxes: 4
+    legal: 3
+    cost: 3
+    quality: 4
+    health: 5
+    risk: 3
+    transport: 1
+    company-tax: 4
+    company-fees: 4
+    employing: 3

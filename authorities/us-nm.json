@@ -1,0 +1,49 @@
+{
+ "jurisdiction": {
+  "id": "us-nm",
+  "name": "New Mexico",
+  "level": "state",
+  "cc": "US",
+  "parent": "us",
+  "place": "US-NM",
+  "admin_name": "State",
+  "summary": "New Mexico: who handles what. Started with driver licensing; add more authorities with their sources."
+ },
+ "authorities": [
+  {
+   "id": "us-nm-driver-licensing",
+   "name": "New Mexico Taxation and Revenue Department",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nm",
+   "website": "https://www.tax.newmexico.gov/",
+   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-nm-driver-licensing",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
+   "url": "https://www.tax.newmexico.gov/",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

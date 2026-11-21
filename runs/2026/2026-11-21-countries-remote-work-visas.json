@@ -1,0 +1,610 @@
+{
+ "format": "ia-research/1",
+ "id": "countries-remote-work-visas",
+ "title": "Countries: visas for remote workers",
+ "by": "agent:claude",
+ "method": "agent",
+ "prompt": "research/PROMPT.md",
+ "date": "2026-11-21",
+ "notes": "From EY's November 2025 index of remote-work and digital nomad schemes, with Spain from its government. A country not listed is unknown here, not 'none': the index only covers countries with a scheme.",
+ "values": {
+  "AD": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa (Residència per a Nòmada Digital)",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "AE": {
+   "digital_nomad_visa": {
+    "value": "Remote Work Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "AG": {
+   "digital_nomad_visa": {
+    "value": "Nomad Digital Residence (NDR) Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "AL": {
+   "digital_nomad_visa": {
+    "value": "Single Permit for Digital Nomads",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "AR": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Permit",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "BB": {
+   "digital_nomad_visa": {
+    "value": "Barbados Welcome Stamp",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "BG": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Permit",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "BR": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "BZ": {
+   "digital_nomad_visa": {
+    "value": "Long Stay Permit (Digital Nomad Visa)",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "CO": {
+   "digital_nomad_visa": {
+    "value": "Remote Work Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "CR": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "CV": {
+   "digital_nomad_visa": {
+    "value": "Remote Working Program",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "CW": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa (@Home in Curacao)",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "CY": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Permit",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "DM": {
+   "digital_nomad_visa": {
+    "value": "Work in Nature (WIN) Extended Stay Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "EC": {
+   "digital_nomad_visa": {
+    "value": "Rentier Temporary Resident Visa for Remote Work - Nomad Worker Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "EE": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "ES": {
+   "digital_nomad_visa": {
+    "value": "Visa and residence authorisation for international remote workers (teletrabajador de carácter internacional)",
+    "as_of": "2022-12-21",
+    "note": "Created by Ley 28/2022; a consulate's visa lasts up to one year, a residence authorisation granted in Spain up to three.",
+    "source": {
+     "url": "https://exteriores.gob.es/Consulados/santiagodechile/es/ServiciosConsulares/Documents/Requisitos%20visado%20TEL.pdf",
+     "publisher": "Ministerio de Asuntos Exteriores (consulate in Santiago de Chile)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "GR": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "GT": {
+   "digital_nomad_visa": {
+    "value": "Temporary Residence Permit for Digital Nomads",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "HR": {
+   "digital_nomad_visa": {
+    "value": "Registration of Temporary Stay (Digital Nomad)",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "HU": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa (White Card)",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "ID": {
+   "digital_nomad_visa": {
+    "value": "Electronic Limited Stay Visa or Visa Tinggal Terbatas (VITAS) - Remote Worker",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "IS": {
+   "digital_nomad_visa": {
+    "value": "Long-term Visa for Remote Work",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "IT": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "JP": {
+   "digital_nomad_visa": {
+    "value": "Specified Visa: Designated Activities (Digital Nomad)",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "KE": {
+   "digital_nomad_visa": {
+    "value": "Class N: Digital Nomad Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "KG": {
+   "digital_nomad_visa": {
+    "value": "Digital nomad visa (Type \"DN\")",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "KR": {
+   "digital_nomad_visa": {
+    "value": "F-1-D Digital Nomad Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "LK": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "LV": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "ME": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "MS": {
+   "digital_nomad_visa": {
+    "value": "Montserrat Remote Employment Stamp",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "MT": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Residence Permit",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "MU": {
+   "digital_nomad_visa": {
+    "value": "Premium Visa (Remote Worker Visa)",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "MY": {
+   "digital_nomad_visa": {
+    "value": "DE Rantau Nomad Pass - Professional Visit Pass",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "NA": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "PA": {
+   "digital_nomad_visa": {
+    "value": "Short-Stay Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "PT": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa/Remote Worker (D8) - Residence Visa; Residence Permit; Temporary Stay Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "RO": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "SI": {
+   "digital_nomad_visa": {
+    "value": "Temporary Residence Permit for Digital Nomads",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "TH": {
+   "digital_nomad_visa": {
+    "value": "Long-Term Residence (LTR) Visa - Work-from-Thailand Professionals; Destination Thailand Visa (DTV)",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "TR": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "TW": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "UY": {
+   "digital_nomad_visa": {
+    "value": "Digital Nomad Visa (Provisional Identity Sheet - Remote Workers)",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  },
+  "ZA": {
+   "digital_nomad_visa": {
+    "value": "Work Section 11(2) Visa – Remote Work Visa",
+    "as_of": "2025-11",
+    "note": "Aggregator (EY Global Immigration remote work and digital nomad index, November 2025); check the government's own page before relying on it.",
+    "source": {
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/workforce/documents/ey-gl-global-immigration-index-remote-work-and-digital-nomads-11-25.pdf",
+     "publisher": "EY (Global Immigration remote work and digital nomad index)",
+     "status": "read",
+     "checked": "2026-11-21"
+    }
+   }
+  }
+ }
+}

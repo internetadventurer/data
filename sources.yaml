@@ -1,0 +1,38 @@
+# @purpose Every publisher a run may cite, with its licence and what that licence lets us do with values.
+# @why     The app stores and republishes what is here. `mode` decides how: `store` keeps the value (facts, cited);
+#          `aggregate` keeps rank, year and published score only, with a link; `link` never copies values. A value from
+#          a `link` source fails the check. A host that isn't listed is a warning: add it here with its licence.
+#          Hosts match their subdomains too, so `gov` covers every US government site.
+sources:
+  # ------------------------------------------------------------------------------------------------ governments
+  - {id: us-government, name: "US federal, state and local government sites", url: "https://www.usa.gov", hosts: [gov, state.co.us, state.wy.us, state.nv.us, state.tx.us, uscourts.gov, denvergov.org, floridarevenue.com, nvsos.prod.govaccess.org], kind: official, licence: "US federal works are public domain; state and local facts cited with a link", mode: store}
+  - {id: governments, name: National and regional government sites, url: "https://www.un.org/en/about-us/member-states", hosts: [gob.es, gencat.cat, gouv.fr, gov.uk, europa.eu, admin.ch, bund.de, gov.it, gc.ca, canada.ca, gov.au, govt.nz, go.jp, gov.br, gob.mx, gov.pt, gob.pe, gov.co, gub.uy, gob.ar, gov.ie, government.nl, overheid.nl, regeringen.se, regjeringen.no, um.dk, stjornarradid.is, gov.ee, gov.lv, lrv.lt, gov.pl, gov.cz, gov.hr, gov.gr, gov.mt, gov.cy, gov.si, gov.ro, gov.bg, gov.rs, gov.ge, gov.ae, gov.sg, gov.my, go.th, go.id, gov.ph, gov.in, gov.lk, gov.za, gov.mu, gov.cv, gov.bs, gov.bb, gov.jm, gov.ag, gov.dm, gov.gd, gov.lc, gov.ky, gov.bm, gov.tw, go.kr, gov.vn, gov.tr, gov.ua, gov.al, gov.me, gov.mk, gov.ba, gov.am, gov.az, gov.kz, gov.uz, gov.kg, gob.cl, gob.ec, gob.do, gob.pa, go.cr, gov.ar, gov.na, gov.sc, gov.mv, gov.fj], kind: official, licence: "Facts cited with a link; each government's own terms apply to text", mode: store}
+  # ---------------------------------------------------------------------------------------------- open data
+  - {id: worldbank, name: "World Bank, World Development Indicators", url: "https://data.worldbank.org", hosts: [worldbank.org], kind: official, licence: CC-BY-4.0, mode: store, attribution: "World Bank, World Development Indicators (CC BY 4.0)"}
+  - {id: wikidata, name: Wikidata, url: "https://www.wikidata.org", hosts: [wikidata.org], kind: aggregator, licence: CC0-1.0, mode: store}
+  - {id: wikipedia, name: Wikipedia, url: "https://en.wikipedia.org", hosts: [wikipedia.org], kind: aggregator, licence: "CC-BY-SA-4.0 text; facts only are kept, cited", mode: store, attribution: "Wikipedia (CC BY-SA)"}
+  - {id: unesco, name: UNESCO World Heritage Centre, url: "https://whc.unesco.org", hosts: [whc.unesco.org, unesco.org], kind: official, licence: "Facts (which sites, where) cited with a link; texts and images are UNESCO's", mode: store}
+  - {id: nps, name: US National Park Service, url: "https://www.nps.gov", hosts: [nps.gov], kind: official, licence: "US federal work, public domain", mode: store}
+  - {id: passport-index-dataset, name: Passport Index dataset (Ilya Ilyankou), url: "https://github.com/ilyankou/passport-index-dataset", hosts: [github.com, githubusercontent.com], kind: aggregator, licence: "MIT (the dataset); compiled from Passport Index", mode: store, attribution: "Passport Index dataset by Ilya Ilyankou (MIT), from passportindex.org"}
+  - {id: country-codes, name: Country codes (datasets/country-codes), url: "https://github.com/datasets/country-codes", hosts: [datahub.io], kind: aggregator, licence: ODC-PDDL-1.0, mode: store}
+  # -------------------------------------------------------------------------------------- statistics and fred
+  - {id: fred, name: "Federal Reserve Bank of St. Louis, FRED", url: "https://fred.stlouisfed.org", hosts: [stlouisfed.org], kind: aggregator, licence: "Republishes US federal series (public domain); FRED terms for its own content", mode: store}
+  - {id: census-reporter, name: Census Reporter, url: "https://censusreporter.org", hosts: [censusreporter.org], kind: aggregator, licence: "Republishes US Census data (public domain)", mode: store}
+  - {id: statistics-of-the-world, name: Statistics of the World, url: "https://statisticsoftheworld.com", hosts: [statisticsoftheworld.com], kind: aggregator, licence: "Facts cited with a link (republishes BEA and Census)", mode: store}
+  # ------------------------------------------------------------------------------- tax, law and company guides
+  - {id: tax-foundation, name: Tax Foundation, url: "https://taxfoundation.org", hosts: [taxfoundation.org], kind: aggregator, licence: "Facts (rates) cited with a link", mode: store}
+  - {id: statute-republishers, name: "Statute republishers (Public Law, Justia, CounselStack, FloridaCourtRules)", url: "https://law.justia.com", hosts: [public.law, justia.com, counselstack.com, floridacourtrules.com], kind: aggregator, licence: "Statutes are public; the text of the law, cited", mode: store}
+  - {id: llc-university, name: LLC University, url: "https://www.llcuniversity.com", hosts: [llcuniversity.com], kind: aggregator, licence: "Facts (fees) cited with a link; check the Secretary of State", mode: store}
+  - {id: stripe-guides, name: Stripe business formation guides, url: "https://stripe.com/resources", hosts: [stripe.com], kind: aggregator, licence: "Facts (fees) cited with a link", mode: store}
+  - {id: foley, name: Foley & Lardner LLP, url: "https://www.foley.com", hosts: [foley.com], kind: aggregator, licence: "A law firm's overview: facts cited with a link", mode: store}
+  - {id: rocket-mortgage, name: Rocket Mortgage, url: "https://www.rocketmortgage.com", hosts: [rocketmortgage.com], kind: aggregator, licence: "Facts (rates) cited with a link", mode: store}
+  - {id: homesnacks, name: HomeSnacks, url: "https://www.homesnacks.com", hosts: [homesnacks.com], kind: aggregator, licence: "Facts (republishes FEMA NRI) cited with a link", mode: store}
+  - {id: ey, name: "EY Global Immigration (remote work and digital nomad index)", url: "https://www.ey.com/en_gl/insights/workforce", hosts: [ey.com], kind: aggregator, licence: "Facts (which scheme, its name) cited with a link", mode: store}
+  # ---------------------------------------------------------------------------------------------- associations
+  - {id: aopa, name: Aircraft Owners and Pilots Association, url: "https://www.aopa.org", hosts: [aopa.org], kind: aggregator, licence: "Facts cited with a link", mode: store}
+  - {id: nasbla, name: National Association of State Boating Law Administrators, url: "https://www.nasbla.org", hosts: [nasbla.org], kind: aggregator, licence: "Facts cited with a link", mode: store}
+  # ------------------------------------------------------------------------------------------- link out only
+  - {id: numbeo, name: Numbeo, url: "https://www.numbeo.com", hosts: [numbeo.com], kind: aggregator, licence: "Terms forbid copying", mode: link}
+  - {id: walkscore, name: Walk Score, url: "https://www.walkscore.com", hosts: [walkscore.com], kind: aggregator, licence: "Terms forbid caching", mode: link}
+  - {id: nomads, name: Nomads.com, url: "https://nomads.com", hosts: [nomads.com, nomadlist.com], kind: aggregator, licence: "Link only", mode: link}
+  - {id: google, name: Google, url: "https://www.google.com", hosts: [google.com], kind: aggregator, licence: "Link only", mode: link}

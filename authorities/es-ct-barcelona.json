@@ -1,0 +1,230 @@
+{
+  "jurisdiction": {
+    "id": "es-ct-barcelona",
+    "name": "Barcelona",
+    "local_name": "Barcelona",
+    "level": "municipality",
+    "cc": "ES",
+    "parent": "es-ct-amb",
+    "wikidata": "Q1492",
+    "admin_name": "Municipi",
+    "summary": "Capital of Catalonia, governed by the Ajuntament de Barcelona. The city sets its own property tax rates and a municipal surcharge on the Catalan tourist stay tax.",
+    "website": "https://ajuntament.barcelona.cat"
+  },
+  "levels": [
+    {
+      "level": "district",
+      "name": "Districte",
+      "count": 10,
+      "notes": "Ciutat Vella, Eixample, Sants-Montjuïc, Les Corts, Sarrià-Sant Gervasi, Gràcia, Horta-Guinardó, Nou Barris, Sant Andreu, Sant Martí; subdivided into 73 neighbourhoods (barris). Counts not re-checked against an official source in this pass."
+    }
+  ],
+  "legal_framework": [
+    {
+      "title": "Ordenança fiscal 1.1: Impost sobre béns immobles",
+      "kind": "ordinance",
+      "url": "https://ajuntament.barcelona.cat/hisenda/sites/default/files/normativa/2025-05/1.1-ordenanza-ibi.pdf?profile=1",
+      "summary": "Barcelona property tax (IBI) rates and reliefs; in force from 1 January 2025 until amended. Not changed in the 2026 ordinance package.",
+      "topics": [
+        "property_tax"
+      ]
+    },
+    {
+      "title": "Ordenança fiscal 2.2: Recàrrec sobre l'impost sobre les estades en establiments turístics",
+      "kind": "ordinance",
+      "url": "https://ajuntament.barcelona.cat/transparencia/sites/default/files/2025-11/7.2%20OF%202.2%20Rec%C3%A0rrec%20IEET%20V2.pdf",
+      "summary": "Municipal surcharge on the Catalan tourist stay tax, rising 1 EUR a year to 8 EUR. Final approval 30 January 2026, published in the BOPB on 2 February 2026.",
+      "topics": [
+        "tourist_tax"
+      ]
+    }
+  ],
+  "authorities": [
+    {
+      "id": "es-ct-barcelona-ajuntament",
+      "name": "Barcelona City Council",
+      "local_name": "Ajuntament de Barcelona",
+      "kind": "executive",
+      "level": "municipality",
+      "jurisdiction": "es-ct-barcelona",
+      "parent": null,
+      "wikidata": null,
+      "website": "https://ajuntament.barcelona.cat",
+      "summary": "City government of Barcelona. Sets municipal taxes and fees by fiscal ordinance and publishes them in the provincial gazette (BOPB).",
+      "contact": {},
+      "digital": [
+        {
+          "name": "Seu electrònica",
+          "kind": "portal",
+          "url": "https://ajuntament.barcelona.cat/seuelectronica",
+          "notes": "City council electronic office."
+        },
+        {
+          "name": "Transparency portal",
+          "kind": "portal",
+          "url": "https://ajuntament.barcelona.cat/transparencia",
+          "notes": "Published reports, including fiscal ordinance files."
+        },
+        {
+          "name": "BCNROC",
+          "kind": "portal",
+          "url": "https://bcnroc.ajuntament.barcelona.cat",
+          "notes": "Repository of municipal ordinances and official documents."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://bop.diba.cat/anuncio/descargar-pdf/3893255",
+          "title": "BOPB 02/02/2026: Ajuntament de Barcelona, final approval of fiscal ordinance amendments (2.1, 2.2, 3.12)"
+        },
+        {
+          "url": "https://ajuntament.barcelona.cat/seuelectronica/estatics/files/6._1_Memoria_2026v2.pdf",
+          "title": "Ajuntament de Barcelona: Memòria del projecte d'ordenances fiscals 2026"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "es-ct-barcelona-consell-plenari",
+      "name": "Barcelona Municipal Plenary",
+      "local_name": "Consell Plenari de l'Ajuntament de Barcelona",
+      "kind": "legislature",
+      "level": "municipality",
+      "jurisdiction": "es-ct-barcelona",
+      "parent": "es-ct-barcelona-ajuntament",
+      "wikidata": null,
+      "website": null,
+      "summary": "Elected city council plenary. Approves the fiscal ordinances (final approval of the 2026 changes on 30 January 2026).",
+      "contact": {},
+      "digital": [],
+      "sources": [
+        {
+          "url": "https://bop.diba.cat/anuncio/descargar-pdf/3893255",
+          "title": "BOPB 02/02/2026: Ajuntament de Barcelona, final approval of fiscal ordinance amendments (2.1, 2.2, 3.12)"
+        },
+        {
+          "url": "https://ajuntament.barcelona.cat/hisenda/sites/default/files/2025-02/modificacions-ordenances-fiscals-2025.pdf",
+          "title": "Ajuntament de Barcelona: Modificacions de les ordenances fiscals 2025"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "id": "es-ct-barcelona-imh",
+      "name": "Barcelona Municipal Tax Institute",
+      "local_name": "Institut Municipal d'Hisenda de Barcelona (IMH)",
+      "kind": "tax_authority",
+      "level": "municipality",
+      "jurisdiction": "es-ct-barcelona",
+      "parent": "es-ct-barcelona-ajuntament",
+      "wikidata": null,
+      "website": "https://ajuntament.barcelona.cat/hisenda",
+      "summary": "City tax office. Publishes Barcelona's fiscal ordinances and assesses municipal taxes such as the property tax (IBI) and its surcharge on empty homes.",
+      "contact": {},
+      "digital": [],
+      "sources": [
+        {
+          "url": "https://ajuntament.barcelona.cat/hisenda/sites/default/files/normativa/2025-05/1.1-ordenanza-ibi.pdf?profile=1",
+          "title": "Ajuntament de Barcelona: Ordenança fiscal 1.1, Impost sobre béns immobles (version in force from 1 January 2025)"
+        },
+        {
+          "url": "https://ajuntament.barcelona.cat/hisenda/sites/default/files/2025-02/modificacions-ordenances-fiscals-2025.pdf",
+          "title": "Ajuntament de Barcelona: Modificacions de les ordenances fiscals 2025"
+        }
+      ],
+      "checked": "2026-11-19"
+    }
+  ],
+  "responsibilities": [
+    {
+      "authority": "es-ct-barcelona-imh",
+      "topic": "property_tax",
+      "audience": [
+        "person",
+        "company"
+      ],
+      "what": "Levies the annual property tax (IBI) on property in Barcelona, with reliefs such as for large families, new construction, social rental and solar panels.",
+      "how": "Reliefs must generally be requested; see the ordinance for conditions. Permanently empty homes pay a 50% surcharge (100% after three years).",
+      "url": "https://ajuntament.barcelona.cat/hisenda/sites/default/files/normativa/2025-05/1.1-ordenanza-ibi.pdf?profile=1",
+      "sources": [
+        {
+          "url": "https://ajuntament.barcelona.cat/hisenda/sites/default/files/normativa/2025-05/1.1-ordenanza-ibi.pdf?profile=1",
+          "title": "Ajuntament de Barcelona: Ordenança fiscal 1.1, Impost sobre béns immobles (version in force from 1 January 2025)"
+        }
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-barcelona-ajuntament",
+      "topic": "tourist_tax",
+      "audience": [
+        "company"
+      ],
+      "what": "Sets a municipal surcharge on the Catalan tourist stay tax for stays in Barcelona city; the Catalan Tax Agency collects it with the regional tax and passes it to the city.",
+      "how": "Tourist establishments charge it to guests together with the Catalan tax and include it in their ATC self-assessment.",
+      "url": "https://ajuntament.barcelona.cat/transparencia/sites/default/files/2025-11/7.2%20OF%202.2%20Rec%C3%A0rrec%20IEET%20V2.pdf",
+      "sources": [
+        {
+          "url": "https://bop.diba.cat/anuncio/descargar-pdf/3893255",
+          "title": "BOPB 02/02/2026: Ajuntament de Barcelona, final approval of fiscal ordinance amendments (2.1, 2.2, 3.12)"
+        },
+        {
+          "url": "https://www.boe.es/ccaa/dogc/2026/9621/f00001-00009.pdf",
+          "title": "Llei 2/2026 as published in the DOGC (copy on boe.es)"
+        }
+      ],
+      "checked": "2026-11-19"
+    }
+  ],
+  "rates": [
+    {
+      "authority": "es-ct-barcelona-imh",
+      "topic": "property_tax",
+      "name": "IBI general rate (urban property, including residential)",
+      "value": 0.66,
+      "unit": "percent",
+      "applies_to": "Cadastral value of urban and rural property; residential use pays this rate",
+      "period": "2025 and 2026",
+      "url": "https://ajuntament.barcelona.cat/hisenda/sites/default/files/normativa/2025-05/1.1-ordenanza-ibi.pdf?profile=1",
+      "notes": "Ordinance in force from 1 January 2025 until amended; the 2026 ordinance package did not change IBI.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-barcelona-imh",
+      "topic": "property_tax",
+      "name": "IBI higher rate for large non-residential properties",
+      "value": 1,
+      "unit": "percent",
+      "applies_to": "Top 10% by cadastral value of industrial, office, commercial and some other uses, above set thresholds (for example commercial over 314,572.95 EUR, offices over 661,900.70 EUR)",
+      "period": "2025 and 2026",
+      "url": "https://ajuntament.barcelona.cat/hisenda/sites/default/files/normativa/2025-05/1.1-ordenanza-ibi.pdf?profile=1",
+      "notes": "Leisure and hospitality (hotels) above 5,285,394.10 EUR pay 1.17%.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-barcelona-imh",
+      "topic": "property_tax",
+      "name": "IBI rate for special-characteristic property (BICES)",
+      "value": 1.18,
+      "unit": "percent",
+      "applies_to": "Properties such as power plants, dams, toll roads, ports and airports",
+      "period": "2026",
+      "url": "https://ajuntament.barcelona.cat/hisenda/sites/default/files/normativa/2025-05/1.1-ordenanza-ibi.pdf?profile=1",
+      "notes": "1.06% in 2025, 1.18% in 2026, 1.30% from 2027.",
+      "checked": "2026-11-19"
+    },
+    {
+      "authority": "es-ct-barcelona-ajuntament",
+      "topic": "tourist_tax",
+      "name": "Barcelona municipal tourist surcharge",
+      "value": 5,
+      "unit": "eur",
+      "applies_to": "Each stay (estada) in Barcelona city, all accommodation categories and cruise ships",
+      "period": "1 April 2026 - 31 March 2027",
+      "url": "https://bop.diba.cat/anuncio/descargar-pdf/3893255",
+      "notes": "Added to the Generalitat tariff (see es-ct). Rises to 6 EUR (April 2027 - March 2028), 7 EUR (April 2028 - March 2029), then the ordinance maximum of 8 EUR.",
+      "checked": "2026-11-19"
+    }
+  ],
+  "districts": []
+}

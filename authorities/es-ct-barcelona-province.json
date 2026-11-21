@@ -1,0 +1,72 @@
+{
+  "jurisdiction": {
+    "id": "es-ct-barcelona-province",
+    "name": "Province of Barcelona",
+    "local_name": "Província de Barcelona",
+    "level": "province",
+    "cc": "ES",
+    "parent": "es-ct",
+    "wikidata": null,
+    "admin_name": "Província",
+    "summary": "Province governed by the Diputació de Barcelona, which publishes the provincial official gazette (BOPB) where the province's municipalities publish their ordinances.",
+    "website": null
+  },
+  "levels": [],
+  "legal_framework": [],
+  "authorities": [
+    {
+      "id": "es-ct-barcelona-province-diputacio",
+      "name": "Barcelona Provincial Council",
+      "local_name": "Diputació de Barcelona",
+      "kind": "executive",
+      "level": "province",
+      "jurisdiction": "es-ct-barcelona-province",
+      "parent": null,
+      "wikidata": null,
+      "website": null,
+      "summary": "Provincial government. Publishes the Butlletí Oficial de la Província de Barcelona (BOPB), where town councils publish tax ordinances and other official notices.",
+      "contact": {},
+      "digital": [
+        {
+          "name": "Butlletí Oficial de la Província de Barcelona (BOPB)",
+          "kind": "portal",
+          "url": "https://bop.diba.cat",
+          "notes": "Official provincial gazette; municipal ordinances (for example tax ordinances) take effect on publication here."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://bop.diba.cat/anuncio/descargar-pdf/3893255",
+          "title": "BOPB 02/02/2026: Ajuntament de Barcelona, final approval of fiscal ordinance amendments (2.1, 2.2, 3.12)"
+        },
+        {
+          "url": "https://bop.diba.cat/anuncio/ver-pdf/3878728",
+          "title": "BOPB 23/12/2025: Ajuntament de Viladecans, 2026 fiscal ordinances"
+        }
+      ],
+      "checked": "2026-11-19"
+    }
+  ],
+  "responsibilities": [
+    {
+      "authority": "es-ct-barcelona-province-diputacio",
+      "topic": "public_records",
+      "audience": [
+        "person",
+        "company"
+      ],
+      "what": "Publishes the provincial official gazette (BOPB) with municipal ordinances, tax changes and other official notices of towns in the province.",
+      "how": "Search or read notices free online at bop.diba.cat.",
+      "url": "https://bop.diba.cat",
+      "sources": [
+        {
+          "url": "https://bop.diba.cat/anuncio/descargar-pdf/3893255",
+          "title": "BOPB 02/02/2026: Ajuntament de Barcelona, final approval of fiscal ordinance amendments (2.1, 2.2, 3.12)"
+        }
+      ],
+      "checked": "2026-11-19"
+    }
+  ],
+  "rates": [],
+  "districts": []
+}

@@ -1,0 +1,49 @@
+{
+ "jurisdiction": {
+  "id": "us-ut",
+  "name": "Utah",
+  "level": "state",
+  "cc": "US",
+  "parent": "us",
+  "place": "US-UT",
+  "admin_name": "State",
+  "summary": "Utah: who handles what. Started with driver licensing; add more authorities with their sources."
+ },
+ "authorities": [
+  {
+   "id": "us-ut-driver-licensing",
+   "name": "Utah Driver License Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ut",
+   "website": "https://dld.utah.gov/",
+   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-ut-driver-licensing",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
+   "url": "https://dld.utah.gov/",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

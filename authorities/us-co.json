@@ -1,0 +1,49 @@
+{
+ "jurisdiction": {
+  "id": "us-co",
+  "name": "Colorado",
+  "level": "state",
+  "cc": "US",
+  "parent": "us",
+  "place": "US-CO",
+  "admin_name": "State",
+  "summary": "Colorado: who handles what. Started with driver licensing; add more authorities with their sources."
+ },
+ "authorities": [
+  {
+   "id": "us-co-driver-licensing",
+   "name": "Colorado Department of Revenue",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-co",
+   "website": "https://www.colorado.gov/revenue",
+   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-co-driver-licensing",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
+   "url": "https://www.colorado.gov/revenue",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "jurisdiction": {
+  "id": "us-al",
+  "name": "Alabama",
+  "level": "state",
+  "cc": "US",
+  "parent": "us",
+  "place": "US-AL",
+  "admin_name": "State",
+  "summary": "Alabama: who handles what. Started with driver licensing; add more authorities with their sources."
+ },
+ "authorities": [
+  {
+   "id": "us-al-driver-licensing",
+   "name": "Alabama Department of Safety",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-al",
+   "website": "https://www.alea.gov/dps/driver-license",
+   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-al-driver-licensing",
+   "topic": "driver_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
+   "url": "https://www.alea.gov/dps/driver-license",
+   "sources": [
+    {
+     "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
+     "title": "FMCSA: Commercial Driver's License state resources and programs"
+    }
+   ],
+   "checked": "2026-11-21"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+# @purpose Pinned tools and the tasks contributors run.
+# @why     The same versions and commands on every laptop and in review.
+[tools]
+python = "3.13"
+uv = "latest"
+
+[tasks.check]
+run = "uv run ia-data check"
+[tasks.test]
+run = "uv run pytest -q && uv run ruff check"
+[tasks.build]
+run = "uv run ia-data build"
+[tasks.report]
+run = "uv run ia-data report"
