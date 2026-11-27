@@ -53,5 +53,5 @@ we have.
 The data: [CC0 1.0](LICENSE) (no rights reserved), with each value's source cited. Third-party facts keep their
 publisher's terms, listed in `sources.yaml`. The tools in `src/` and `scripts/`: MIT ([LICENSE-CODE](LICENSE-CODE)).
 
-Related: [the app](https://github.com/dustinwhittle/internetadventurer.com) ·
-[operational how-tos](https://github.com/dustinwhittle/internetadventurer-operations/blob/main/ia/docs/README.md)
+Related: [the app](https://github.com/internetadventurer/internetadventurer.com) ·
+[operational how-tos](https://github.com/internetadventurer/operations/blob/main/ia/docs/README.md)
