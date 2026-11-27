@@ -516,7 +516,7 @@
       "jurisdiction": "us",
       "parent": null,
       "wikidata": null,
-      "website": "http://www.usashooting.org",
+      "website": "https://usashooting.org",
       "summary": "US member federation of the ISSF for Olympic shooting sport.",
       "contact": {
         "phone": "+1 719 866 4670",
@@ -561,7 +561,7 @@
       "jurisdiction": "es",
       "parent": null,
       "wikidata": null,
-      "website": "http://www.tirolimpico.org",
+      "website": "https://www.tirolimpico.org",
       "summary": "Spanish national federation for Olympic shooting sport; Spain's ISSF member.",
       "contact": {
         "phone": "+34 91 506 2830",
@@ -1091,7 +1091,7 @@
       ],
       "what": "US national federation for Olympic shooting; entry point to ISSF competition.",
       "how": "Contact USA Shooting to join and compete.",
-      "url": "http://www.usashooting.org",
+      "url": "https://usashooting.org",
       "sources": [
         {
           "url": "https://www.issf-sports.org/issf/organisation/member-federations",
@@ -1125,7 +1125,7 @@
       ],
       "what": "Spanish federation for Olympic shooting; Spain's member of the ISSF.",
       "how": "Join through a federated shooting club to compete.",
-      "url": "http://www.tirolimpico.org",
+      "url": "https://www.tirolimpico.org",
       "sources": [
         {
           "url": "https://www.issf-sports.org/issf/organisation/member-federations",

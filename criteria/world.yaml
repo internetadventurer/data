@@ -27,6 +27,9 @@ groups:
   - id: residency
     label: Moving there
     description: Routes to live there, such as a visa for remote workers.
+  - id: education
+    label: Education
+    description: Reading, university and spending on schools.
   - id: people
     label: People and size
     description: Population, area, density and how urban it is. Shown, not scored.
@@ -82,6 +85,21 @@ criteria:
   - {id: world_heritage_sites, label: World Heritage sites, description: "Every site on UNESCO's World Heritage List.", group: culture, countries: ["*"], levels: [country], unit: sites, better: higher, read: number, freshness: count, from: {claims: world_heritage_sites}}
   - {id: cultural_heritage_sites, label: Cultural World Heritage sites, description: "Cultural sites on UNESCO's World Heritage List.", group: culture, countries: ["*"], levels: [country], unit: sites, better: higher, read: number, freshness: count, from: {claims: unesco_cultural_sites}}
   - {id: tentative_sites, label: UNESCO Tentative List, description: "Sites a country has put forward for the World Heritage List.", group: culture, countries: ["*"], levels: [country], unit: sites, freshness: count, from: {claims: unesco_tentative_sites}}
+  # ------------------------------------------------------------------------------- economy, work and education
+  - {id: gdp_growth_pct, label: Economic growth, description: "GDP growth in the latest year.", group: economy, countries: ["*"], levels: [country], unit: percent, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: gdp_growth_pct}}
+  - {id: gni_per_capita_ppp, label: Income per person (local prices), description: "Gross national income per person at purchasing power parity.", group: economy, countries: ["*"], levels: [country], unit: international $, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: gni_per_capita_ppp}}
+  - {id: inflation_pct, label: Inflation, description: "Consumer price inflation in the latest year.", group: cost, countries: ["*"], levels: [country], unit: percent, better: lower, read: number, freshness: statistic, inherit: true, from: {claims: inflation_pct}}
+  - {id: unemployment_pct, label: Unemployment, description: "Share of the labour force without work (ILO estimate).", group: economy, countries: ["*"], levels: [country], unit: percent, better: lower, read: number, freshness: statistic, inherit: true, from: {claims: unemployment_pct}}
+  - {id: women_in_work_pct, label: Women in the workforce, description: "Share of women aged 15 and over in the labour force.", group: economy, countries: ["*"], levels: [country], unit: percent, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: women_in_work_pct}}
+  - {id: gini, label: Income inequality, description: "The Gini index: 0 is perfect equality, 100 one person has everything.", group: wellbeing, countries: ["*"], levels: [country], unit: index 0-100, better: lower, read: number, freshness: statistic, inherit: true, from: {claims: gini}}
+  - {id: new_business_density, label: New companies, description: "New limited-liability companies registered per 1,000 people aged 15-64.", group: company-fees, lens: company, countries: ["*"], levels: [country], unit: "per 1,000 people aged 15-64", better: higher, read: number, freshness: statistic, inherit: true, from: {claims: new_business_density}}
+  - {id: tax_revenue_pct_gdp, label: Tax revenue, description: "Tax revenue as a share of GDP. Shown, not scored.", group: economy, countries: ["*"], levels: [country], unit: percent, freshness: statistic, from: {claims: tax_revenue_pct_gdp}}
+  - {id: literacy_pct, label: Adults who can read, description: "Share of adults who can read and write.", group: education, countries: ["*"], levels: [country], unit: percent, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: literacy_pct}}
+  - {id: tertiary_enrolment_pct, label: University enrolment, description: "Gross enrolment in tertiary education.", group: education, countries: ["*"], levels: [country], unit: percent, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: tertiary_enrolment_pct}}
+  - {id: education_spending_pct_gdp, label: Education spending, description: "Public spending on education as a share of GDP.", group: education, countries: ["*"], levels: [country], unit: percent, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: education_spending_pct_gdp}}
+  - {id: health_spending_pct_gdp, label: Health spending, description: "Current health spending as a share of GDP.", group: health, countries: ["*"], levels: [country], unit: percent, better: higher, read: number, freshness: statistic, inherit: true, from: {claims: health_spending_pct_gdp}}
+  - {id: aged_65_plus_pct, label: Aged 65 and over, description: "Share of people aged 65 and over. Shown, not scored.", group: people, countries: ["*"], levels: [country], unit: percent, freshness: statistic, from: {claims: aged_65_plus_pct}}
+  - {id: migrants_pct, label: Born abroad, description: "International migrants as a share of the population. Shown, not scored.", group: people, countries: ["*"], levels: [country], unit: percent, freshness: statistic, from: {claims: migrants_pct}}
   # ---------------------------------------------------------------------------------------------- researched
   - id: digital_nomad_visa
     label: Visa for remote workers
