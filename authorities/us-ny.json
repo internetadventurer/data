@@ -25,6 +25,65 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-ny-psc",
+   "name": "New York State Public Service Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ny",
+   "website": "https://dps.ny.gov",
+   "summary": "Regulates the state's electric, gas, steam, telecommunications and water utilities and oversees the cable industry. Staffed by the Department of Public Service.",
+   "digital": [
+    {
+     "name": "Consumer support",
+     "kind": "portal",
+     "url": "https://dps.ny.gov/consumer-support"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://dps.ny.gov/about-us",
+     "title": "NY Department of Public Service: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ny-dtf",
+   "name": "New York State Department of Taxation and Finance",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-ny",
+   "website": "https://www.tax.ny.gov",
+   "summary": "Collects state personal income tax and state and local sales and use tax.",
+   "sources": [
+    {
+     "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/sales_tax_rates_additional_sales_taxes_and_fees.htm",
+     "title": "NY Department of Taxation and Finance: Sales tax rates, additional sales taxes and fees"
+    },
+    {
+     "url": "https://www.tax.ny.gov/pit/file/tax-tables/it201i-2025.htm",
+     "title": "NY Department of Taxation and Finance: Tax tables for Form IT-201 (2025)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ny-dos-corporations",
+   "name": "New York Department of State, Division of Corporations, State Records and UCC",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-ny",
+   "website": "https://dos.ny.gov/division-corporations-state-records-and-uniform-commercial-code",
+   "summary": "Files certificates of incorporation, articles of organization and certificates of limited partnership.",
+   "sources": [
+    {
+     "url": "https://dos.ny.gov/form-corporation-or-business",
+     "title": "NY Department of State: Form a corporation or business"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +103,152 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-ny-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates electric utilities.",
+   "url": "https://dps.ny.gov",
+   "sources": [
+    {
+     "url": "https://dps.ny.gov/about-us",
+     "title": "NY Department of Public Service: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ny-psc",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates gas and steam utilities.",
+   "url": "https://dps.ny.gov",
+   "sources": [
+    {
+     "url": "https://dps.ny.gov/about-us",
+     "title": "NY Department of Public Service: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ny-psc",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates water utilities.",
+   "url": "https://dps.ny.gov",
+   "sources": [
+    {
+     "url": "https://dps.ny.gov/about-us",
+     "title": "NY Department of Public Service: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ny-psc",
+   "topic": "telecom",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates telecommunications utilities and oversees the cable industry.",
+   "url": "https://dps.ny.gov",
+   "sources": [
+    {
+     "url": "https://dps.ny.gov/about-us",
+     "title": "NY Department of Public Service: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ny-dtf",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects New York State personal income tax, and New York City and Yonkers income tax on the same return.",
+   "url": "https://www.tax.ny.gov/pit/file/tax-tables/",
+   "sources": [
+    {
+     "url": "https://www.tax.ny.gov/pit/file/tax-tables/it201i-2025.htm",
+     "title": "NY Department of Taxation and Finance: Tax tables for Form IT-201 (2025)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ny-dtf",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax: a 4% state rate plus local rates set by cities, counties and school districts. An extra 0.375% applies in the MCTD.",
+   "url": "https://www.tax.ny.gov/bus/st/rates.htm",
+   "sources": [
+    {
+     "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/sales_tax_rates_additional_sales_taxes_and_fees.htm",
+     "title": "NY Department of Taxation and Finance: Sales tax rates, additional sales taxes and fees"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ny-dos-corporations",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Forms business, benefit, professional and not-for-profit corporations, LLCs, professional LLCs and limited partnerships. Online filing is available.",
+   "url": "https://dos.ny.gov/form-corporation-or-business",
+   "sources": [
+    {
+     "url": "https://dos.ny.gov/form-corporation-or-business",
+     "title": "NY Department of State: Form a corporation or business"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ny-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "New residents must register their vehicle within 30 days. You need NY auto liability insurance, the original proof of ownership and payment of sales tax.",
+   "url": "https://dmv.ny.gov/registration/register-an-out-of-state-vehicle",
+   "sources": [
+    {
+     "url": "https://dmv.ny.gov/registration/register-an-out-of-state-vehicle",
+     "title": "NY DMV: Register an out-of-state vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-ny-dtf",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 4,
+   "unit": "percent",
+   "applies_to": "Taxable sales; local rates are added",
+   "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/sales_tax_rates_additional_sales_taxes_and_fees.htm",
+   "notes": "An additional 0.375% applies within the Metropolitan Commuter Transportation District (MCTD).",
+   "checked": "2026-12-03"
   }
  ]
 }

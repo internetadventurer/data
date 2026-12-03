@@ -25,6 +25,66 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-al-psc",
+   "name": "Alabama Public Service Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-al",
+   "website": "https://psc.alabama.gov/",
+   "summary": "Regulates rates and services of investor-owned electric utilities; Alabama Power Company is the only electric utility under its authority. Co-ops, city systems and TVA are not.",
+   "contact": {
+    "phone": "+1 334 242 5218",
+    "address": "100 N Union St, RSA Union, Montgomery, AL 36104"
+   },
+   "sources": [
+    {
+     "url": "https://psc.alabama.gov/electricity/",
+     "title": "Alabama PSC: Electricity"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-al-dor",
+   "name": "Alabama Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-al",
+   "website": "https://www.revenue.alabama.gov/",
+   "summary": "Collects state income and sales taxes. Its Motor Vehicle Division oversees vehicle registration, which county license plate offices carry out.",
+   "sources": [
+    {
+     "url": "https://www.revenue.alabama.gov/faqs/what-is-alabamas-individual-income-tax-rate/",
+     "title": "Alabama DOR: What is Alabama's individual income tax rate?"
+    },
+    {
+     "url": "https://www.revenue.alabama.gov/sales-use/tax-rates/state-sales-use-tax-rates/",
+     "title": "Alabama DOR: State sales and use tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-al-sos",
+   "name": "Alabama Secretary of State",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-al",
+   "website": "https://www.sos.alabama.gov/",
+   "summary": "Its Business Entity Division keeps the records of corporations, nonprofit corporations and limited liability companies.",
+   "contact": {
+    "phone": "+1 334 242 5324",
+    "address": "770 Washington Avenue, Suite 580, Montgomery, AL 36104"
+   },
+   "sources": [
+    {
+     "url": "https://www.sos.alabama.gov/business-entities",
+     "title": "Alabama Secretary of State: Business Entities"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +104,117 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-al-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees rates and service of investor-owned electric utilities. Only Alabama Power falls under it. Electric co-ops, city systems and TVA are not regulated by it.",
+   "how": "Consumer complaints: 1-800-392-8050.",
+   "url": "https://psc.alabama.gov/electricity/",
+   "sources": [
+    {
+     "url": "https://psc.alabama.gov/electricity/",
+     "title": "Alabama PSC: Electricity"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-al-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects the state individual income tax. Rates are 2%, 4% and 5%.",
+   "url": "https://www.revenue.alabama.gov/faqs/what-is-alabamas-individual-income-tax-rate/",
+   "sources": [
+    {
+     "url": "https://www.revenue.alabama.gov/faqs/what-is-alabamas-individual-income-tax-rate/",
+     "title": "Alabama DOR: What is Alabama's individual income tax rate?"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-al-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Collects the state sales and use tax. The general state rate is 4%. Cities and counties add their own rates.",
+   "url": "https://www.revenue.alabama.gov/sales-use/tax-rates/state-sales-use-tax-rates/",
+   "sources": [
+    {
+     "url": "https://www.revenue.alabama.gov/sales-use/tax-rates/state-sales-use-tax-rates/",
+     "title": "Alabama DOR: State sales and use tax rates"
+    },
+    {
+     "url": "https://www.revenue.alabama.gov/tax-rates/",
+     "title": "Alabama DOR: Tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-al-sos",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Keeps the records of for-profit corporations, nonprofit corporations and LLCs formed in Alabama, and of out-of-state entities.",
+   "url": "https://www.sos.alabama.gov/business-entities",
+   "sources": [
+    {
+     "url": "https://www.sos.alabama.gov/business-entities",
+     "title": "Alabama Secretary of State: Business Entities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-al-dor",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Vehicles are registered at the license plate office of the county where the owner lives. The Motor Vehicle Division handles interstate (IRP) trucks and government vehicles.",
+   "url": "https://www.revenue.alabama.gov/faqs/where-do-i-go-to-register-my-motor-vehicle-in-alabama/",
+   "sources": [
+    {
+     "url": "https://www.revenue.alabama.gov/faqs/where-do-i-go-to-register-my-motor-vehicle-in-alabama/",
+     "title": "Alabama DOR: Where do I go to register my motor vehicle in Alabama?"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-al-dor",
+   "topic": "sales_tax",
+   "name": "State sales and use tax (general)",
+   "value": 4,
+   "unit": "percent",
+   "applies_to": "General retail sales; local rates are added",
+   "url": "https://www.revenue.alabama.gov/sales-use/tax-rates/state-sales-use-tax-rates/",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-al-dor",
+   "topic": "income_tax",
+   "name": "Individual income tax, top rate",
+   "value": 5,
+   "unit": "percent",
+   "applies_to": "Taxable income over $3,000 (single) or $6,000 (married filing jointly)",
+   "url": "https://www.revenue.alabama.gov/faqs/what-is-alabamas-individual-income-tax-rate/",
+   "notes": "Brackets: single, head of family and married filing separately 2% on the first $500, 4% on the next $2,500, 5% above $3,000; married filing jointly 2% on the first $1,000, 4% on the next $5,000, 5% above $6,000.",
+   "checked": "2026-12-03"
   }
  ]
 }

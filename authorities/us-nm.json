@@ -25,6 +25,42 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-nm-prc",
+   "name": "New Mexico Public Regulation Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-nm",
+   "website": "https://prc.nm.gov",
+   "summary": "Works to ensure safe operations and reliable utility services at fair, just and reasonable rates. Its company directory covers electric, gas, water, sewer and telecommunications companies and co-ops; it also has a Pipeline Safety Division.",
+   "contact": {
+    "phone": "+1 888 427 5772",
+    "address": "P.O. Box 1269, Santa Fe, NM 87504-1269"
+   },
+   "sources": [
+    {
+     "url": "https://prc.nm.gov",
+     "title": "New Mexico PRC: Home"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nm-sos",
+   "name": "New Mexico Secretary of State",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-nm",
+   "website": "https://www.sos.nm.gov",
+   "summary": "Its Business Services lets people start and maintain a business and look up registered businesses through the online Business Portal.",
+   "sources": [
+    {
+     "url": "https://www.sos.state.nm.us/business-services/online-business-services/",
+     "title": "New Mexico SOS: Online business services"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +80,91 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-nm-prc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates electric companies and electric co-ops, and gas, water, sewer and telecommunications companies, to keep service safe and rates fair.",
+   "how": "Phone: 1-888-427-5772.",
+   "url": "https://prc.nm.gov",
+   "sources": [
+    {
+     "url": "https://prc.nm.gov",
+     "title": "New Mexico PRC: Home"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nm-sos",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers businesses, including domestic LLC formation, and takes corporate and partnership reports.",
+   "how": "Log in or create an account on the SOS Business Portal.",
+   "url": "https://www.sos.state.nm.us/business-services/online-business-services/",
+   "sources": [
+    {
+     "url": "https://www.sos.state.nm.us/business-services/online-business-services/",
+     "title": "New Mexico SOS: Online business services"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nm-driver-licensing",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "New Mexico has a gross receipts tax (GRT) instead of a typical sales tax. It is imposed on businesses, which often pass it on to buyers. The rate varies by location: state, county and city rates combine.",
+   "url": "https://www.tax.newmexico.gov/businesses/?p=548",
+   "sources": [
+    {
+     "url": "https://www.tax.newmexico.gov/businesses/?p=548",
+     "title": "NM Taxation and Revenue: Gross receipts tax overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nm-driver-licensing",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects personal income tax on a graduated rate table. Residents, and nonresidents with New Mexico income, who must file a federal return file Form PIT-1.",
+   "url": "https://tax.newmexico.gov/individuals/personal-income-tax-information-overview/",
+   "sources": [
+    {
+     "url": "https://tax.newmexico.gov/individuals/personal-income-tax-information-overview/",
+     "title": "NM Taxation and Revenue: Personal income tax overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nm-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The Motor Vehicle Division titles and registers vehicles. A resident who drives on New Mexico roads must register the vehicle. There is no grace period for expired registration.",
+   "how": "Anyone working in New Mexico for 30 days or more in a 60-day period is presumed a resident.",
+   "url": "https://www.mvd.newmexico.gov/register-your-vehicle",
+   "sources": [
+    {
+     "url": "https://www.mvd.newmexico.gov/?p=6011",
+     "title": "NM MVD: Who must title and register a vehicle in New Mexico"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ]
 }

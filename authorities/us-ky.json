@@ -29,6 +29,78 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ky-psc",
+   "name": "Kentucky Public Service Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ky",
+   "website": "https://psc.ky.gov/",
+   "summary": "Regulates investor-owned electric, gas, telephone, water and sewer utilities, electric and telephone co-ops, and water districts. Not city-run utilities or areas served by TVA.",
+   "contact": {
+    "phone": "+1 502 564 3940",
+    "address": "211 Sower Boulevard, Frankfort, Kentucky 40601-8294"
+   },
+   "sources": [
+    {
+     "url": "https://psc.ky.gov/Home/About",
+     "title": "Kentucky PSC: About the Public Service Commission"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ky-dor",
+   "name": "Kentucky Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-ky",
+   "website": "https://revenue.ky.gov/",
+   "summary": "Collects state taxes, including the sales and use tax and the individual income tax.",
+   "sources": [
+    {
+     "url": "https://revenue.ky.gov/Business/Sales-Use-Tax",
+     "title": "Kentucky DOR: Sales and use tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ky-sos",
+   "name": "Kentucky Secretary of State, Business Filings",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-ky",
+   "website": "https://www.sos.ky.gov/bus/business-filings",
+   "summary": "Handles business entity formation, name reservations, annual reports, amendments, mergers and dissolutions.",
+   "contact": {
+    "phone": "+1 502 564 3490",
+    "address": "1025 Capital Center Drive, Suite 201, Frankfort, KY 40602"
+   },
+   "sources": [
+    {
+     "url": "https://www.sos.ky.gov/bus/business-filings",
+     "title": "Kentucky SOS: Business filings information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ky-kytc",
+   "name": "Kentucky Transportation Cabinet",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ky",
+   "website": "https://drive.ky.gov/",
+   "summary": "Runs DRIVE, the state's driver and vehicle services site. Vehicle registration is done through county clerks.",
+   "sources": [
+    {
+     "url": "https://drive.ky.gov/Vehicles/Pages/Vehicle-Registration-Renewals.aspx",
+     "title": "DRIVE (Kentucky Transportation Cabinet): Vehicle registration and renewals"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -51,6 +123,113 @@
      "title": "Drivers Services - DRIVE (Kentucky Transportation Cabinet)"
     }
    ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ky-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates investor-owned electric utilities and electric co-ops. City-run utilities and areas served by TVA are not under it.",
+   "url": "https://psc.ky.gov/Home/About",
+   "sources": [
+    {
+     "url": "https://psc.ky.gov/Home/About",
+     "title": "Kentucky PSC: About the Public Service Commission"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ky-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects the state individual income tax. By law it is a flat 4% of net income for 2025 and 3.5% from 2026.",
+   "url": "https://revenue.ky.gov/",
+   "sources": [
+    {
+     "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56339",
+     "title": "KRS 141.020: Income tax rates (effective 2025-06-27)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ky-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Collects the sales and use tax at 6% of gross receipts or purchase price.",
+   "how": "Division of Sales and Use Tax: 502-564-5170.",
+   "url": "https://revenue.ky.gov/Business/Sales-Use-Tax",
+   "sources": [
+    {
+     "url": "https://revenue.ky.gov/Business/Sales-Use-Tax",
+     "title": "Kentucky DOR: Sales and use tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ky-sos",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Forms business entities, mostly online. Entities file an annual report by June 30 each year.",
+   "url": "https://www.sos.ky.gov/bus/business-filings",
+   "sources": [
+    {
+     "url": "https://www.sos.ky.gov/bus/business-filings",
+     "title": "Kentucky SOS: Business filings information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ky-kytc",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Vehicle registration is done at the County Clerk's office in your county of residence. Vehicles from another state need a Sheriff's inspection.",
+   "url": "https://drive.ky.gov/Vehicles/Pages/Vehicle-Registration-Renewals.aspx",
+   "sources": [
+    {
+     "url": "https://drive.ky.gov/Vehicles/Pages/Vehicle-Registration-Renewals.aspx",
+     "title": "DRIVE (Kentucky Transportation Cabinet): Vehicle registration and renewals"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-ky-dor",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 6,
+   "unit": "percent",
+   "applies_to": "Gross receipts or purchase price",
+   "url": "https://revenue.ky.gov/Business/Sales-Use-Tax",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ky-dor",
+   "topic": "income_tax",
+   "name": "Individual income tax (flat)",
+   "value": 3.5,
+   "unit": "percent",
+   "applies_to": "Net income, taxable years from 2026-01-01",
+   "period": "2026",
+   "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56339",
+   "notes": "KRS 141.020: 4% for taxable years 2024 and 2025.",
    "checked": "2026-12-03"
   }
  ]

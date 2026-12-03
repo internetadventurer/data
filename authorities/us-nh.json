@@ -25,6 +25,91 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-nh-puc",
+   "name": "New Hampshire Public Utilities Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-nh",
+   "website": "https://www.puc.nh.gov",
+   "summary": "Regulates the services and rates of electric and privately owned water and sewer utilities, with the Department of Energy. It approves rates in adjudicative proceedings.",
+   "sources": [
+    {
+     "url": "https://www.energy.nh.gov/utilities-providers/regulated-utility-services/electric",
+     "title": "NH Department of Energy: Electric"
+    },
+    {
+     "url": "https://www.energy.nh.gov/utilities-providers/regulated-utility-services/water-sewer",
+     "title": "NH Department of Energy: Water and sewer"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nh-energy",
+   "name": "New Hampshire Department of Energy",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nh",
+   "website": "https://www.energy.nh.gov",
+   "summary": "Regulates utilities with the Public Utilities Commission and takes part in rate cases.",
+   "sources": [
+    {
+     "url": "https://www.energy.nh.gov/utilities-providers/regulated-utility-services/electric",
+     "title": "NH Department of Energy: Electric"
+    },
+    {
+     "url": "https://www.energy.nh.gov/utilities-providers/regulated-utility-services/water-sewer",
+     "title": "NH Department of Energy: Water and sewer"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nh-dra",
+   "name": "New Hampshire Department of Revenue Administration",
+   "local_name": "DRA",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-nh",
+   "website": "https://www.revenue.nh.gov",
+   "summary": "Administers state taxes, including the meals and rooms (rentals) tax.",
+   "sources": [
+    {
+     "url": "https://revenue.nh.gov/news-and-media/nh-department-revenue-reminds-taxpayers-meals-and-rooms-tax-rate-reduction",
+     "title": "NH DRA: Meals and rooms tax rate reduction"
+    },
+    {
+     "url": "https://revenue.nh.gov/news-and-media/repeal-nh-interest-and-dividends-tax-now-effect",
+     "title": "NH DRA: Repeal of NH interest and dividends tax now in effect"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nh-sos-corporations",
+   "name": "New Hampshire Secretary of State, Corporation Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-nh",
+   "website": "https://sos.nh.gov/corporation-division",
+   "summary": "Files business entities, trademarks, trade names and other business filings.",
+   "digital": [
+    {
+     "name": "NH QuickStart",
+     "kind": "portal",
+     "url": "https://quickstart.sos.nh.gov/online",
+     "notes": "Register a new business or file an annual report online."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://sos.nh.gov/corporation-division",
+     "title": "NH Secretary of State: Corporation Division"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +129,100 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-nh-puc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates the services and rates of electric utilities: Eversource, Liberty Utilities, Unitil Energy Systems and the New Hampshire Electric Cooperative.",
+   "url": "https://www.energy.nh.gov/utilities-providers/regulated-utility-services/electric",
+   "sources": [
+    {
+     "url": "https://www.energy.nh.gov/utilities-providers/regulated-utility-services/electric",
+     "title": "NH Department of Energy: Electric"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nh-puc",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates the services and rates of privately owned water and sewer utilities.",
+   "url": "https://www.energy.nh.gov/utilities-providers/regulated-utility-services/water-sewer",
+   "sources": [
+    {
+     "url": "https://www.energy.nh.gov/utilities-providers/regulated-utility-services/water-sewer",
+     "title": "NH Department of Energy: Water and sewer"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nh-dra",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "The Interest and Dividends Tax was repealed for tax periods beginning on or after 1 January 2025. Earlier periods can still be audited and collected.",
+   "url": "https://revenue.nh.gov/news-and-media/repeal-nh-interest-and-dividends-tax-now-effect",
+   "sources": [
+    {
+     "url": "https://revenue.nh.gov/news-and-media/repeal-nh-interest-and-dividends-tax-now-effect",
+     "title": "NH DRA: Repeal of NH interest and dividends tax now in effect"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nh-dra",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects the meals and rooms (rentals) tax, 8.5% since 1 October 2021.",
+   "url": "https://revenue.nh.gov/news-and-media/nh-department-revenue-reminds-taxpayers-meals-and-rooms-tax-rate-reduction",
+   "sources": [
+    {
+     "url": "https://revenue.nh.gov/news-and-media/nh-department-revenue-reminds-taxpayers-meals-and-rooms-tax-rate-reduction",
+     "title": "NH DRA: Meals and rooms tax rate reduction"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nh-sos-corporations",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Files business entities and trade names. Register a new business or file an annual report online through NH QuickStart.",
+   "url": "https://sos.nh.gov/corporation-division",
+   "sources": [
+    {
+     "url": "https://sos.nh.gov/corporation-division",
+     "title": "NH Secretary of State: Corporation Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-nh-dra",
+   "topic": "sales_tax",
+   "name": "Meals and rooms (rentals) tax",
+   "value": 8.5,
+   "unit": "percent",
+   "period": "Since 1 October 2021",
+   "url": "https://revenue.nh.gov/news-and-media/nh-department-revenue-reminds-taxpayers-meals-and-rooms-tax-rate-reduction",
+   "checked": "2026-12-03"
   }
  ]
 }

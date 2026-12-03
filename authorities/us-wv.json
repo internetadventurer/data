@@ -25,6 +25,46 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-wv-psc",
+   "name": "Public Service Commission of West Virginia",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-wv",
+   "website": "https://www.psc.state.wv.us",
+   "summary": "Regulates public utilities and transportation safety, so that reasonably priced and reliable utility services are available to all customers.",
+   "contact": {
+    "phone": "+1 304 340 0300",
+    "address": "201 Brooks Street, Charleston, WV 25301"
+   },
+   "sources": [
+    {
+     "url": "https://www.wv.gov/agencies/public-service-commission",
+     "title": "WV.gov: Public Service Commission"
+    },
+    {
+     "url": "https://code.wvlegislature.gov/pdf/24-2/",
+     "title": "W. Va. Code Chapter 24, Article 2: Powers and duties of the Public Service Commission"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wv-dmv",
+   "name": "West Virginia Division of Motor Vehicles",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wv",
+   "website": "https://transportation.wv.gov/DMV/",
+   "summary": "Titles and registers vehicles in West Virginia.",
+   "sources": [
+    {
+     "url": "https://transportation.wv.gov/DMV/Vehicle-Services/Pages/New-Residents.aspx",
+     "title": "WV DMV: New residents"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +84,44 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-wv-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Its jurisdiction covers all public utilities in the state, including those supplying electricity, whether run by cities or others.",
+   "how": "Toll-free: 800-344-5113.",
+   "url": "https://www.psc.state.wv.us",
+   "sources": [
+    {
+     "url": "https://code.wvlegislature.gov/pdf/24-2/",
+     "title": "W. Va. Code 24-2-1: Jurisdiction of the commission"
+    },
+    {
+     "url": "https://www.wv.gov/agencies/public-service-commission",
+     "title": "WV.gov: Public Service Commission"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wv-dmv",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "New residents must title and register their vehicles within 30 days of establishing residency, using form DMV-1-TR.",
+   "url": "https://transportation.wv.gov/DMV/Vehicle-Services/Pages/New-Residents.aspx",
+   "sources": [
+    {
+     "url": "https://transportation.wv.gov/DMV/Vehicle-Services/Pages/New-Residents.aspx",
+     "title": "WV DMV: New residents"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ]
 }

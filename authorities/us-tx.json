@@ -29,6 +29,85 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tx-puc",
+   "name": "Public Utility Commission of Texas",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-tx",
+   "website": "https://www.puc.texas.gov/",
+   "summary": "Regulates the state's electric, telecommunication, and water and sewer utilities. Fully regulates integrated electric utilities outside the ERCOT grid, and regulates transmission and distribution utilities across the state.",
+   "sources": [
+    {
+     "url": "https://www.puc.texas.gov/agency/about/mission.aspx",
+     "title": "PUCT: Mission and history"
+    },
+    {
+     "url": "https://www.puc.texas.gov/industry/electric/Default.aspx",
+     "title": "PUCT: Electric industry"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tx-comptroller",
+   "name": "Texas Comptroller of Public Accounts",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-tx",
+   "website": "https://comptroller.texas.gov/",
+   "summary": "Collects state taxes such as the sales and use tax and the franchise tax. Texas has no individual income tax.",
+   "sources": [
+    {
+     "url": "https://comptroller.texas.gov/taxes/sales/index.php",
+     "title": "Texas Comptroller: Sales and use tax"
+    },
+    {
+     "url": "https://comptroller.texas.gov/taxes/",
+     "title": "Texas Comptroller: Taxes"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tx-sos-corporations",
+   "name": "Texas Secretary of State, Corporations Section",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-tx",
+   "website": "https://www.sos.texas.gov/corp/index.shtml",
+   "summary": "Takes the certificates of formation that create corporations, LLCs and LPs, online through SOSDirect or SOSPortal, by fax or mail. Gives records information and certified copies.",
+   "contact": {
+    "address": "400 W. 15th Street, Austin, Texas (in-person services)"
+   },
+   "sources": [
+    {
+     "url": "https://www.sos.texas.gov/corp/index.shtml",
+     "title": "Texas SOS: Corporations Section"
+    },
+    {
+     "url": "https://www.sos.texas.gov/corp/formationfaqs.shtml",
+     "title": "Texas SOS: Formation FAQs"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tx-txdmv",
+   "name": "Texas Department of Motor Vehicles",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-tx",
+   "website": "https://www.txdmv.gov/",
+   "summary": "Oversees vehicle titles and registration. Registration is done at county tax assessor-collector offices.",
+   "sources": [
+    {
+     "url": "https://www.txdmv.gov/motorists/new-to-texas",
+     "title": "TxDMV: New to Texas"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -51,6 +130,123 @@
      "title": "Driver License | Department of Public Safety"
     }
    ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tx-puc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates transmission and distribution utilities statewide and fully regulates integrated electric utilities outside the ERCOT grid. Registers retail electric providers, aggregators and brokers.",
+   "url": "https://www.puc.texas.gov/industry/electric/Default.aspx",
+   "sources": [
+    {
+     "url": "https://www.puc.texas.gov/agency/about/mission.aspx",
+     "title": "PUCT: Mission and history"
+    },
+    {
+     "url": "https://www.puc.texas.gov/industry/electric/Default.aspx",
+     "title": "PUCT: Electric industry"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tx-comptroller",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "None: Texas has no individual income tax. The state constitution says the legislature may not tax the net incomes of individuals.",
+   "url": "https://comptroller.texas.gov/taxes/",
+   "sources": [
+    {
+     "url": "https://law.counselstack.com/constitution/tx/VIII/24-a",
+     "title": "Texas Constitution, Article VIII, Section 24-a (CounselStack)"
+    },
+    {
+     "url": "https://capitol.texas.gov/tlodocs/86R/billtext/pdf/HJ00038F.pdf#navpanes=0",
+     "title": "Texas Legislature: HJR 38 (2019), enrolled text"
+    },
+    {
+     "url": "https://comptroller.texas.gov/taxes/",
+     "title": "Texas Comptroller: Taxes (no individual income tax listed)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tx-comptroller",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Collects the state sales and use tax of 6.25%. Cities, counties, special districts and transit authorities may add up to 2%, for a combined maximum of 8.25%.",
+   "url": "https://comptroller.texas.gov/taxes/sales/index.php",
+   "sources": [
+    {
+     "url": "https://comptroller.texas.gov/taxes/sales/index.php",
+     "title": "Texas Comptroller: Sales and use tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tx-sos-corporations",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Corporations, LLCs and LPs are formed by filing a certificate of formation here. File online through SOSDirect at any time.",
+   "url": "https://www.sos.texas.gov/corp/formationfaqs.shtml",
+   "sources": [
+    {
+     "url": "https://www.sos.texas.gov/corp/formationfaqs.shtml",
+     "title": "Texas SOS: Formation FAQs"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tx-txdmv",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register at your county tax assessor-collector office. New residents have 30 days after moving. In emissions counties, pass an emissions inspection first.",
+   "url": "https://www.txdmv.gov/motorists/new-to-texas",
+   "sources": [
+    {
+     "url": "https://www.txdmv.gov/motorists/new-to-texas",
+     "title": "TxDMV: New to Texas"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-tx-comptroller",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 6.25,
+   "unit": "percent",
+   "applies_to": "Retail sales; local taxes up to 2% are added (maximum combined 8.25%)",
+   "url": "https://comptroller.texas.gov/taxes/sales/index.php",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tx-comptroller",
+   "topic": "income_tax",
+   "name": "Individual income tax",
+   "value": 0,
+   "unit": "percent",
+   "applies_to": "None: the constitution bars a tax on the net incomes of individuals",
+   "url": "https://law.counselstack.com/constitution/tx/VIII/24-a",
+   "notes": "Texas Constitution Art. VIII, Sec. 24-a, from HJR 38 (2019). The official statutes site needs JavaScript; text read on CounselStack.",
    "checked": "2026-12-03"
   }
  ]

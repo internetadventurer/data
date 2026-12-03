@@ -29,6 +29,62 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ak-rca",
+   "name": "Regulatory Commission of Alaska",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ak",
+   "website": "https://rca.alaska.gov",
+   "summary": "A quasi-judicial agency that regulates public utilities by certifying qualified providers of utility and pipeline services. Its consumer pages cover telephone, electric, natural gas, water and wastewater, and refuse.",
+   "contact": {
+    "phone": "+1 907 276 6222",
+    "address": "701 West Eighth Avenue, Suite 300, Anchorage, AK 99501-3469"
+   },
+   "sources": [
+    {
+     "url": "https://rca.alaska.gov/RCAWeb/AboutRCA/AboutTheRCA.aspx",
+     "title": "RCA: About the RCA"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ak-cbpl",
+   "name": "Alaska Division of Corporations, Business and Professional Licensing",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ak",
+   "website": "https://www.commerce.alaska.gov/web/cbpl",
+   "summary": "Part of the Department of Commerce, Community, and Economic Development. Its Corporations Section takes formation and registration filings for corporations and LLCs.",
+   "contact": {
+    "phone": "+1 907 465 2550",
+    "address": "P.O. Box 110806, Juneau, AK 99811-0806"
+   },
+   "sources": [
+    {
+     "url": "https://www.commerce.alaska.gov/web/cbpl/Corporations/CreateFileNewEntity",
+     "title": "Alaska CBPL: Create and file a new entity"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ak-state-assessor",
+   "name": "Alaska Office of the State Assessor",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ak",
+   "website": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+   "summary": "Part of the Division of Community and Regional Affairs, Department of Commerce, Community, and Economic Development. Publishes information on local sales taxes.",
+   "sources": [
+    {
+     "url": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+     "title": "Alaska Office of the State Assessor: Alaska sales tax information"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -49,6 +105,77 @@
     {
      "url": "https://dmv.alaska.gov/credential-services/driver-license-permit-and-state-id",
      "title": "Alaska DMV: Driver License, Permit, and State ID"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ak-rca",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates electric utilities, along with telephone, natural gas, water, wastewater and refuse utilities. Certifies who may provide the service.",
+   "how": "Consumer line: (907) 276-6222, or (800) 390-2782 toll free within Alaska outside Anchorage.",
+   "url": "https://rca.alaska.gov",
+   "sources": [
+    {
+     "url": "https://rca.alaska.gov/RCAWeb/AboutRCA/AboutTheRCA.aspx",
+     "title": "RCA: About the RCA"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ak-cbpl",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Its Corporations Section forms and registers corporations and LLCs, both Alaskan and from out of state.",
+   "how": "Use the forms on the Corporation Forms & Fees page. Some filings can be made online; otherwise by mail. Email is not accepted.",
+   "url": "https://www.commerce.alaska.gov/web/cbpl/Corporations/CreateFileNewEntity",
+   "sources": [
+    {
+     "url": "https://www.commerce.alaska.gov/web/cbpl/Corporations/CreateFileNewEntity",
+     "title": "Alaska CBPL: Create and file a new entity"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ak-state-assessor",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The State of Alaska does not levy a sales tax. Several cities and boroughs do levy their own.",
+   "how": "Ask the city or borough where you buy or sell.",
+   "url": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+   "sources": [
+    {
+     "url": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+     "title": "Alaska Office of the State Assessor: Alaska sales tax information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ak-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Registers vehicles. Every vehicle in Alaska must be registered unless exempt. Registration lasts two years.",
+   "how": "New residents, or people who start work in Alaska, must register within 10 days.",
+   "url": "https://dmv.alaska.gov/vehicle-services/general-vehicle-registration/",
+   "sources": [
+    {
+     "url": "https://dmv.alaska.gov/vehicle-services/general-vehicle-registration/",
+     "title": "Alaska DMV: General vehicle registration"
     }
    ],
    "checked": "2026-12-03"

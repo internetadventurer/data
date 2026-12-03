@@ -29,6 +29,85 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ri-puc",
+   "name": "Rhode Island Public Utilities Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ri",
+   "website": "https://ripuc.ri.gov",
+   "summary": "Quasi-judicial body that holds hearings on rates and tariffs for gas, electric distribution, water, telephone and pipeline utilities.",
+   "contact": {
+    "phone": "+1 401 941 4500",
+    "address": "89 Jefferson Boulevard, Warwick, RI 02888"
+   },
+   "sources": [
+    {
+     "url": "https://ripuc.ri.gov/general-information/agency-history",
+     "title": "RI Public Utilities Commission: Agency history"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ri-dpuc",
+   "name": "Rhode Island Division of Public Utilities and Carriers",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ri",
+   "website": "https://ripuc.ri.gov",
+   "summary": "Carries out utility laws and commission orders, certifies public utilities, and regulates road carriers and cable television.",
+   "contact": {
+    "phone": "+1 401 941 4500",
+    "address": "89 Jefferson Boulevard, Warwick, RI 02888"
+   },
+   "sources": [
+    {
+     "url": "https://ripuc.ri.gov/general-information/agency-history",
+     "title": "RI Public Utilities Commission: Agency history"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ri-taxation",
+   "name": "Rhode Island Division of Taxation",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-ri",
+   "website": "https://tax.ri.gov",
+   "summary": "Part of the Department of Revenue. Collects personal income tax and sales and use tax.",
+   "contact": {
+    "address": "One Capitol Hill, Providence, RI 02908-5800"
+   },
+   "sources": [
+    {
+     "url": "https://tax.ri.gov/guidance/information-and-faqs/general-faqs",
+     "title": "RI Division of Taxation: General FAQs"
+    },
+    {
+     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-01/2025%20RI%20Tax%20Tables_Full.pdf",
+     "title": "RI Division of Taxation: 2025 tax tables and rate schedule"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ri-sos-business",
+   "name": "Rhode Island Department of State, Business Services Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-ri",
+   "website": "https://www.sos.ri.gov/divisions/business-services",
+   "summary": "Registers most business structures: LLCs, corporations, partnerships and cooperatives.",
+   "sources": [
+    {
+     "url": "https://www.sos.ri.gov/divisions/business-services/ri-business/start-your-rhode-island-business",
+     "title": "RI Department of State: Start your Rhode Island business"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -51,6 +130,157 @@
      "title": "Rhode Island DMV: New License Permits"
     }
    ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ri-puc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Holds hearings and sets rates for electric distribution utilities.",
+   "url": "https://ripuc.ri.gov",
+   "sources": [
+    {
+     "url": "https://ripuc.ri.gov/general-information/agency-history",
+     "title": "RI Public Utilities Commission: Agency history"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ri-puc",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Holds hearings and sets rates for gas and pipeline utilities.",
+   "url": "https://ripuc.ri.gov",
+   "sources": [
+    {
+     "url": "https://ripuc.ri.gov/general-information/agency-history",
+     "title": "RI Public Utilities Commission: Agency history"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ri-puc",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Holds hearings and sets rates for water utilities.",
+   "url": "https://ripuc.ri.gov",
+   "sources": [
+    {
+     "url": "https://ripuc.ri.gov/general-information/agency-history",
+     "title": "RI Public Utilities Commission: Agency history"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ri-taxation",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects personal income tax. 2025 rates are 3.75%, 4.75% and 5.99%, the same brackets for every filing status.",
+   "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-01/2025%20RI%20Tax%20Tables_Full.pdf",
+   "sources": [
+    {
+     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-01/2025%20RI%20Tax%20Tables_Full.pdf",
+     "title": "RI Division of Taxation: 2025 tax tables and rate schedule"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ri-taxation",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax at 7%.",
+   "url": "https://tax.ri.gov/guidance/information-and-faqs/general-faqs",
+   "sources": [
+    {
+     "url": "https://tax.ri.gov/guidance/information-and-faqs/general-faqs",
+     "title": "RI Division of Taxation: General FAQs"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ri-sos-business",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Most business structures must register. Most can file online; LLPs and producers' and consumers' cooperatives file on paper.",
+   "url": "https://www.sos.ri.gov/divisions/business-services/ri-business/start-your-rhode-island-business",
+   "sources": [
+    {
+     "url": "https://www.sos.ri.gov/divisions/business-services/ri-business/start-your-rhode-island-business",
+     "title": "RI Department of State: Start your Rhode Island business"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ri-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Within 30 days of moving to Rhode Island, get a new title and registration. Have the vehicle inspected within 5 days of registering.",
+   "how": "Complete the application for registration and the sales or use tax exemption forms.",
+   "url": "https://dmv.ri.gov/registrations-plates-titles/registration/moving-ri-out-state",
+   "sources": [
+    {
+     "url": "https://dmv.ri.gov/registrations-plates-titles/registration/moving-ri-out-state",
+     "title": "RI DMV: Moving into RI from out of state"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-ri-taxation",
+   "topic": "sales_tax",
+   "name": "Sales and use tax",
+   "value": 7,
+   "unit": "percent",
+   "url": "https://tax.ri.gov/guidance/information-and-faqs/general-faqs",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ri-taxation",
+   "topic": "income_tax",
+   "name": "Personal income tax, lowest bracket",
+   "value": 3.75,
+   "unit": "percent",
+   "applies_to": "Taxable income up to $79,900",
+   "period": "2025",
+   "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-01/2025%20RI%20Tax%20Tables_Full.pdf",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ri-taxation",
+   "topic": "income_tax",
+   "name": "Personal income tax, top bracket",
+   "value": 5.99,
+   "unit": "percent",
+   "applies_to": "Taxable income over $181,650",
+   "period": "2025",
+   "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-01/2025%20RI%20Tax%20Tables_Full.pdf",
+   "notes": "Middle bracket 4.75%. Same schedule for all filing statuses.",
    "checked": "2026-12-03"
   }
  ]

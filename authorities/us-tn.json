@@ -25,6 +25,62 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-tn-tpuc",
+   "name": "Tennessee Public Utility Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-tn",
+   "website": "https://tn.gov/tpuc/",
+   "summary": "Sets the rates and service standards of privately owned telephone, natural gas, electric and water utilities.",
+   "sources": [
+    {
+     "url": "https://tn.gov/tpuc/agency.html",
+     "title": "Tennessee Public Utility Commission: Agency"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tn-dor",
+   "name": "Tennessee Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-tn",
+   "website": "https://www.tn.gov/revenue.html",
+   "summary": "Collects the state sales and use tax. Tennessee has no state income tax on earned income. Its title and registration rules are carried out by county clerks.",
+   "sources": [
+    {
+     "url": "https://revenue.support.tn.gov/hc/en-us/articles/360058139672-SUT-13-Sales-and-Use-Tax-Rates-Overview",
+     "title": "Tennessee DOR: SUT-13 Sales and use tax rates, overview"
+    },
+    {
+     "url": "https://revenue.support.tn.gov/hc/en-us/articles/360057595051-GEN-34-Income-Tax-Withholding",
+     "title": "Tennessee DOR: GEN-34 Income tax withholding"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tn-sos",
+   "name": "Tennessee Secretary of State, Business Services",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-tn",
+   "website": "https://sos.tn.gov/businesses",
+   "summary": "Receives formation documents from corporations, LLCs, limited partnerships and limited liability partnerships, and takes annual reports.",
+   "sources": [
+    {
+     "url": "https://sos.tn.gov/node/319",
+     "title": "Tennessee SOS: What types of business entities file documents with the Secretary of State?"
+    },
+    {
+     "url": "https://sos.tn.gov/businesses/services",
+     "title": "Tennessee SOS: Business services"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +100,124 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-tn-tpuc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Sets rates and service standards of privately owned electric utilities.",
+   "url": "https://tn.gov/tpuc/agency.html",
+   "sources": [
+    {
+     "url": "https://tn.gov/tpuc/agency.html",
+     "title": "Tennessee Public Utility Commission: Agency"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tn-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "None: Tennessee has no state income tax on earned income, so there is no state withholding. The Hall tax on interest and dividends was fully repealed from 1 January 2021.",
+   "url": "https://revenue.support.tn.gov/hc/en-us/articles/360057595051-GEN-34-Income-Tax-Withholding",
+   "sources": [
+    {
+     "url": "https://revenue.support.tn.gov/hc/en-us/articles/360057595051-GEN-34-Income-Tax-Withholding",
+     "title": "Tennessee DOR: GEN-34 Income tax withholding"
+    },
+    {
+     "url": "https://revenue.support.tn.gov/hc/en-us/articles/360057828631-HIT-3-Hall-Income-Tax-Repealed-Beginning-January-2021",
+     "title": "Tennessee DOR: HIT-3 Hall income tax repealed beginning January 1, 2021"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tn-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Collects the sales and use tax. The state rate is 7% for most items and 4% for food. Local rates are set by counties and some cities, up to 2.75%.",
+   "url": "https://revenue.support.tn.gov/hc/en-us/articles/360058139672-SUT-13-Sales-and-Use-Tax-Rates-Overview",
+   "sources": [
+    {
+     "url": "https://revenue.support.tn.gov/hc/en-us/articles/360058139672-SUT-13-Sales-and-Use-Tax-Rates-Overview",
+     "title": "Tennessee DOR: SUT-13 Sales and use tax rates, overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tn-sos",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Receives formation documents from corporations, LLCs, limited partnerships and LLPs. New businesses can file online after a name search.",
+   "url": "https://sos.tn.gov/businesses/services",
+   "sources": [
+    {
+     "url": "https://sos.tn.gov/node/319",
+     "title": "Tennessee SOS: What types of business entities file documents with the Secretary of State?"
+    },
+    {
+     "url": "https://sos.tn.gov/businesses/services",
+     "title": "Tennessee SOS: Business services"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tn-dor",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "New residents apply for title and registration at their local county clerk's office.",
+   "url": "https://revenue.support.tn.gov/hc/en-us/articles/360059963672-VTR-48-Procedure-for-New-Residents-to-Get-a-Tennessee-License-Plate",
+   "sources": [
+    {
+     "url": "https://revenue.support.tn.gov/hc/en-us/articles/360059963672-VTR-48-Procedure-for-New-Residents-to-Get-a-Tennessee-License-Plate",
+     "title": "Tennessee DOR: VTR-48 Procedure for new residents to get a Tennessee license plate"
+    },
+    {
+     "url": "https://www.tn.gov/revenue/title-and-registration/vehicle-titling/titling-a-vehicle-new.html",
+     "title": "Tennessee DOR: Titling a vehicle (new residents)"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-tn-dor",
+   "topic": "sales_tax",
+   "name": "State sales and use tax (general)",
+   "value": 7,
+   "unit": "percent",
+   "applies_to": "Most taxable items and services; local rates up to 2.75% are added",
+   "url": "https://revenue.support.tn.gov/hc/en-us/articles/360058139672-SUT-13-Sales-and-Use-Tax-Rates-Overview",
+   "notes": "Food and food ingredients: 4% state rate.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tn-dor",
+   "topic": "income_tax",
+   "name": "State income tax on earned income",
+   "value": 0,
+   "unit": "percent",
+   "applies_to": "None: no state income tax on earned income",
+   "url": "https://revenue.support.tn.gov/hc/en-us/articles/360057595051-GEN-34-Income-Tax-Withholding",
+   "notes": "The Hall income tax on interest and dividends was fully repealed from 2021-01-01.",
+   "checked": "2026-12-03"
   }
  ]
 }

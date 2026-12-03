@@ -29,6 +29,81 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-sc-psc",
+   "name": "Public Service Commission of South Carolina",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-sc",
+   "website": "https://psc.sc.gov/",
+   "summary": "Regulates investor-owned electric, gas, water and wastewater and telephone utilities, and motor carriers. It does not regulate city-owned utilities.",
+   "contact": {
+    "phone": "+1 803 896 5100",
+    "address": "101 Executive Center Dr, Suite 100, Columbia, South Carolina 29210"
+   },
+   "sources": [
+    {
+     "url": "https://www.psc.sc.gov/sites/psc/files/Documents/FAQ/Frequently%20Asked%20Questions%20PDF%20For%20Website.pdf",
+     "title": "SC PSC: Frequently asked questions"
+    },
+    {
+     "url": "https://www.psc.sc.gov/index.php/node/39",
+     "title": "SC PSC: Consumer information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-sc-ors",
+   "name": "South Carolina Office of Regulatory Staff",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-sc",
+   "website": "https://ors.sc.gov/",
+   "summary": "Represents consumers of electric utilities before the Public Service Commission. Also handles electric territory disputes with city systems and co-ops, and siting of power plants and lines.",
+   "sources": [
+    {
+     "url": "https://ors.sc.gov/index.php/regulated-utilities/electric-natural-gas/electric",
+     "title": "SC ORS: Electric"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-sc-dor",
+   "name": "South Carolina Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-sc",
+   "website": "https://dor.sc.gov/",
+   "summary": "Collects the state individual income tax and sales tax. Property taxes, including on cars and homes, are run by counties.",
+   "sources": [
+    {
+     "url": "https://dor.sc.gov/moving-to-sc",
+     "title": "SCDOR: Moving to SC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-sc-sos",
+   "name": "South Carolina Secretary of State",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-sc",
+   "website": "https://sos.sc.gov/",
+   "summary": "Administers filings for corporations, nonprofit corporations, LLCs and other entities, online through Business Filings Online.",
+   "contact": {
+    "address": "1205 Pendleton Street, Suite 525, Columbia, SC 29201"
+   },
+   "sources": [
+    {
+     "url": "https://sos.sc.gov/index.php/online-filings/business-entities",
+     "title": "SC Secretary of State: Business entities"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -51,6 +126,129 @@
      "title": "Driver's License | SCDMV"
     }
    ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sc-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates investor-owned electric utilities. City-owned utilities are not under it.",
+   "url": "https://psc.sc.gov/",
+   "sources": [
+    {
+     "url": "https://www.psc.sc.gov/sites/psc/files/Documents/FAQ/Frequently%20Asked%20Questions%20PDF%20For%20Website.pdf",
+     "title": "SC PSC: Frequently asked questions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sc-ors",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Represents electric customers before the Public Service Commission. Has only limited authority over city systems and electric co-ops.",
+   "url": "https://ors.sc.gov/index.php/regulated-utilities/electric-natural-gas/electric",
+   "sources": [
+    {
+     "url": "https://ors.sc.gov/index.php/regulated-utilities/electric-natural-gas/electric",
+     "title": "SC ORS: Electric"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sc-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects the state individual income tax. The top rate is 6.0% for 2025. Brackets are adjusted each year.",
+   "url": "https://dor.sc.gov/moving-to-sc",
+   "sources": [
+    {
+     "url": "https://dor.sc.gov/moving-to-sc",
+     "title": "SCDOR: Moving to SC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sc-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Collects the statewide sales tax of 6%. Counties may add local sales taxes.",
+   "url": "https://dor.sc.gov/moving-to-sc",
+   "sources": [
+    {
+     "url": "https://dor.sc.gov/moving-to-sc",
+     "title": "SCDOR: Moving to SC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sc-sos",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Files corporations, nonprofit corporations, LLCs and other entities, online or with PDF forms.",
+   "url": "https://sos.sc.gov/index.php/online-filings/business-entities",
+   "sources": [
+    {
+     "url": "https://sos.sc.gov/index.php/online-filings/business-entities",
+     "title": "SC Secretary of State: Business entities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sc-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "SCDMV titles and registers vehicles. First pay the vehicle property tax to your county treasurer (the county auditor makes the bill), then bring the paid receipt to SCDMV.",
+   "url": "https://dmv.sc.gov/Vehicle-Owners/Moving-To-SC",
+   "fees": "New residents pay a $250 Infrastructure Maintenance Fee plus title and registration fees.",
+   "sources": [
+    {
+     "url": "https://dmv.sc.gov/Vehicle-Owners/Moving-To-SC",
+     "title": "SCDMV: Moving to SC"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-sc-dor",
+   "topic": "sales_tax",
+   "name": "Statewide sales tax",
+   "value": 6,
+   "unit": "percent",
+   "applies_to": "Retail sales; counties may add local taxes",
+   "url": "https://dor.sc.gov/moving-to-sc",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sc-dor",
+   "topic": "income_tax",
+   "name": "Individual income tax, top rate",
+   "value": 6,
+   "unit": "percent",
+   "period": "2025",
+   "url": "https://dor.sc.gov/moving-to-sc",
+   "notes": "Other brackets are adjusted each year and are not recorded here.",
    "checked": "2026-12-03"
   }
  ]

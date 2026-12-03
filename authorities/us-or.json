@@ -25,6 +25,69 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-or-puc",
+   "name": "Oregon Public Utility Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-or",
+   "website": "https://www.oregon.gov/puc",
+   "summary": "Regulates investor-owned electric and natural gas utilities. It does not regulate co-ops, utility districts or city-owned utilities, but oversees their safety.",
+   "contact": {
+    "phone": "+1 503 378 6600",
+    "address": "201 High Street SE, Suite 100, Salem, OR 97301-3398"
+   },
+   "sources": [
+    {
+     "url": "https://www.oregon.gov/puc/utilities/Pages/Energy-Who-We-Regulate.aspx",
+     "title": "Oregon PUC: Energy, who we regulate"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-or-dor",
+   "name": "Oregon Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-or",
+   "website": "https://www.oregon.gov/dor",
+   "summary": "Administers Oregon personal income tax and other state taxes. Oregon has no general sales tax.",
+   "contact": {
+    "phone": "+1 503 378 4988"
+   },
+   "sources": [
+    {
+     "url": "https://www.oregon.gov/dor/programs/individuals/pages/PIT.aspx",
+     "title": "Oregon DOR: Personal income tax"
+    },
+    {
+     "url": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+     "title": "Oregon DOR: Sales tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-or-corporation-division",
+   "name": "Oregon Secretary of State, Corporation Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-or",
+   "website": "https://sos.oregon.gov/business",
+   "summary": "Registers assumed business names, LLCs, corporations and nonprofit corporations.",
+   "contact": {
+    "phone": "+1 503 986 2200",
+    "address": "Public Service Building, 255 Capitol St. NE, Suite 151, Salem, OR 97310"
+   },
+   "sources": [
+    {
+     "url": "https://sos.oregon.gov/business/Pages/starting-business.aspx",
+     "title": "Oregon SOS: Starting a business"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +107,108 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-or-puc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates investor-owned electric utilities: Portland General Electric, Pacific Power and Idaho Power. Not co-ops, people's utility districts or city utilities.",
+   "how": "Phone: 503-378-6600, toll free 800-522-2404.",
+   "url": "https://www.oregon.gov/puc",
+   "sources": [
+    {
+     "url": "https://www.oregon.gov/puc/utilities/Pages/Energy-Who-We-Regulate.aspx",
+     "title": "Oregon PUC: Energy, who we regulate"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-or-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oregon has no general sales or use tax. New vehicles bought out of state owe a vehicle use tax before they can be titled in Oregon.",
+   "url": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+   "sources": [
+    {
+     "url": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+     "title": "Oregon DOR: Sales tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-or-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects Oregon personal income tax and publishes the rate charts for each tax year.",
+   "how": "Phone: 503-378-4988 or 800-356-4222.",
+   "url": "https://www.oregon.gov/dor/programs/individuals/pages/PIT.aspx",
+   "sources": [
+    {
+     "url": "https://www.oregon.gov/dor/programs/individuals/pages/PIT.aspx",
+     "title": "Oregon DOR: Personal income tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-or-corporation-division",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers LLCs, corporations and nonprofit corporations.",
+   "url": "https://sos.oregon.gov/business/Pages/starting-business.aspx",
+   "sources": [
+    {
+     "url": "https://sos.oregon.gov/business/Pages/starting-business.aspx",
+     "title": "Oregon SOS: Starting a business"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-or-corporation-division",
+   "topic": "trade_name",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers assumed business names.",
+   "url": "https://sos.oregon.gov/business/Pages/starting-business.aspx",
+   "sources": [
+    {
+     "url": "https://sos.oregon.gov/business/Pages/starting-business.aspx",
+     "title": "Oregon SOS: Starting a business"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-or-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "ODOT's DMV titles and registers vehicles. A vehicle must be titled in Oregon to be registered.",
+   "how": "New residents must title and register their vehicles within 30 days.",
+   "url": "https://www.oregon.gov/odot/DMV/Pages/Vehicle/Registration.aspx",
+   "sources": [
+    {
+     "url": "https://www.oregon.gov/odot/DMV/Pages/New2or/moving.aspx",
+     "title": "Oregon DMV: Moving to Oregon"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ]
 }

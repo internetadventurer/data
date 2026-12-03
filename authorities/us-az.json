@@ -25,6 +25,51 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-az-acc",
+   "name": "Arizona Corporation Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-az",
+   "website": "https://azcc.gov",
+   "summary": "Regulates investor-owned utilities and utility cooperatives (gas, water, electricity, telephone). Its Corporations Division forms and records corporations and LLCs.",
+   "contact": {
+    "phone": "+1 602 542 4251",
+    "email": "UtilitiesDiv@azcc.gov",
+    "address": "1200 W. Washington St, Phoenix, AZ 85007"
+   },
+   "sources": [
+    {
+     "url": "https://azcc.gov/utilities",
+     "title": "Arizona Corporation Commission: Utilities Division"
+    },
+    {
+     "url": "https://azcc.gov/divisions",
+     "title": "Arizona Corporation Commission: Divisions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-az-ador",
+   "name": "Arizona Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-az",
+   "website": "https://azdor.gov",
+   "summary": "Administers Arizona individual income tax and the transaction privilege tax (TPT), which it collects for the state, counties and cities.",
+   "sources": [
+    {
+     "url": "https://www.azdor.gov/business/transaction-privilege-tax",
+     "title": "ADOR: Transaction privilege tax"
+    },
+    {
+     "url": "https://azdor.gov/forms/individual-income-tax-highlights",
+     "title": "ADOR: Individual income tax highlights"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +89,114 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-az-acc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates investor-owned electric utilities such as APS and Tucson Electric Power, and electric cooperatives. It does not regulate most city-owned utilities.",
+   "how": "Utilities Division: (602) 542-4251 in Phoenix, (520) 628-6550 in Tucson, 1-800-222-7000 toll free in Arizona.",
+   "url": "https://azcc.gov/utilities",
+   "sources": [
+    {
+     "url": "https://azcc.gov/utilities",
+     "title": "Arizona Corporation Commission: Utilities Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-az-acc",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Its Corporations Division takes filings that start a corporation or LLC, and changes to Articles of Incorporation or Organization. Filings are public record.",
+   "url": "https://azcc.gov/divisions",
+   "sources": [
+    {
+     "url": "https://azcc.gov/divisions",
+     "title": "Arizona Corporation Commission: Divisions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-az-ador",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects Arizona individual income tax. For tax year 2025 the rate is 2.5% for all income levels and filing statuses.",
+   "url": "https://azdor.gov/forms/individual-income-tax-highlights",
+   "sources": [
+    {
+     "url": "https://azdor.gov/forms/individual-income-tax-highlights",
+     "title": "ADOR: Individual income tax highlights"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-az-ador",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects the transaction privilege tax (TPT). People call it a sales tax, but it is a tax on the seller for the privilege of doing business. Rates depend on the business activity, county and city.",
+   "url": "https://www.azdor.gov/business/transaction-privilege-tax",
+   "sources": [
+    {
+     "url": "https://www.azdor.gov/business/transaction-privilege-tax",
+     "title": "ADOR: Transaction privilege tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-az-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The ADOT Motor Vehicle Division registers vehicles. Most can be registered for one, two or five years, depending on emissions rules.",
+   "url": "https://azdot.gov/motor-vehicles/vehicle-services/vehicle-registration",
+   "fees": "Late registration: $8, plus $4 for each month overdue.",
+   "sources": [
+    {
+     "url": "https://azdot.gov/motor-vehicles/vehicle-services/vehicle-registration",
+     "title": "ADOT MVD: Vehicle registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-az-ador",
+   "topic": "sales_tax",
+   "name": "State transaction privilege tax (retail)",
+   "value": 5.6,
+   "unit": "percent",
+   "applies_to": "Retail classification (business code 017); county and city taxes are added",
+   "period": "Rate table effective 2026-12-01",
+   "url": "https://azdor.gov/sites/default/files/document/TPT_RATETABLE_12012026.pdf",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-az-ador",
+   "topic": "income_tax",
+   "name": "Individual income tax",
+   "value": 2.5,
+   "unit": "percent",
+   "applies_to": "All income levels and filing statuses",
+   "period": "Tax year 2025",
+   "url": "https://azdor.gov/forms/individual-income-tax-highlights",
+   "checked": "2026-12-03"
   }
  ]
 }

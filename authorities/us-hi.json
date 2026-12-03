@@ -29,6 +29,81 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-hi-puc",
+   "name": "Hawaii Public Utilities Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-hi",
+   "website": "https://puc.hawaii.gov",
+   "summary": "A quasi-judicial state agency. Regulates public utility companies that provide electricity, gas, telecommunications, private water and sewage, and motor and water carrier transportation.",
+   "contact": {
+    "phone": "+1 808 586 2020"
+   },
+   "sources": [
+    {
+     "url": "https://puc.hawaii.gov/faq/",
+     "title": "Hawaii PUC: What is the PUC?"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-hi-dotax",
+   "name": "Hawaii Department of Taxation",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-hi",
+   "website": "https://tax.hawaii.gov",
+   "summary": "Administers the general excise tax (GET) and Hawaii income tax.",
+   "sources": [
+    {
+     "url": "https://tax.hawaii.gov/?p=7651",
+     "title": "Hawaii DOTAX: General Excise Tax (GET) information"
+    },
+    {
+     "url": "https://files.hawaii.gov/tax/forms/2025/25table-on.pdf",
+     "title": "Hawaii DOTAX: 2025 tax table and rate schedules (Form N-11)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-hi-breg",
+   "name": "Hawaii Business Registration Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-hi",
+   "website": "https://cca.hawaii.gov/breg/",
+   "summary": "Part of the Department of Commerce and Consumer Affairs (DCCA). Registers corporations, partnerships, LLCs and LLPs, and trade names, trademarks and service marks.",
+   "contact": {
+    "phone": "+1 844 808 3222",
+    "address": "335 Merchant Street, Room 201, Honolulu, HI 96813"
+   },
+   "sources": [
+    {
+     "url": "https://cca.hawaii.gov/breg/registration/",
+     "title": "Hawaii BREG: Registration forms, fees and information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-hi-hdot",
+   "name": "Hawaii Department of Transportation",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-hi",
+   "website": "https://hidot.hawaii.gov",
+   "summary": "The state transportation department. Hawaii has no statewide DMV; it points people to the county that registers their vehicle.",
+   "sources": [
+    {
+     "url": "https://hidot.hawaii.gov/highways/?p=1770",
+     "title": "HDOT: Motor vehicle registration"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -51,6 +126,144 @@
      "title": "Driver's License Procedures | Department of Customer Services"
     }
    ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-hi-puc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates electric utility companies, and gas, telecommunications, private water and sewage companies.",
+   "how": "Phone: 808-586-2020.",
+   "url": "https://puc.hawaii.gov",
+   "sources": [
+    {
+     "url": "https://puc.hawaii.gov/faq/",
+     "title": "Hawaii PUC: What is the PUC?"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-hi-dotax",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Hawaii has no sales tax. It has the general excise tax (GET), a tax on the business, not the customer. It is 4% on most business activity, 0.5% on wholesaling and some other activity. Each county adds a 0.5% surcharge on the 4% rate.",
+   "how": "Businesses need a GET licence and file periodic and annual returns.",
+   "url": "https://tax.hawaii.gov/?p=7651",
+   "sources": [
+    {
+     "url": "https://tax.hawaii.gov/?p=7651",
+     "title": "Hawaii DOTAX: General Excise Tax (GET) information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-hi-dotax",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects Hawaii individual income tax. For 2025 a single filer pays from 1.4% to 11% across 12 brackets.",
+   "url": "https://files.hawaii.gov/tax/forms/2025/25table-on.pdf",
+   "sources": [
+    {
+     "url": "https://files.hawaii.gov/tax/forms/2025/25table-on.pdf",
+     "title": "Hawaii DOTAX: 2025 tax table and rate schedules (Form N-11)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-hi-breg",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers corporations, partnerships, LLCs and LLPs.",
+   "how": "Online through Hawaii Business Express, or on a paper form by email, mail, fax or in person.",
+   "url": "https://cca.hawaii.gov/breg/registration/",
+   "sources": [
+    {
+     "url": "https://cca.hawaii.gov/breg/registration/",
+     "title": "Hawaii BREG: Registration forms, fees and information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-hi-breg",
+   "topic": "trade_name",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers trade names, trademarks, service marks and publicity name rights.",
+   "url": "https://cca.hawaii.gov/breg/registration/",
+   "sources": [
+    {
+     "url": "https://cca.hawaii.gov/breg/registration/",
+     "title": "Hawaii BREG: Registration forms, fees and information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-hi-hdot",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Hawaii has no statewide DMV. Each county government registers vehicles: Honolulu, Maui, Hawaii and Kauai.",
+   "url": "https://hidot.hawaii.gov/highways/?p=1770",
+   "sources": [
+    {
+     "url": "https://hidot.hawaii.gov/highways/?p=1770",
+     "title": "HDOT: Motor vehicle registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-hi-dotax",
+   "topic": "sales_tax",
+   "name": "General excise tax (GET)",
+   "value": 4,
+   "unit": "percent",
+   "applies_to": "Most business activities; 0.5% on wholesaling, manufacturing and some other activities; county surcharge of 0.5% added in every county",
+   "period": "2026",
+   "url": "https://tax.hawaii.gov/?p=7651",
+   "notes": "Hawaii has no sales tax; the GET is a tax on the business.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-hi-dotax",
+   "topic": "income_tax",
+   "name": "Individual income tax, lowest bracket (single)",
+   "value": 1.4,
+   "unit": "percent",
+   "applies_to": "Single filers, taxable income up to $9,600",
+   "period": "Tax year 2025",
+   "url": "https://files.hawaii.gov/tax/forms/2025/25table-on.pdf",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-hi-dotax",
+   "topic": "income_tax",
+   "name": "Individual income tax, top bracket (single)",
+   "value": 11,
+   "unit": "percent",
+   "applies_to": "Single filers, taxable income over $325,000",
+   "period": "Tax year 2025",
+   "url": "https://files.hawaii.gov/tax/forms/2025/25table-on.pdf",
+   "notes": "12 brackets from 1.4% to 11%.",
    "checked": "2026-12-03"
   }
  ]

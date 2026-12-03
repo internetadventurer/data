@@ -29,6 +29,46 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nv-pucn",
+   "name": "Public Utilities Commission of Nevada",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-nv",
+   "website": "https://puc.nv.gov",
+   "summary": "Regulates about 400 investor-owned utilities in Nevada. It does not rate-regulate city-owned utilities and has limited authority over co-ops.",
+   "sources": [
+    {
+     "url": "https://puc.nv.gov/About/About/",
+     "title": "PUCN: About"
+    },
+    {
+     "url": "https://puc.nv.gov/Utilities/Electric",
+     "title": "PUCN: Electric"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nv-tax",
+   "name": "Nevada Department of Taxation",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-nv",
+   "website": "https://tax.nv.gov",
+   "summary": "Administers Nevada sales and use tax and other state taxes. Nevada has no state income tax on individuals.",
+   "sources": [
+    {
+     "url": "https://tax.nv.gov/about-nevada-department-of-taxation/income-tax-in-nevada",
+     "title": "Nevada Department of Taxation: Income tax in Nevada"
+    },
+    {
+     "url": "https://tax.nv.gov/wp-content/uploads/2024/12/Components-of-Sales-Tax.pdf",
+     "title": "Nevada Department of Taxation: Components of sales tax"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -51,6 +91,91 @@
      "title": "Nevada DMV: Driver License & ID Cards"
     }
    ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nv-pucn",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates Sierra Pacific Power Company and Nevada Power Company, which do business as NV Energy. Not the rates or service of city-owned or co-op electric utilities.",
+   "url": "https://puc.nv.gov/Utilities/Electric",
+   "sources": [
+    {
+     "url": "https://puc.nv.gov/Utilities/Electric",
+     "title": "PUCN: Electric"
+    },
+    {
+     "url": "https://puc.nv.gov/About/About/",
+     "title": "PUCN: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nv-tax",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Nevada does not tax the income of individuals. Residents do not file a state income tax return for wages or salaries.",
+   "url": "https://tax.nv.gov/about-nevada-department-of-taxation/income-tax-in-nevada",
+   "sources": [
+    {
+     "url": "https://tax.nv.gov/about-nevada-department-of-taxation/income-tax-in-nevada",
+     "title": "Nevada Department of Taxation: Income tax in Nevada"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nv-tax",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax. The statewide minimum rate is 6.85%; counties add local rates.",
+   "url": "https://tax.nv.gov/tax-types/sales-use-tax/",
+   "sources": [
+    {
+     "url": "https://tax.nv.gov/wp-content/uploads/2024/12/Components-of-Sales-Tax.pdf",
+     "title": "Nevada Department of Taxation: Components of sales tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nv-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Registers vehicles. Vehicles of 26,001 pounds or more register through the Motor Carrier Division.",
+   "how": "New residents must get a Nevada driver licence and register their vehicles within 30 days. A private sale must be registered within 30 days of purchase.",
+   "url": "https://dmv.nv.gov/nvregreq.htm",
+   "sources": [
+    {
+     "url": "https://dmv.nv.gov/nvregreq.htm",
+     "title": "Nevada DMV: Nevada registration requirements"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-nv-tax",
+   "topic": "sales_tax",
+   "name": "Statewide minimum sales and use tax",
+   "value": 6.85,
+   "unit": "percent",
+   "applies_to": "Retail sales; county rates are added",
+   "period": "Document published 2024-12",
+   "url": "https://tax.nv.gov/wp-content/uploads/2024/12/Components-of-Sales-Tax.pdf",
+   "notes": "Made of 2.00% (NRS 372), 2.60% (NRS 374), 0.50% and 1.75% (NRS 377).",
    "checked": "2026-12-03"
   }
  ]

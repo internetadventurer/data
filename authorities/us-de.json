@@ -25,6 +25,72 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-de-psc",
+   "name": "Delaware Public Service Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-de",
+   "website": "https://depsc.delaware.gov",
+   "summary": "Regulates investor-owned electric, natural gas, water, wastewater and telecommunications utilities, and some transport services.",
+   "sources": [
+    {
+     "url": "https://depsc.delaware.gov/public-service-commission/",
+     "title": "Delaware PSC: About the Public Service Commission"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-de-revenue",
+   "name": "Delaware Division of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-de",
+   "website": "https://revenue.delaware.gov",
+   "summary": "Collects personal income tax, gross receipts tax and business licence fees. Delaware has no sales tax.",
+   "contact": {
+    "address": "P.O. Box 830, Wilmington, Delaware 19899-0830"
+   },
+   "digital": [
+    {
+     "name": "Delaware Taxpayer Portal",
+     "kind": "portal",
+     "url": "https://tax.delaware.gov"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://revenue.delaware.gov/services/Business_Tax/Doing_Business.shtml",
+     "title": "Delaware Division of Revenue: Doing business in Delaware"
+    },
+    {
+     "url": "https://revenuefiles.delaware.gov/2025/PITForms_Instructions/Instructions/PIT-EST_Instructions_2026-01.pdf",
+     "title": "Delaware Division of Revenue: 2026 declaration of estimated income tax, instructions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-de-corporations",
+   "name": "Delaware Division of Corporations",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-de",
+   "website": "https://corp.delaware.gov",
+   "summary": "Files formation documents for corporations, LLCs, limited partnerships, statutory trusts and many general partnerships.",
+   "contact": {
+    "phone": "+1 302 739 3073",
+    "address": "John G. Townsend Building, 401 Federal Street, Suite 4, Dover, DE 19901"
+   },
+   "sources": [
+    {
+     "url": "https://corp.delaware.gov/howtoform/",
+     "title": "Delaware Division of Corporations: How to form a new business entity"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +110,185 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-de-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates investor-owned electric utilities.",
+   "url": "https://depsc.delaware.gov/electric-regulation/",
+   "sources": [
+    {
+     "url": "https://depsc.delaware.gov/public-service-commission/",
+     "title": "Delaware PSC: About the Public Service Commission"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-psc",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates investor-owned natural gas utilities.",
+   "url": "https://depsc.delaware.gov",
+   "sources": [
+    {
+     "url": "https://depsc.delaware.gov/public-service-commission/",
+     "title": "Delaware PSC: About the Public Service Commission"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-psc",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates investor-owned water and wastewater utilities.",
+   "url": "https://depsc.delaware.gov",
+   "sources": [
+    {
+     "url": "https://depsc.delaware.gov/public-service-commission/",
+     "title": "Delaware PSC: About the Public Service Commission"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-revenue",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects Delaware personal income tax. Rates run from 2.2% to 6.6%; the first $2,000 of taxable income is not taxed.",
+   "url": "https://revenue.delaware.gov",
+   "sources": [
+    {
+     "url": "https://revenuefiles.delaware.gov/2025/PITForms_Instructions/Instructions/PIT-EST_Instructions_2026-01.pdf",
+     "title": "Delaware Division of Revenue: 2026 declaration of estimated income tax, instructions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-revenue",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Delaware has no state or local sales tax. Sellers of goods and services pay a gross receipts tax and need an annual business licence.",
+   "url": "https://revenue.delaware.gov/services/Business_Tax/Doing_Business.shtml",
+   "sources": [
+    {
+     "url": "https://revenue.delaware.gov/services/Business_Tax/Doing_Business.shtml",
+     "title": "Delaware Division of Revenue: Doing business in Delaware"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-revenue",
+   "topic": "business_license",
+   "audience": [
+    "company"
+   ],
+   "what": "Businesses need an annual business licence from the Division of Revenue.",
+   "url": "https://revenue.delaware.gov/services/Business_Tax/Doing_Business.shtml",
+   "sources": [
+    {
+     "url": "https://revenue.delaware.gov/services/Business_Tax/Doing_Business.shtml",
+     "title": "Delaware Division of Revenue: Doing business in Delaware"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-corporations",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Corporations, public benefit corporations, LLCs, limited partnerships and statutory trusts file here. Sole proprietorships do not.",
+   "url": "https://corp.delaware.gov/howtoform/",
+   "sources": [
+    {
+     "url": "https://corp.delaware.gov/howtoform/",
+     "title": "Delaware Division of Corporations: How to form a new business entity"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "New residents must title and register their vehicles within 60 days.",
+   "how": "Bring the out-of-state title, forms MV-212 and MV-210 (inspection) and proof of insurance.",
+   "url": "https://dmv.de.gov",
+   "fees": "Title $35 ($55 with a lien); registration $40 a year for passenger vehicles; vehicle document fee 5.25% of value, unless tax was paid in another state.",
+   "sources": [
+    {
+     "url": "https://dmv.de.gov/forms/veh_serv_forms/pdfs/ve_frm_newresid.pdf",
+     "title": "Delaware DMV: Guidelines for new residents"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-de-revenue",
+   "topic": "sales_tax",
+   "name": "State sales tax",
+   "value": 0,
+   "unit": "percent",
+   "url": "https://revenue.delaware.gov/services/Business_Tax/Doing_Business.shtml",
+   "notes": "Delaware has no state or local sales tax; sellers pay a gross receipts tax instead.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-revenue",
+   "topic": "income_tax",
+   "name": "Personal income tax, lowest bracket",
+   "value": 2.2,
+   "unit": "percent",
+   "applies_to": "Taxable income from $2,000 to $5,000",
+   "period": "2026",
+   "url": "https://revenuefiles.delaware.gov/2025/PITForms_Instructions/Instructions/PIT-EST_Instructions_2026-01.pdf",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-revenue",
+   "topic": "income_tax",
+   "name": "Personal income tax, top bracket",
+   "value": 6.6,
+   "unit": "percent",
+   "applies_to": "Taxable income over $60,000",
+   "period": "2026",
+   "url": "https://revenuefiles.delaware.gov/2025/PITForms_Instructions/Instructions/PIT-EST_Instructions_2026-01.pdf",
+   "notes": "Brackets: 0% to $2,000, then 2.2%, 3.9%, 4.8%, 5.2%, 5.55%, 6.6%.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-driver-licensing",
+   "topic": "vehicle_tax",
+   "name": "Vehicle document fee",
+   "value": 5.25,
+   "unit": "percent",
+   "applies_to": "Value of the vehicle when titled (minimum $8)",
+   "url": "https://dmv.de.gov/forms/veh_serv_forms/pdfs/ve_frm_newresid.pdf",
+   "checked": "2026-12-03"
   }
  ]
 }

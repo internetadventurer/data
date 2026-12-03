@@ -25,6 +25,67 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-la-psc",
+   "name": "Louisiana Public Service Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-la",
+   "website": "https://lpsc.louisiana.gov/",
+   "summary": "Has jurisdiction over public utilities providing electric, water, wastewater, natural gas and some telecommunications services. City-owned utilities are not under it.",
+   "contact": {
+    "phone": "+1 225 342 4999",
+    "address": "Galvez Building, 12th Floor, 602 North Fifth Street, Baton Rouge, LA 70821-9154"
+   },
+   "sources": [
+    {
+     "url": "https://lpsc.louisiana.gov/About",
+     "title": "About the Louisiana Public Service Commission"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-la-ldr",
+   "name": "Louisiana Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-la",
+   "website": "https://revenue.louisiana.gov/",
+   "summary": "Collects state taxes, including the individual income tax and the state sales and use tax.",
+   "sources": [
+    {
+     "url": "https://revenue.louisiana.gov/individuals/general-resources/individual-income-tax/",
+     "title": "Louisiana Department of Revenue: Individual income tax"
+    },
+    {
+     "url": "https://revenue.louisiana.gov/businesses/sales-taxes/general-sales-use-tax/",
+     "title": "Louisiana Department of Revenue: General sales and use tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-la-sos-commercial",
+   "name": "Louisiana Secretary of State, Commercial Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-la",
+   "website": "https://www.sos.la.gov/BusinessServices/FileBusinessDocuments",
+   "summary": "Takes original business filings for all entity types, online through geauxBIZ, by fax or in person.",
+   "contact": {
+    "phone": "+1 225 925 4704",
+    "address": "8585 Archives Avenue, Baton Rouge, LA 70809",
+    "hours": "Monday to Friday, 8 a.m. to 4:30 p.m."
+   },
+   "sources": [
+    {
+     "url": "https://www.sos.la.gov:443/BusinessServices/FileBusinessDocuments",
+     "title": "Louisiana SOS: File business documents"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +105,116 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-la-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates public electric utilities in Louisiana. City-owned utilities are not under it.",
+   "how": "Toll-free: 800-256-2397.",
+   "url": "https://lpsc.louisiana.gov/About",
+   "sources": [
+    {
+     "url": "https://lpsc.louisiana.gov/About",
+     "title": "About the Louisiana Public Service Commission"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-la-ldr",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects the state individual income tax. From tax year 2025 it is a flat 3%.",
+   "url": "https://revenue.louisiana.gov/individuals/general-resources/individual-income-tax/",
+   "sources": [
+    {
+     "url": "https://revenue.louisiana.gov/individuals/general-resources/individual-income-tax/",
+     "title": "Louisiana Department of Revenue: Individual income tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-la-ldr",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Collects the state sales and use tax. The state rate is 5%. Parishes and cities add local sales taxes.",
+   "url": "https://revenue.louisiana.gov/businesses/sales-taxes/general-sales-use-tax/",
+   "sources": [
+    {
+     "url": "https://revenue.louisiana.gov/businesses/sales-taxes/general-sales-use-tax/",
+     "title": "Louisiana Department of Revenue: General sales and use tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-la-sos-commercial",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Files corporations, LLCs and other entities. File online through geauxBIZ, by fax or in person. A name can be reserved for 120 days.",
+   "url": "https://www.sos.la.gov:443/BusinessServices/FileBusinessDocuments",
+   "fees": "Name reservation $25. Same-day processing $50 extra, 24-hour processing $30 extra.",
+   "sources": [
+    {
+     "url": "https://www.sos.la.gov:443/BusinessServices/FileBusinessDocuments",
+     "title": "Louisiana SOS: File business documents"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-la-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "All new vehicles must be titled with the Office of Motor Vehicles. Title and register at an OMV office, a Public Tag Agent, or by mail to OMV headquarters.",
+   "how": "OMV headquarters: 225-925-6146.",
+   "url": "https://expresslane.la.gov/omv/vehicles/title-and-registration/new-title-registration",
+   "sources": [
+    {
+     "url": "https://expresslane.la.gov/omv/vehicles/title-and-registration/new-title-registration",
+     "title": "Louisiana OMV: New title and registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-la-ldr",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 5,
+   "unit": "percent",
+   "applies_to": "Retail sales; local rates are added",
+   "url": "https://revenue.louisiana.gov/businesses/sales-taxes/general-sales-use-tax/",
+   "notes": "Page updated 2025-06-13.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-la-ldr",
+   "topic": "income_tax",
+   "name": "Individual income tax (flat)",
+   "value": 3,
+   "unit": "percent",
+   "applies_to": "Taxable years from 2025-01-01",
+   "period": "2025 onward",
+   "url": "https://revenue.louisiana.gov/individuals/general-resources/individual-income-tax/",
+   "checked": "2026-12-03"
   }
  ]
 }

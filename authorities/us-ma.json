@@ -25,6 +25,67 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-ma-dpu",
+   "name": "Massachusetts Department of Public Utilities",
+   "local_name": "DPU",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ma",
+   "website": "https://www.mass.gov/orgs/department-of-public-utilities",
+   "summary": "Oversees investor-owned electric power, natural gas and water companies.",
+   "contact": {
+    "phone": "+1 617 305 3500",
+    "address": "1 South Station, 3rd floor, Boston, MA 02110"
+   },
+   "digital": [
+    {
+     "name": "Find my electric, gas and water company",
+     "kind": "lookup",
+     "url": "https://www.mass.gov/info-details/find-my-electric-gas-and-water-company"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mass.gov/orgs/department-of-public-utilities",
+     "title": "Mass.gov: Department of Public Utilities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ma-dor",
+   "name": "Massachusetts Department of Revenue",
+   "local_name": "DOR",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-ma",
+   "website": "https://www.mass.gov/orgs/massachusetts-department-of-revenue",
+   "summary": "Collects personal income tax, sales and use tax, meals tax and other state taxes.",
+   "sources": [
+    {
+     "url": "https://www.mass.gov/info-details/massachusetts-tax-rates",
+     "title": "Massachusetts DOR: Tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ma-sec-corporations",
+   "name": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-ma",
+   "website": "https://www.sec.state.ma.us",
+   "summary": "Files certificates of organization for LLCs and other business entity filings.",
+   "sources": [
+    {
+     "url": "https://www.mass.gov/info-details/starting-a-limited-liability-company-llc-in-massachusetts",
+     "title": "Mass.gov: Starting a limited liability company in Massachusetts"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +105,159 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-ma-dpu",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees investor-owned electric companies.",
+   "url": "https://www.mass.gov/orgs/department-of-public-utilities",
+   "sources": [
+    {
+     "url": "https://www.mass.gov/orgs/department-of-public-utilities",
+     "title": "Mass.gov: Department of Public Utilities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ma-dpu",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees investor-owned natural gas companies.",
+   "url": "https://www.mass.gov/orgs/department-of-public-utilities",
+   "sources": [
+    {
+     "url": "https://www.mass.gov/orgs/department-of-public-utilities",
+     "title": "Mass.gov: Department of Public Utilities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ma-dpu",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees investor-owned water companies.",
+   "url": "https://www.mass.gov/orgs/department-of-public-utilities",
+   "sources": [
+    {
+     "url": "https://www.mass.gov/orgs/department-of-public-utilities",
+     "title": "Mass.gov: Department of Public Utilities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ma-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects personal income tax: 5% on most income, 8.5% on short-term capital gains, and a 4% surtax on income over $1,107,750 in 2026.",
+   "url": "https://www.mass.gov/guides/personal-income-tax-for-residents",
+   "sources": [
+    {
+     "url": "https://www.mass.gov/info-details/massachusetts-tax-rates",
+     "title": "Massachusetts DOR: Tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ma-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax and meals tax, both 6.25%.",
+   "url": "https://www.mass.gov/info-details/massachusetts-tax-rates",
+   "sources": [
+    {
+     "url": "https://www.mass.gov/info-details/massachusetts-tax-rates",
+     "title": "Massachusetts DOR: Tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ma-sec-corporations",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "To start an LLC, file a certificate of organization with the Secretary of the Commonwealth.",
+   "url": "https://www.mass.gov/info-details/starting-a-limited-liability-company-llc-in-massachusetts",
+   "fees": "LLC certificate of organization $500; LLC annual report $500.",
+   "sources": [
+    {
+     "url": "https://www.mass.gov/info-details/starting-a-limited-liability-company-llc-in-massachusetts",
+     "title": "Mass.gov: Starting a limited liability company in Massachusetts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ma-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Register your vehicle as soon as you become a resident; there is no grace period. Get an inspection sticker within 7 days of registering.",
+   "how": "Bring a Registration and Title Application stamped and signed by a licensed Massachusetts insurance agent.",
+   "url": "https://www.mass.gov/how-to/transfer-your-registration-and-title-from-out-of-state",
+   "sources": [
+    {
+     "url": "https://www.mass.gov/how-to/transfer-your-registration-and-title-from-out-of-state",
+     "title": "Mass.gov RMV: Transfer your registration and title from out of state"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-ma-dor",
+   "topic": "sales_tax",
+   "name": "Sales and use tax",
+   "value": 6.25,
+   "unit": "percent",
+   "applies_to": "Most retail sales",
+   "url": "https://www.mass.gov/info-details/massachusetts-tax-rates",
+   "notes": "Meals tax is also 6.25%; state room occupancy excise 5.7%.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ma-dor",
+   "topic": "income_tax",
+   "name": "Personal income tax",
+   "value": 5,
+   "unit": "percent",
+   "applies_to": "Wages, interest, dividends, long-term capital gains and other income",
+   "url": "https://www.mass.gov/info-details/massachusetts-tax-rates",
+   "notes": "Short-term capital gains 8.5%; collectibles gains 12%.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ma-dor",
+   "topic": "income_tax",
+   "name": "Surtax on high incomes",
+   "value": 4,
+   "unit": "percent",
+   "applies_to": "Income over $1,107,750",
+   "period": "2026",
+   "url": "https://www.mass.gov/info-details/massachusetts-tax-rates",
+   "checked": "2026-12-03"
   }
  ]
 }

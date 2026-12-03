@@ -25,6 +25,42 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-co-puc",
+   "name": "Colorado Public Utilities Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-co",
+   "website": "https://puc.colorado.gov",
+   "summary": "Three commissioners appointed by the Governor. Regulates electric, gas, steam and water utility rates and safety, telecommunications, some transportation industries, and intrastate gas pipeline safety.",
+   "sources": [
+    {
+     "url": "https://puc.colorado.gov/puc-regulated-industries",
+     "title": "Colorado PUC: Regulated industries"
+    },
+    {
+     "url": "https://puc.colorado.gov/aboutpuc",
+     "title": "Colorado PUC: About the PUC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-co-sos",
+   "name": "Colorado Secretary of State",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-co",
+   "website": "https://www.coloradosos.gov",
+   "summary": "Its Business and Licensing Division takes filings that form corporations and LLCs and register foreign entities.",
+   "sources": [
+    {
+     "url": "https://coloradosos.gov/pubs/business/glossary.html",
+     "title": "Colorado SOS: Business FAQs and glossary"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +80,121 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-co-puc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates electric and gas rates charged by utilities, safety investments, clean energy plans and transportation electrification.",
+   "url": "https://puc.colorado.gov/puc-regulated-industries",
+   "sources": [
+    {
+     "url": "https://puc.colorado.gov/puc-regulated-industries",
+     "title": "Colorado PUC: Regulated industries"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-co-sos",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Forms corporations (Articles of Incorporation) and LLCs (Articles of Organization). Out-of-state entities file a Registration of Authority.",
+   "how": "File online. A filing is made only after payment.",
+   "url": "https://www.coloradosos.gov/pubs/business/helpFiles/ARTORG_LLC_HELP.html",
+   "sources": [
+    {
+     "url": "https://coloradosos.gov/pubs/business/glossary.html",
+     "title": "Colorado SOS: Business FAQs and glossary"
+    },
+    {
+     "url": "https://www.coloradosos.gov/pubs/business/helpFiles/ARTORG_LLC_HELP.html",
+     "title": "Colorado SOS: Articles of Organization help"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-co-driver-licensing",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "The Taxation Division taxes the income of every Colorado resident. The rate is flat and varies by tax year: 4.4% for 2025.",
+   "url": "https://tax.colorado.gov/individual-income-tax-guide",
+   "sources": [
+    {
+     "url": "https://tax.colorado.gov/sites/tax/files/documents/Individual_Income_Tax_Guide_January_2026.pdf",
+     "title": "Colorado DOR: Individual Income Tax Guide (January 2026)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-co-driver-licensing",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "The Taxation Division collects the 2.9% state sales and use tax, and some city, county and special district taxes. Some cities collect their own.",
+   "url": "https://tax.colorado.gov/sales-tax-rate-changes",
+   "sources": [
+    {
+     "url": "https://tax.colorado.gov/sites/tax/files/documents/DR1002_2024.pdf",
+     "title": "Colorado DOR: DR 1002 Colorado Sales/Use Tax Rates (January 2025)"
+    },
+    {
+     "url": "https://tax.colorado.gov/sales-tax-rate-changes",
+     "title": "Colorado DOR: Sales tax rate changes"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-co-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The Division of Motor Vehicles sets the rules. Most personal vehicle titles and registrations are issued by the county Clerk & Recorder where you live.",
+   "url": "https://dmv.colorado.gov/registration-requirements",
+   "sources": [
+    {
+     "url": "https://dmv.colorado.gov/registration-requirements",
+     "title": "Colorado DMV: Registration requirements"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-co-driver-licensing",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 2.9,
+   "unit": "percent",
+   "applies_to": "Retail sales; local taxes are added",
+   "period": "January 2025 (DR 1002)",
+   "url": "https://tax.colorado.gov/sites/tax/files/documents/DR1002_2024.pdf",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-co-driver-licensing",
+   "topic": "income_tax",
+   "name": "Individual income tax",
+   "value": 4.4,
+   "unit": "percent",
+   "applies_to": "Flat rate on Colorado taxable income",
+   "period": "Tax year 2025",
+   "url": "https://tax.colorado.gov/sites/tax/files/documents/Individual_Income_Tax_Guide_January_2026.pdf",
+   "checked": "2026-12-03"
   }
  ]
 }

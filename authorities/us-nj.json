@@ -25,6 +25,64 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-nj-bpu",
+   "name": "New Jersey Board of Public Utilities",
+   "local_name": "NJBPU",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-nj",
+   "website": "https://www.nj.gov/bpu/",
+   "summary": "Oversees regulated utilities that provide natural gas, electricity, water, telecommunications and cable television.",
+   "contact": {
+    "phone": "+1 800 624 0241",
+    "address": "44 S. Clinton Avenue, Trenton, NJ 08625"
+   },
+   "sources": [
+    {
+     "url": "https://www.nj.gov/bpu/about/index.html",
+     "title": "NJ Board of Public Utilities: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nj-taxation",
+   "name": "New Jersey Division of Taxation",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-nj",
+   "website": "https://www.nj.gov/treasury/taxation/",
+   "summary": "Part of the Department of the Treasury. Administers the gross income tax and the sales and use tax.",
+   "sources": [
+    {
+     "url": "https://www.nj.gov/treasury/taxation/salestax.shtml",
+     "title": "NJ Division of Taxation: Sales tax rates and boundaries"
+    },
+    {
+     "url": "https://www.nj.gov/treasury/taxation/git_over.shtml",
+     "title": "NJ Division of Taxation: Gross income tax overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nj-dores",
+   "name": "New Jersey Division of Revenue and Enterprise Services",
+   "local_name": "DORES",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-nj",
+   "website": "https://www.nj.gov/treasury/revenue/",
+   "summary": "Part of the Department of the Treasury. Files certificates of formation and business tax registrations.",
+   "sources": [
+    {
+     "url": "https://www.nj.gov/treasury/revenue/gettingregistered.shtml",
+     "title": "NJ Division of Revenue and Enterprise Services: Getting registered"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +102,154 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-nj-bpu",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees regulated electric utilities.",
+   "url": "https://www.nj.gov/bpu/",
+   "sources": [
+    {
+     "url": "https://www.nj.gov/bpu/about/index.html",
+     "title": "NJ Board of Public Utilities: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nj-bpu",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees regulated natural gas utilities.",
+   "url": "https://www.nj.gov/bpu/",
+   "sources": [
+    {
+     "url": "https://www.nj.gov/bpu/about/index.html",
+     "title": "NJ Board of Public Utilities: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nj-bpu",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees regulated water utilities.",
+   "url": "https://www.nj.gov/bpu/",
+   "sources": [
+    {
+     "url": "https://www.nj.gov/bpu/about/index.html",
+     "title": "NJ Board of Public Utilities: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nj-bpu",
+   "topic": "telecom",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees regulated telecommunications and cable television.",
+   "url": "https://www.nj.gov/bpu/",
+   "sources": [
+    {
+     "url": "https://www.nj.gov/bpu/about/index.html",
+     "title": "NJ Board of Public Utilities: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nj-taxation",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects the New Jersey gross income tax, a graduated tax: higher incomes pay a higher rate.",
+   "url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
+   "sources": [
+    {
+     "url": "https://www.nj.gov/treasury/taxation/git_over.shtml",
+     "title": "NJ Division of Taxation: Gross income tax overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nj-taxation",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax at a single statewide rate of 6.625%.",
+   "url": "https://www.nj.gov/treasury/taxation/salestax.shtml",
+   "sources": [
+    {
+     "url": "https://www.nj.gov/treasury/taxation/salestax.shtml",
+     "title": "NJ Division of Taxation: Sales tax rates and boundaries"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nj-dores",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Corporations, LLCs, LLPs and LPs file a certificate of formation or authorization, then the tax and employer registration form NJ-REG. Both can be filed online.",
+   "url": "https://www.nj.gov/treasury/revenue/gettingregistered.shtml",
+   "sources": [
+    {
+     "url": "https://www.nj.gov/treasury/revenue/gettingregistered.shtml",
+     "title": "NJ Division of Revenue and Enterprise Services: Getting registered"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nj-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "New residents must transfer their vehicle title and registration within 60 days.",
+   "how": "Book a new title or registration appointment. Bring ID, the original title, insurance information and forms OS/SS-UTA and BA-49.",
+   "url": "https://www.nj.gov/mvc/drivertopics/movetonj.htm",
+   "fees": "Title transfer $60 ($85 with one lien, $110 with two), plus the registration fee.",
+   "sources": [
+    {
+     "url": "https://www.nj.gov/mvc/drivertopics/movetonj.htm",
+     "title": "NJ MVC: Moving to New Jersey"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-nj-taxation",
+   "topic": "sales_tax",
+   "name": "Sales and use tax",
+   "value": 6.625,
+   "unit": "percent",
+   "applies_to": "Taxable sales statewide",
+   "period": "Since 1 January 2018",
+   "url": "https://www.nj.gov/treasury/taxation/salestax.shtml",
+   "checked": "2026-12-03"
   }
  ]
 }

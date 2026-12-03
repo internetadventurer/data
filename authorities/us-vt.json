@@ -25,6 +25,62 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-vt-puc",
+   "name": "Vermont Public Utility Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-vt",
+   "website": "https://puc.vermont.gov",
+   "summary": "Regulates electric, natural gas, telephone, cable and some water and sewer utilities, and the siting of nuclear and other facilities.",
+   "sources": [
+    {
+     "url": "https://puc.vermont.gov/about-us/our-jurisdiction",
+     "title": "Vermont PUC: Our jurisdiction"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-vt-tax",
+   "name": "Vermont Department of Taxes",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-vt",
+   "website": "https://tax.vermont.gov",
+   "summary": "Collects income, sales and use and other state taxes.",
+   "sources": [
+    {
+     "url": "https://tax.vermont.gov/business/sales-and-use-tax",
+     "title": "Vermont Department of Taxes: Sales and use tax"
+    },
+    {
+     "url": "https://tax.vermont.gov/research-and-reports/tax-rates-and-charts",
+     "title": "Vermont Department of Taxes: Tax rates and charts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-vt-sos-business",
+   "name": "Vermont Secretary of State, Business Services Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-vt",
+   "website": "https://sos.vermont.gov/business-services",
+   "summary": "Files corporations, LLCs, partnerships, cooperatives and assumed names.",
+   "contact": {
+    "phone": "+1 802 828 2386",
+    "address": "128 State Street, Montpelier, VT 05633"
+   },
+   "sources": [
+    {
+     "url": "https://sos.vermont.gov/business-services/business-filings/domestic-formation",
+     "title": "Vermont Secretary of State: Domestic formation"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +100,152 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-vt-puc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates consumer rates, service quality, net-metering and long-term planning of electric utilities. Not interstate wholesale power sales.",
+   "url": "https://puc.vermont.gov",
+   "sources": [
+    {
+     "url": "https://puc.vermont.gov/about-us/our-jurisdiction",
+     "title": "Vermont PUC: Our jurisdiction"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-vt-puc",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates local natural gas distribution pipelines and pipeline safety.",
+   "url": "https://puc.vermont.gov",
+   "sources": [
+    {
+     "url": "https://puc.vermont.gov/about-us/our-jurisdiction",
+     "title": "Vermont PUC: Our jurisdiction"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-vt-puc",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates rates, finances and service quality of certain water and sewer systems. Not systems owned by users, towns or fire districts.",
+   "url": "https://puc.vermont.gov/water",
+   "sources": [
+    {
+     "url": "https://puc.vermont.gov/about-us/our-jurisdiction",
+     "title": "Vermont PUC: Our jurisdiction"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-vt-puc",
+   "topic": "telecom",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates intrastate telephone rates and service quality, E911, Lifeline and relay services. Not cellular rates or most internet providers.",
+   "url": "https://puc.vermont.gov",
+   "sources": [
+    {
+     "url": "https://puc.vermont.gov/about-us/our-jurisdiction",
+     "title": "Vermont PUC: Our jurisdiction"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-vt-tax",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects Vermont personal income tax.",
+   "url": "https://tax.vermont.gov",
+   "sources": [
+    {
+     "url": "https://tax.vermont.gov/research-and-reports/tax-rates-and-charts",
+     "title": "Vermont Department of Taxes: Tax rates and charts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-vt-tax",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax at 6%. Sales subject to local option tax must be filed electronically.",
+   "url": "https://tax.vermont.gov/business/sales-and-use-tax",
+   "sources": [
+    {
+     "url": "https://tax.vermont.gov/business/sales-and-use-tax",
+     "title": "Vermont Department of Taxes: Sales and use tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-vt-sos-business",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Files profit and nonprofit corporations, cooperatives, LLCs, LLPs and LPs through the Online Business Service Center.",
+   "url": "https://sos.vermont.gov/business-services/business-filings/domestic-formation",
+   "sources": [
+    {
+     "url": "https://sos.vermont.gov/business-services/business-filings/domestic-formation",
+     "title": "Vermont Secretary of State: Domestic formation"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-vt-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "New residents must register within 60 days of moving, or sooner if the old registration expires. Get the vehicle inspected within 15 days.",
+   "how": "Bring form VD-119, the title, a current odometer reading and proof of tax paid to any previous state. Vermont purchase and use tax is due on any difference.",
+   "url": "https://dmv.vermont.gov/registrations/new/moving-to-vermont",
+   "sources": [
+    {
+     "url": "https://dmv.vermont.gov/registrations/new/moving-to-vermont",
+     "title": "Vermont DMV: Moving to Vermont"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-vt-tax",
+   "topic": "sales_tax",
+   "name": "Sales and use tax",
+   "value": 6,
+   "unit": "percent",
+   "url": "https://tax.vermont.gov/business/sales-and-use-tax",
+   "notes": "Use tax is charged at the same rate.",
+   "checked": "2026-12-03"
   }
  ]
 }

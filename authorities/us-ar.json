@@ -25,6 +25,66 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-ar-psc",
+   "name": "Arkansas Public Service Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ar",
+   "website": "https://apsc.arkansas.gov/",
+   "summary": "Regulates investor-owned electric utilities and electric co-ops through approved tariffs. It does not regulate city-owned utilities.",
+   "contact": {
+    "phone": "+1 501 682 2051",
+    "address": "1000 Center Street, Little Rock, Arkansas 72201-4314"
+   },
+   "sources": [
+    {
+     "url": "https://apsc.arkansas.gov/utilities/electric/",
+     "title": "Arkansas PSC: Electric utilities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ar-dfa",
+   "name": "Arkansas Department of Finance and Administration",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-ar",
+   "website": "https://www.dfa.arkansas.gov/",
+   "summary": "Collects state income and sales taxes. Its Office of Motor Vehicle runs vehicle registration and titles through State Revenue Offices.",
+   "sources": [
+    {
+     "url": "https://www.dfa.arkansas.gov/office/motor-vehicle/",
+     "title": "Arkansas DFA: Office of Motor Vehicle"
+    },
+    {
+     "url": "https://ssl-dfa-site.ark.org/excise-tax/sales-and-use-tax/state-tax-rates",
+     "title": "Arkansas DFA: State tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ar-sos",
+   "name": "Arkansas Secretary of State, Business & Commercial Services",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-ar",
+   "website": "https://sos.arkansas.gov/business-commercial-services-bcs/for-new-business",
+   "summary": "Files new business entities such as corporations and LLCs, online or on paper forms.",
+   "contact": {
+    "phone": "+1 501 682 3409",
+    "address": "1401 W. Capitol Avenue, Suite 250, Little Rock, AR 72201"
+   },
+   "sources": [
+    {
+     "url": "https://sos.arkansas.gov/business-commercial-services-bcs/for-new-business",
+     "title": "Arkansas SOS: Business & Commercial Services, for new business"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +104,116 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-ar-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates 24 electric utilities: investor-owned utilities and electric co-ops. It approves their rates and service terms. It does not regulate city-owned utilities.",
+   "how": "Complaints: 501-682-1718.",
+   "url": "https://apsc.arkansas.gov/utilities/electric/",
+   "sources": [
+    {
+     "url": "https://apsc.arkansas.gov/utilities/electric/",
+     "title": "Arkansas PSC: Electric utilities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ar-dfa",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects the state individual income tax. The 2025 tax tables tax income over $100,000 at 3.9% on the excess.",
+   "url": "https://www.dfa.arkansas.gov/wp-content/uploads/2025_TaxTables.pdf",
+   "sources": [
+    {
+     "url": "https://www.dfa.arkansas.gov/wp-content/uploads/2025_TaxTables.pdf",
+     "title": "Arkansas DFA: 2025 individual income tax tables"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ar-dfa",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Collects the state sales and use tax. The state rate is 6.5%, in effect since 1 July 2013. Cities and counties add their own rates.",
+   "url": "https://ssl-dfa-site.ark.org/excise-tax/sales-and-use-tax/state-tax-rates",
+   "sources": [
+    {
+     "url": "https://ssl-dfa-site.ark.org/excise-tax/sales-and-use-tax/state-tax-rates",
+     "title": "Arkansas DFA: State tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ar-sos",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Files new corporations and LLCs. Check the name first, then file online or on paper. Filings take about 1 to 3 business days.",
+   "url": "https://sos.arkansas.gov/business-commercial-services-bcs/for-new-business",
+   "sources": [
+    {
+     "url": "https://sos.arkansas.gov/business-commercial-services-bcs/for-new-business",
+     "title": "Arkansas SOS: Business & Commercial Services, for new business"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ar-dfa",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The Office of Motor Vehicle runs the state's vehicle registration, title and lien laws. Title applications go through State Revenue Offices. Tags can be renewed online.",
+   "how": "Office of Motor Vehicle: 501-682-4692.",
+   "url": "https://www.dfa.arkansas.gov/office/motor-vehicle/",
+   "sources": [
+    {
+     "url": "https://www.dfa.arkansas.gov/office/motor-vehicle/",
+     "title": "Arkansas DFA: Office of Motor Vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-ar-dfa",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 6.5,
+   "unit": "percent",
+   "applies_to": "Retail sales; local rates are added",
+   "period": "Since 2013-07-01",
+   "url": "https://ssl-dfa-site.ark.org/excise-tax/sales-and-use-tax/state-tax-rates",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ar-dfa",
+   "topic": "income_tax",
+   "name": "Individual income tax, top rate",
+   "value": 3.9,
+   "unit": "percent",
+   "applies_to": "Income over $100,000: $3,809 plus 3.9% of the excess",
+   "period": "2025",
+   "url": "https://www.dfa.arkansas.gov/wp-content/uploads/2025_TaxTables.pdf",
+   "notes": "From the 2025 tax tables. Lower brackets are indexed; see the tables.",
+   "checked": "2026-12-03"
   }
  ]
 }

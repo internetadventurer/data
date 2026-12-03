@@ -25,6 +25,66 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-ct-pura",
+   "name": "Connecticut Public Utilities Regulatory Authority",
+   "local_name": "PURA",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ct",
+   "website": "https://portal.ct.gov/pura",
+   "summary": "Regulates the state's investor-owned electric, natural gas, water and telecommunications companies.",
+   "contact": {
+    "contact_url": "https://portal.ct.gov/pura/about/contact-us"
+   },
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/pura/about/about-pura",
+     "title": "Connecticut PURA: About PURA"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ct-drs",
+   "name": "Connecticut Department of Revenue Services",
+   "local_name": "DRS",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-ct",
+   "website": "https://portal.ct.gov/drs",
+   "summary": "Collects state taxes, including personal income tax and sales and use tax.",
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/drs/sales-tax/tax-information",
+     "title": "Connecticut DRS: Sales and use tax information"
+    },
+    {
+     "url": "https://portal.ct.gov/drs/individuals/resident-income-tax/tax-information",
+     "title": "Connecticut DRS: Resident income tax information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ct-sots",
+   "name": "Connecticut Secretary of the State",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-ct",
+   "website": "https://portal.ct.gov/sots",
+   "summary": "Registers corporations, limited liability companies, limited partnerships and limited liability partnerships.",
+   "contact": {
+    "phone": "+1 860 509 6002"
+   },
+   "sources": [
+    {
+     "url": "https://business.ct.gov/start/registering-your-business/business-type",
+     "title": "CT Business One Stop: Register your business structure"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +104,162 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-ct-pura",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates investor-owned electric companies.",
+   "url": "https://portal.ct.gov/pura/electric/electric",
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/pura/about/about-pura",
+     "title": "Connecticut PURA: About PURA"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ct-pura",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates investor-owned natural gas companies.",
+   "url": "https://portal.ct.gov/pura",
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/pura/about/about-pura",
+     "title": "Connecticut PURA: About PURA"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ct-pura",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates investor-owned water companies.",
+   "url": "https://portal.ct.gov/pura",
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/pura/about/about-pura",
+     "title": "Connecticut PURA: About PURA"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ct-drs",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects Connecticut personal income tax. Rates run from 2% to 6.99% of taxable income.",
+   "url": "https://portal.ct.gov/drs/individuals/resident-income-tax/tax-information",
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/drs/individuals/resident-income-tax/tax-information",
+     "title": "Connecticut DRS: Resident income tax information"
+    },
+    {
+     "url": "https://portal.ct.gov/-/media/drs/forms/2025/income/ct-1040-tcs_1225.pdf",
+     "title": "Connecticut DRS: Form CT-1040 TCS, tax calculation schedule (Rev. 12/25)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ct-drs",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax. The 6.35% rate applies to most goods; some goods and services have other rates.",
+   "url": "https://portal.ct.gov/drs/sales-tax/tax-information",
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/drs/sales-tax/tax-information",
+     "title": "Connecticut DRS: Sales and use tax information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ct-sots",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers domestic and foreign corporations (stock and non-stock), LLCs, LLPs and LPs. Trade names (DBAs) are filed with the town clerk.",
+   "url": "https://business.ct.gov/start/registering-your-business/business-type",
+   "sources": [
+    {
+     "url": "https://business.ct.gov/start/registering-your-business/business-type",
+     "title": "CT Business One Stop: Register your business structure"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ct-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Registers vehicles and boats, by appointment at a DMV office or a participating dealer. Needs Connecticut insurance, proof of ownership and form H-13B.",
+   "url": "https://portal.ct.gov/dmv/vehicle-services/register-a-new-vehicle-or-boat-in-ct",
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/dmv/vehicle-services/register-a-new-vehicle-or-boat-in-ct",
+     "title": "Connecticut DMV: Register a new vehicle or boat"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-ct-drs",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 6.35,
+   "unit": "percent",
+   "applies_to": "Retail sale, lease or rental of most goods",
+   "url": "https://portal.ct.gov/drs/sales-tax/tax-information",
+   "notes": "Other rates: 7.35% meals; 7.75% some luxury goods; 9.35% short car rentals; 1% computer services; 2.99% vessels.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ct-drs",
+   "topic": "income_tax",
+   "name": "Personal income tax, lowest bracket",
+   "value": 2,
+   "unit": "percent",
+   "applies_to": "Single filers: first $10,000 of taxable income",
+   "period": "2025",
+   "url": "https://portal.ct.gov/-/media/drs/forms/2025/income/ct-1040-tcs_1225.pdf",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ct-drs",
+   "topic": "income_tax",
+   "name": "Personal income tax, top bracket",
+   "value": 6.99,
+   "unit": "percent",
+   "applies_to": "Single filers: taxable income over $500,000",
+   "period": "2025",
+   "url": "https://portal.ct.gov/-/media/drs/forms/2025/income/ct-1040-tcs_1225.pdf",
+   "notes": "Single brackets: 2%, 4.5%, 5.5%, 6%, 6.5%, 6.9%, 6.99%.",
+   "checked": "2026-12-03"
   }
  ]
 }

@@ -25,6 +25,80 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-ok-occ",
+   "name": "Oklahoma Corporation Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ok",
+   "website": "https://oklahoma.gov/occ.html",
+   "summary": "Regulates prices and service reliability of the three investor-owned electric utilities, and reliability of electric co-ops. It cannot regulate utilities run by government bodies.",
+   "contact": {
+    "address": "2401 North Lincoln Blvd., Oklahoma City, OK 73105"
+   },
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/occ/divisions/public-utility/electric-utility.html",
+     "title": "Oklahoma Corporation Commission: Electric utility"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ok-otc",
+   "name": "Oklahoma Tax Commission",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-ok",
+   "website": "https://oklahoma.gov/tax.html",
+   "summary": "Collects state taxes, including the sales and use tax and the individual income tax.",
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/tax/businesses/sales-use-tax.html",
+     "title": "Oklahoma Tax Commission: Sales and use tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ok-sos",
+   "name": "Oklahoma Secretary of State, Business Services",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-ok",
+   "website": "https://oklahoma.gov/sos/businesses/business-services/business-entity-filing.html",
+   "summary": "Files new business formations, amendments and dissolutions for Oklahoma and out-of-state entities.",
+   "contact": {
+    "address": "Colcord Center, 421 NW 13th St, Suite 210/220, Oklahoma City, OK 73103"
+   },
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/sos/businesses/business-services/business-entity-filing.html",
+     "title": "Oklahoma SOS: Business entity filing"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ok-service-oklahoma",
+   "name": "Service Oklahoma",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ok",
+   "website": "https://oklahoma.gov/service.html",
+   "summary": "A division of the Office of Management and Enterprise Services. It runs vehicle registration and renewals since 1 January 2023, through its own offices and Licensed Operators (former tag agencies).",
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/service/popular-services/vehicle-registration.html",
+     "title": "Service Oklahoma: Vehicle registration"
+    },
+    {
+     "url": "https://oklahoma.gov/tax/motor-vehicles.html",
+     "title": "Oklahoma Tax Commission: Motor vehicles"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +118,112 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-ok-occ",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates prices and reliability of OG&E, Public Service Company of Oklahoma and Liberty Utilities. Regulates prices of four electric co-ops and reliability of all co-ops. Government-run utilities are not under it.",
+   "url": "https://oklahoma.gov/occ/divisions/public-utility/electric-utility.html",
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/occ/divisions/public-utility/electric-utility.html",
+     "title": "Oklahoma Corporation Commission: Electric utility"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ok-otc",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects the state individual income tax. For 2026 the top rate fell to 4.5%.",
+   "url": "https://oklahoma.gov/tax.html",
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/software-developers/Dev511-Pkt-26.pdf",
+     "title": "Oklahoma Tax Commission: 2026 Form 511 packet"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ok-otc",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Collects sales tax, levied at 4.5% of gross receipts. Cities and counties add their own rates.",
+   "url": "https://oklahoma.gov/tax/businesses/sales-use-tax.html",
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/tax/businesses/sales-use-tax.html",
+     "title": "Oklahoma Tax Commission: Sales and use tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ok-sos",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Files corporations, LLCs, partnerships, cooperatives and nonprofits online, and registers out-of-state entities.",
+   "url": "https://oklahoma.gov/sos/businesses/business-services/business-entity-filing.html",
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/sos/businesses/business-services/business-entity-filing.html",
+     "title": "Oklahoma SOS: Business entity filing"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ok-service-oklahoma",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Registers vehicles at Service Oklahoma offices and Licensed Operators. A bought vehicle must be titled and registered within 2 months; penalties start on day 31.",
+   "url": "https://oklahoma.gov/service/popular-services/vehicle-registration.html",
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/service/popular-services/vehicle-registration.html",
+     "title": "Service Oklahoma: Vehicle registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-ok-otc",
+   "topic": "sales_tax",
+   "name": "State sales tax",
+   "value": 4.5,
+   "unit": "percent",
+   "applies_to": "Gross receipts from sales of goods and some services; local rates are added",
+   "url": "https://oklahoma.gov/tax/businesses/sales-use-tax.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ok-otc",
+   "topic": "income_tax",
+   "name": "Individual income tax, top rate",
+   "value": 4.5,
+   "unit": "percent",
+   "period": "2026",
+   "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/software-developers/Dev511-Pkt-26.pdf",
+   "notes": "The 2026 packet says the top rate decreased to 4.5%. Brackets not recorded here.",
+   "checked": "2026-12-03"
   }
  ]
 }

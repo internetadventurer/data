@@ -29,6 +29,65 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-me-puc",
+   "name": "Maine Public Utilities Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-me",
+   "website": "https://www.maine.gov/mpuc",
+   "summary": "Regulates electric, gas, telephone and water utilities.",
+   "digital": [
+    {
+     "name": "File a consumer complaint",
+     "kind": "form",
+     "url": "https://www.maine.gov/mpuc/consumer-assistance/file-complaint"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.maine.gov/mpuc/regulated-utilities",
+     "title": "Maine PUC: Regulated utilities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-me-mrs",
+   "name": "Maine Revenue Services",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-me",
+   "website": "https://www.maine.gov/revenue",
+   "summary": "Collects state taxes, including individual income tax and sales and use tax.",
+   "sources": [
+    {
+     "url": "https://www.maine.gov/revenue/taxes/sales-use-service-provider-tax/rates-due-dates",
+     "title": "Maine Revenue Services: Sales and use tax rates and due dates"
+    },
+    {
+     "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
+     "title": "Maine Revenue Services: 2026 individual income tax rate schedules"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-me-sos-corporations",
+   "name": "Maine Secretary of State, Division of Corporations",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-me",
+   "website": "https://www.maine.gov/sos/corporations-commissions/corporations-business-services",
+   "summary": "Files business corporations, LLCs, nonprofit corporations, limited liability partnerships, limited partnerships and cooperatives.",
+   "sources": [
+    {
+     "url": "https://www.maine.gov/sos/corporations-commissions/corporations/forming-a-business",
+     "title": "Maine Secretary of State: Forming a business"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -51,6 +110,175 @@
      "title": "Maine Secretary of State: Bureau of Motor Vehicles"
     }
    ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-me-puc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates electric utilities.",
+   "url": "https://www.maine.gov/mpuc/regulated-utilities",
+   "sources": [
+    {
+     "url": "https://www.maine.gov/mpuc/regulated-utilities",
+     "title": "Maine PUC: Regulated utilities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-me-puc",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates gas utilities.",
+   "url": "https://www.maine.gov/mpuc/regulated-utilities",
+   "sources": [
+    {
+     "url": "https://www.maine.gov/mpuc/regulated-utilities",
+     "title": "Maine PUC: Regulated utilities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-me-puc",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates water utilities.",
+   "url": "https://www.maine.gov/mpuc/regulated-utilities",
+   "sources": [
+    {
+     "url": "https://www.maine.gov/mpuc/regulated-utilities",
+     "title": "Maine PUC: Regulated utilities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-me-puc",
+   "topic": "telecom",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates telephone utilities.",
+   "url": "https://www.maine.gov/mpuc/regulated-utilities",
+   "sources": [
+    {
+     "url": "https://www.maine.gov/mpuc/regulated-utilities",
+     "title": "Maine PUC: Regulated utilities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-me-mrs",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects Maine individual income tax. 2026 rates are 5.8%, 6.75% and 7.15%.",
+   "url": "https://www.maine.gov/revenue/taxes/income-estate-tax/individual-income-tax-1040me",
+   "sources": [
+    {
+     "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
+     "title": "Maine Revenue Services: 2026 individual income tax rate schedules"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-me-mrs",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax: 5.5% general rate, 8% on prepared food, 9% on lodging, 10% on short-term car rentals.",
+   "url": "https://www.maine.gov/revenue/taxes/sales-use-service-provider-tax/rates-due-dates",
+   "sources": [
+    {
+     "url": "https://www.maine.gov/revenue/taxes/sales-use-service-provider-tax/rates-due-dates",
+     "title": "Maine Revenue Services: Sales and use tax rates and due dates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-me-sos-corporations",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Files formation documents for corporations, LLCs, partnerships and cooperatives. Processing takes 35 to 40 business days.",
+   "url": "https://www.maine.gov/sos/corporations-commissions/corporations/forming-a-business",
+   "sources": [
+    {
+     "url": "https://www.maine.gov/sos/corporations-commissions/corporations/forming-a-business",
+     "title": "Maine Secretary of State: Forming a business"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-me-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Pay the municipal excise tax at your town office first. Many town offices also issue the registration; if not, take the excise tax certificate to a BMV office.",
+   "url": "https://www.maine.gov/sos/bmv/vehicles/registering-a-car",
+   "sources": [
+    {
+     "url": "https://www.maine.gov/sos/bmv/vehicles/registering-a-car",
+     "title": "Maine BMV: Registering a car"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-me-mrs",
+   "topic": "sales_tax",
+   "name": "General sales and use tax",
+   "value": 5.5,
+   "unit": "percent",
+   "applies_to": "Most retail sales",
+   "url": "https://www.maine.gov/revenue/taxes/sales-use-service-provider-tax/rates-due-dates",
+   "notes": "Prepared food 8%; lodging 9%; short-term car rental 10%.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-me-mrs",
+   "topic": "income_tax",
+   "name": "Individual income tax, lowest bracket",
+   "value": 5.8,
+   "unit": "percent",
+   "applies_to": "Single: taxable income under $27,400",
+   "period": "2026",
+   "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-me-mrs",
+   "topic": "income_tax",
+   "name": "Individual income tax, top bracket",
+   "value": 7.15,
+   "unit": "percent",
+   "applies_to": "Single: taxable income of $64,850 or more",
+   "period": "2026",
+   "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
+   "notes": "Middle bracket 6.75%. A 2% surcharge applies to single filers' taxable income over $1,000,000.",
    "checked": "2026-12-03"
   }
  ]

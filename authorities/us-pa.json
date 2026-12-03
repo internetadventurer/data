@@ -25,6 +25,70 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-pa-puc",
+   "name": "Pennsylvania Public Utility Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-pa",
+   "website": "https://www.puc.pa.gov",
+   "summary": "Oversees electricity, natural gas, pipelines, telecommunications, water and wastewater utilities, motor carriers and railroad crossings.",
+   "contact": {
+    "phone": "+1 800 692 7380"
+   },
+   "sources": [
+    {
+     "url": "https://www.puc.pa.gov/about-the-puc/",
+     "title": "Pennsylvania PUC: About the PUC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-pa-revenue",
+   "name": "Pennsylvania Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-pa",
+   "website": "https://www.pa.gov/agencies/revenue",
+   "summary": "Collects personal income tax, sales, use and hotel occupancy tax, and corporate net income tax.",
+   "sources": [
+    {
+     "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates",
+     "title": "Pennsylvania Department of Revenue: Tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-pa-dos-bcco",
+   "name": "Pennsylvania Department of State, Bureau of Corporations and Charitable Organizations",
+   "local_name": "BCCO",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-pa",
+   "website": "https://www.pa.gov/agencies/dos/department-and-offices/bcco",
+   "summary": "Registers for-profit and nonprofit entities, foreign associations and business names.",
+   "contact": {
+    "phone": "+1 717 787 1057",
+    "address": "North Office Building, 401 North Street, Room 206, Harrisburg, PA 17120",
+    "hours": "8 a.m. to 5 p.m., Monday to Friday"
+   },
+   "digital": [
+    {
+     "name": "Business Filing Services",
+     "kind": "portal",
+     "url": "https://file.dos.pa.gov"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.pa.gov/services/dos/register-a-business",
+     "title": "Pennsylvania Department of State: Register a business"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +108,190 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-pa-puc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees electric utilities.",
+   "how": "Customer hotline: 1-800-692-7380.",
+   "url": "https://www.puc.pa.gov",
+   "sources": [
+    {
+     "url": "https://www.puc.pa.gov/about-the-puc/",
+     "title": "Pennsylvania PUC: About the PUC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-pa-puc",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees natural gas utilities and pipelines carrying natural gas and hazardous materials.",
+   "url": "https://www.puc.pa.gov",
+   "sources": [
+    {
+     "url": "https://www.puc.pa.gov/about-the-puc/",
+     "title": "Pennsylvania PUC: About the PUC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-pa-puc",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees water and wastewater utilities.",
+   "url": "https://www.puc.pa.gov",
+   "sources": [
+    {
+     "url": "https://www.puc.pa.gov/about-the-puc/",
+     "title": "Pennsylvania PUC: About the PUC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-pa-puc",
+   "topic": "telecom",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees telecommunications utilities.",
+   "url": "https://www.puc.pa.gov",
+   "sources": [
+    {
+     "url": "https://www.puc.pa.gov/about-the-puc/",
+     "title": "Pennsylvania PUC: About the PUC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-pa-revenue",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects personal income tax at a flat 3.07%.",
+   "url": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/personal-income-tax",
+   "sources": [
+    {
+     "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates",
+     "title": "Pennsylvania Department of Revenue: Tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-pa-revenue",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales, use and hotel occupancy tax: 6% statewide, plus 1% in Allegheny County and 2% in Philadelphia.",
+   "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates",
+   "sources": [
+    {
+     "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates",
+     "title": "Pennsylvania Department of Revenue: Tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-pa-revenue",
+   "topic": "corporate_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects corporate net income tax: 7.49% for 2026.",
+   "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates",
+   "sources": [
+    {
+     "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates",
+     "title": "Pennsylvania Department of Revenue: Tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-pa-dos-bcco",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers for-profit and nonprofit entities and foreign associations. Filing online through Business Filing Services is fastest.",
+   "url": "https://www.pa.gov/services/dos/register-a-business",
+   "sources": [
+    {
+     "url": "https://www.pa.gov/services/dos/register-a-business",
+     "title": "Pennsylvania Department of State: Register a business"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-pa-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "New residents must apply to title and register within 20 days. An authorized agent must complete form MV-1. The vehicle must pass a safety inspection within 10 days of registering.",
+   "how": "Bring the title from your previous state, proof of Pennsylvania insurance and a VIN tracing or verification.",
+   "url": "https://www.pa.gov/agencies/dmv/resources/relocation/motor-vehicle-information-for-new-residents",
+   "sources": [
+    {
+     "url": "https://www.pa.gov/agencies/dmv/resources/relocation/motor-vehicle-information-for-new-residents",
+     "title": "PennDOT: Motor vehicle information for new residents"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-pa-revenue",
+   "topic": "sales_tax",
+   "name": "Sales, use and hotel occupancy tax",
+   "value": 6,
+   "unit": "percent",
+   "applies_to": "Statewide",
+   "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates",
+   "notes": "Local sales tax adds 1% in Allegheny County and 2% in Philadelphia.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-pa-revenue",
+   "topic": "income_tax",
+   "name": "Personal income tax",
+   "value": 3.07,
+   "unit": "percent",
+   "applies_to": "Taxable income (flat rate)",
+   "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-pa-revenue",
+   "topic": "corporate_tax",
+   "name": "Corporate net income tax",
+   "value": 7.49,
+   "unit": "percent",
+   "period": "1 January to 31 December 2026",
+   "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates",
+   "checked": "2026-12-03"
   }
  ]
 }

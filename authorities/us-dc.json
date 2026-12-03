@@ -25,6 +25,73 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-dc-psc",
+   "name": "Public Service Commission of the District of Columbia",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-dc",
+   "website": "https://dcpsc.org",
+   "summary": "Regulates the electric, natural gas and telephone companies serving the city: Pepco, Washington Gas and Verizon, plus competitive suppliers.",
+   "contact": {
+    "phone": "+1 202 626 5100",
+    "address": "1325 G Street N.W., Suite 800, Washington, D.C. 20005"
+   },
+   "sources": [
+    {
+     "url": "https://dcpsc.org/About-PSC/About-the-Commission/Who-We-Are.aspx",
+     "title": "DC PSC: Who we are"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-dc-otr",
+   "name": "DC Office of Tax and Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-dc",
+   "website": "https://otr.cfo.dc.gov",
+   "summary": "Part of the Office of the Chief Financial Officer. Collects individual income tax and sales and use tax.",
+   "sources": [
+    {
+     "url": "https://otr.cfo.dc.gov/release/notice-oct-1-2026-tax-changes",
+     "title": "DC Office of Tax and Revenue: Notice of Oct. 1, 2026, tax changes"
+    },
+    {
+     "url": "https://otr.cfo.dc.gov/page/dc-individual-and-fiduciary-income-tax-rates",
+     "title": "DC Office of Tax and Revenue: DC individual and fiduciary income tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-dc-dlcp",
+   "name": "DC Department of Licensing and Consumer Protection, Corporations Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-dc",
+   "website": "https://dlcp.dc.gov",
+   "summary": "Registers DC business entities and foreign entities doing business in DC.",
+   "contact": {
+    "phone": "+1 202 671 4500",
+    "address": "1100 4th Street, SW, Washington, DC 20024"
+   },
+   "digital": [
+    {
+     "name": "BOSS (formerly CorpOnline)",
+     "kind": "portal",
+     "url": "https://boss.dc.gov"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+     "title": "DLCP Corporations Division: Business registration FAQs"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +111,159 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-dc-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates Pepco, the electric distribution company, and competitive electricity suppliers.",
+   "url": "https://dcpsc.org",
+   "sources": [
+    {
+     "url": "https://dcpsc.org/About-PSC/About-the-Commission/Who-We-Are.aspx",
+     "title": "DC PSC: Who we are"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-dc-psc",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates Washington Gas and competitive natural gas suppliers.",
+   "url": "https://dcpsc.org",
+   "sources": [
+    {
+     "url": "https://dcpsc.org/About-PSC/About-the-Commission/Who-We-Are.aspx",
+     "title": "DC PSC: Who we are"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-dc-psc",
+   "topic": "telecom",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates local landline telephone service: Verizon and competitive local carriers.",
+   "url": "https://dcpsc.org",
+   "sources": [
+    {
+     "url": "https://dcpsc.org/About-PSC/About-the-Commission/Who-We-Are.aspx",
+     "title": "DC PSC: Who we are"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-dc-otr",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects DC individual income tax. Rates run from 4% to 10.75% of taxable income.",
+   "url": "https://otr.cfo.dc.gov/page/dc-individual-and-fiduciary-income-tax-rates",
+   "sources": [
+    {
+     "url": "https://otr.cfo.dc.gov/page/dc-individual-and-fiduciary-income-tax-rates",
+     "title": "DC Office of Tax and Revenue: DC individual and fiduciary income tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-dc-otr",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax. The general rate is 6% through 30 September 2027, then 7% from 1 October 2027.",
+   "url": "https://otr.cfo.dc.gov/release/notice-oct-1-2026-tax-changes",
+   "sources": [
+    {
+     "url": "https://otr.cfo.dc.gov/release/notice-oct-1-2026-tax-changes",
+     "title": "DC Office of Tax and Revenue: Notice of Oct. 1, 2026, tax changes"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-dc-dlcp",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "New DC entities file articles of organization or incorporation. Foreign entities file a foreign registration statement (form FN-1) with a recent good standing certificate.",
+   "url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+   "sources": [
+    {
+     "url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+     "title": "DLCP Corporations Division: Business registration FAQs"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-dc-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "New residents have 60 calendar days from moving in to register their vehicle. It must pass DC inspection and have DC insurance.",
+   "url": "https://dmv.dc.gov/service/registration-new-or-used-vehicle",
+   "sources": [
+    {
+     "url": "https://dmv.dc.gov/service/registration-new-or-used-vehicle",
+     "title": "DC DMV: Registration of a new or used vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-dc-otr",
+   "topic": "sales_tax",
+   "name": "General sales and use tax",
+   "value": 6,
+   "unit": "percent",
+   "applies_to": "Most retail sales",
+   "period": "Through 30 September 2027",
+   "url": "https://otr.cfo.dc.gov/release/notice-oct-1-2026-tax-changes",
+   "notes": "Rises to 7% on 1 October 2027. Hotel rooms 15.95%; rental cars 12%.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-dc-otr",
+   "topic": "income_tax",
+   "name": "Individual income tax, lowest bracket",
+   "value": 4,
+   "unit": "percent",
+   "applies_to": "Taxable income up to $10,000",
+   "period": "Tax years beginning in 2022 or later",
+   "url": "https://otr.cfo.dc.gov/page/dc-individual-and-fiduciary-income-tax-rates",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-dc-otr",
+   "topic": "income_tax",
+   "name": "Individual income tax, top bracket",
+   "value": 10.75,
+   "unit": "percent",
+   "applies_to": "Taxable income over $1,000,000",
+   "period": "Tax years beginning in 2022 or later",
+   "url": "https://otr.cfo.dc.gov/page/dc-individual-and-fiduciary-income-tax-rates",
+   "notes": "Brackets: 4%, 6%, 6.5%, 8.5%, 9.25%, 9.75%, 10.75%.",
+   "checked": "2026-12-03"
   }
  ]
 }

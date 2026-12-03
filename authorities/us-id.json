@@ -29,6 +29,72 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-id-puc",
+   "name": "Idaho Public Utilities Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-id",
+   "website": "https://puc.idaho.gov",
+   "summary": "Regulates investor-owned utilities that provide gas, water, electricity or some telephone services for profit. It does not regulate co-ops or city utilities.",
+   "contact": {
+    "phone": "+1 208 334 0300",
+    "address": "11331 W. Chinden Blvd., Building 8, Suite 201-A, Boise, ID 83714"
+   },
+   "sources": [
+    {
+     "url": "https://puc.idaho.gov/Home/About",
+     "title": "Idaho PUC: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-id-tax",
+   "name": "Idaho State Tax Commission",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-id",
+   "website": "https://tax.idaho.gov",
+   "summary": "Administers Idaho income tax and sales and use tax.",
+   "contact": {
+    "phone": "+1 208 334 7660"
+   },
+   "sources": [
+    {
+     "url": "https://tax.idaho.gov/taxes/sales-use/online-guide/",
+     "title": "Idaho State Tax Commission: Sales and use tax guide"
+    },
+    {
+     "url": "https://tax.idaho.gov/taxes/income-tax/individual-income/online-guide/",
+     "title": "Idaho State Tax Commission: Individual income tax basics"
+    },
+    {
+     "url": "https://sos.idaho.gov/business-services-resources/business-entities-faq/",
+     "title": "Idaho SOS: Business entities FAQ (phone)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-id-sos",
+   "name": "Idaho Secretary of State",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-id",
+   "website": "https://sos.idaho.gov",
+   "summary": "Registers business entities and assumed business names through SOSBiz.",
+   "contact": {
+    "phone": "+1 208 334 2301"
+   },
+   "sources": [
+    {
+     "url": "https://sos.idaho.gov/business-services-resources/business-entities-faq/",
+     "title": "Idaho SOS: Business entities FAQ"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -51,6 +117,132 @@
      "title": "Idaho Division of Motor Vehicles | Idaho Transportation Department"
     }
    ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-id-puc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates investor-owned electric, gas and water utilities. It does not regulate co-ops or utilities run by cities.",
+   "how": "Phone: 208-334-0300.",
+   "url": "https://puc.idaho.gov",
+   "sources": [
+    {
+     "url": "https://puc.idaho.gov/Home/About",
+     "title": "Idaho PUC: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-id-tax",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects Idaho sales and use tax. The state rate is 6%.",
+   "url": "https://tax.idaho.gov/taxes/sales-use/online-guide/",
+   "sources": [
+    {
+     "url": "https://tax.idaho.gov/taxes/sales-use/online-guide/",
+     "title": "Idaho State Tax Commission: Sales and use tax guide"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-id-tax",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects Idaho individual income tax. For 2025 the rate is 5.3% of Idaho taxable income.",
+   "how": "Residents file when gross income meets the threshold for their age and filing status. Nonresidents file when Idaho income is over $2,500.",
+   "url": "https://tax.idaho.gov/taxes/income-tax/individual-income/online-guide/",
+   "sources": [
+    {
+     "url": "https://tax.idaho.gov/taxes/income-tax/individual-income/online-guide/",
+     "title": "Idaho State Tax Commission: Individual income tax basics"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-id-sos",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers LLCs, corporations and other business entities, and their annual reports. You must register before doing business.",
+   "how": "File online through SOSBiz. You need a name, an Idaho registered agent and a business structure.",
+   "url": "https://sos.idaho.gov/business-services-resources/business-entities-faq/",
+   "sources": [
+    {
+     "url": "https://sos.idaho.gov/business-services-resources/business-entities-faq/",
+     "title": "Idaho SOS: Business entities FAQ"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-id-sos",
+   "topic": "trade_name",
+   "audience": [
+    "company"
+   ],
+   "what": "Records assumed business names (DBA). An assumed name is not a separate entity and not a business licence.",
+   "url": "https://sos.idaho.gov/business-services-resources/business-entities-faq/",
+   "sources": [
+    {
+     "url": "https://sos.idaho.gov/business-services-resources/business-entities-faq/",
+     "title": "Idaho SOS: Business entities FAQ"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-id-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The Idaho DMV works with the 44 county assessor motor vehicle offices to title and register vehicles. A vehicle must be titled in Idaho before it is registered.",
+   "how": "Renew online, by kiosk, mail, phone or at a county office.",
+   "url": "https://itd.idaho.gov/dmv/vehicle-registration/",
+   "sources": [
+    {
+     "url": "https://itd.idaho.gov/dmv/vehicle-registration/",
+     "title": "Idaho DMV: Vehicle registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-id-tax",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 6,
+   "unit": "percent",
+   "applies_to": "Retail sales and use",
+   "period": "2026",
+   "url": "https://tax.idaho.gov/taxes/sales-use/online-guide/",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-id-tax",
+   "topic": "income_tax",
+   "name": "Individual income tax",
+   "value": 5.3,
+   "unit": "percent",
+   "applies_to": "Idaho taxable income",
+   "period": "Tax year 2025",
+   "url": "https://tax.idaho.gov/taxes/income-tax/individual-income/online-guide/",
    "checked": "2026-12-03"
   }
  ]

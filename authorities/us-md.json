@@ -29,6 +29,71 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-md-psc",
+   "name": "Maryland Public Service Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-md",
+   "website": "https://psc.maryland.gov",
+   "summary": "Regulates gas, electric, telephone, water and sewage disposal companies. Also oversees electricity suppliers and some for-hire passenger carriers.",
+   "sources": [
+    {
+     "url": "https://psc.maryland.gov/about/",
+     "title": "Maryland PSC: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-md-comptroller",
+   "name": "Comptroller of Maryland",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-md",
+   "website": "https://www.marylandcomptroller.gov",
+   "summary": "Collects Maryland income tax and sales and use tax.",
+   "sources": [
+    {
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/tips/business/bustip8.pdf",
+     "title": "Comptroller of Maryland: Business tax tip #8, calculating Maryland's sales and use tax (revised 1 February 2022)"
+    },
+    {
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/worksheets/Tax_Computation_Worksheet_Schedules_I_and_II.pdf",
+     "title": "Comptroller of Maryland: Tax year 2025 tax computation table, schedules I and II"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-md-sdat",
+   "name": "Maryland State Department of Assessments and Taxation",
+   "local_name": "SDAT",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-md",
+   "website": "https://dat.maryland.gov",
+   "summary": "Its Charter division accepts business formation filings and foreign registrations.",
+   "contact": {
+    "phone": "+1 410 767 1006",
+    "address": "SDAT Charter Filings, 301 West Preston Street, Room 801, Baltimore, Maryland 21201"
+   },
+   "digital": [
+    {
+     "name": "Maryland Business Express",
+     "kind": "portal",
+     "url": "https://egov.maryland.gov/businessexpress",
+     "notes": "File most formation documents online."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://dat.maryland.gov/businesses/documents/charter_legal_faq.pdf",
+     "title": "Maryland SDAT: Charter filing for Maryland businesses FAQs"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -51,6 +116,159 @@
      "title": "Get a New License, Permit or ID | MDOT Motor Vehicle Administration"
     }
    ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-md-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates electric companies and oversees electricity suppliers.",
+   "url": "https://psc.maryland.gov",
+   "sources": [
+    {
+     "url": "https://psc.maryland.gov/about/",
+     "title": "Maryland PSC: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-md-psc",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates gas companies.",
+   "url": "https://psc.maryland.gov",
+   "sources": [
+    {
+     "url": "https://psc.maryland.gov/about/",
+     "title": "Maryland PSC: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-md-psc",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates water and sewage disposal companies.",
+   "url": "https://psc.maryland.gov",
+   "sources": [
+    {
+     "url": "https://psc.maryland.gov/about/",
+     "title": "Maryland PSC: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-md-comptroller",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects Maryland state income tax. 2025 state rates run from 2% to 6.5%; counties add a local income tax.",
+   "url": "https://www.marylandcomptroller.gov",
+   "sources": [
+    {
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/worksheets/Tax_Computation_Worksheet_Schedules_I_and_II.pdf",
+     "title": "Comptroller of Maryland: Tax year 2025 tax computation table, schedules I and II"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-md-comptroller",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax: 6% on taxable sales, with higher rates for alcohol, truck and car rentals and some other items.",
+   "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/tips/business/bustip8.pdf",
+   "sources": [
+    {
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/tips/business/bustip8.pdf",
+     "title": "Comptroller of Maryland: Business tax tip #8, calculating Maryland's sales and use tax (revised 1 February 2022)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-md-sdat",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Accepts formation documents for Maryland businesses and registrations of out-of-state LLCs and corporations. Most can be filed online through Maryland Business Express.",
+   "url": "https://dat.maryland.gov",
+   "sources": [
+    {
+     "url": "https://dat.maryland.gov/businesses/documents/charter_legal_faq.pdf",
+     "title": "Maryland SDAT: Charter filing for Maryland businesses FAQs"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-md-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "New residents must title and register their vehicle within 60 days of moving. A Maryland safety inspection certificate and Maryland insurance are needed.",
+   "url": "https://mva.maryland.gov/your-mva-guide/new-maryland-residents/title-register-your-vehicle",
+   "sources": [
+    {
+     "url": "https://mva.maryland.gov/your-mva-guide/new-maryland-residents/title-register-your-vehicle",
+     "title": "Maryland MVA: Title and register your vehicle in Maryland"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-md-comptroller",
+   "topic": "sales_tax",
+   "name": "Sales and use tax",
+   "value": 6,
+   "unit": "percent",
+   "applies_to": "Taxable sales",
+   "period": "As stated in the February 2022 revision",
+   "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/tips/business/bustip8.pdf",
+   "notes": "Alcoholic beverages 9%; truck rentals 8%; short-term car and RV rentals 11.5%.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-md-comptroller",
+   "topic": "income_tax",
+   "name": "State income tax, lowest bracket",
+   "value": 2,
+   "unit": "percent",
+   "applies_to": "Single: first $1,000 of taxable net income",
+   "period": "2025",
+   "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/worksheets/Tax_Computation_Worksheet_Schedules_I_and_II.pdf",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-md-comptroller",
+   "topic": "income_tax",
+   "name": "State income tax, top bracket",
+   "value": 6.5,
+   "unit": "percent",
+   "applies_to": "Single: taxable net income over $1,000,000",
+   "period": "2025",
+   "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/worksheets/Tax_Computation_Worksheet_Schedules_I_and_II.pdf",
+   "notes": "State brackets for single filers: 2%, 3%, 4%, 4.75%, 5%, 5.25%, 5.5%, 5.75%, 6.25%, 6.5%. Local income tax is extra.",
    "checked": "2026-12-03"
   }
  ]

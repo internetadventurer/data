@@ -25,6 +25,65 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-nc-ncuc",
+   "name": "North Carolina Utilities Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-nc",
+   "website": "https://ncuc.gov/",
+   "summary": "Regulates investor-owned electric companies such as Duke Energy Carolinas, Duke Energy Progress and Dominion Energy North Carolina. It does not regulate city-owned utilities or electric co-ops (EMCs).",
+   "contact": {
+    "address": "Dobbs Building, 5th Floor, 430 North Salisbury Street, Raleigh, NC 27603-5918"
+   },
+   "sources": [
+    {
+     "url": "https://ncuc.gov/Consumer/whatwedo.html",
+     "title": "What does the NC Utilities Commission regulate?"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nc-dor",
+   "name": "North Carolina Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-nc",
+   "website": "https://www.ncdor.gov/",
+   "summary": "Collects state taxes, including the individual income tax and the sales and use tax.",
+   "sources": [
+    {
+     "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/tax-rate-schedules",
+     "title": "NCDOR: Tax rate schedules"
+    },
+    {
+     "url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/current-sales-and-use-tax-rates",
+     "title": "NCDOR: Current sales and use tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nc-sos-business",
+   "name": "North Carolina Secretary of State, Business Registration Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-nc",
+   "website": "https://sosnc.gov/divisions/business_registration",
+   "summary": "Administers the laws on creating business entities in North Carolina. It cannot give legal advice.",
+   "contact": {
+    "phone": "+1 919 814 5400",
+    "address": "2 South Salisbury Street, Raleigh, North Carolina 27601-2903"
+   },
+   "sources": [
+    {
+     "url": "https://sosnc.gov/divisions/business_registration",
+     "title": "NC Secretary of State: Business Registration Division"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +103,113 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-nc-ncuc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates rates, billing, reliability and new power plants of investor-owned electric companies. City-owned utilities and electric co-ops are not under it.",
+   "how": "Help with regulated utilities (Public Staff): 1-866-380-9816.",
+   "url": "https://ncuc.gov/Consumer/whatwedo.html",
+   "sources": [
+    {
+     "url": "https://ncuc.gov/Consumer/whatwedo.html",
+     "title": "What does the NC Utilities Commission regulate?"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nc-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects the state individual income tax, a flat rate: 4.25% for 2025 and 3.99% for tax years after 2025.",
+   "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/tax-rate-schedules",
+   "sources": [
+    {
+     "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/tax-rate-schedules",
+     "title": "NCDOR: Tax rate schedules"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nc-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Collects the sales and use tax. The state rate is 4.75%. Counties add local rates.",
+   "url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/current-sales-and-use-tax-rates",
+   "sources": [
+    {
+     "url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/current-sales-and-use-tax-rates",
+     "title": "NCDOR: Current sales and use tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nc-sos-business",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers business entities created under North Carolina law, such as corporations and LLCs, and out-of-state businesses.",
+   "url": "https://sosnc.gov/divisions/business_registration",
+   "sources": [
+    {
+     "url": "https://sosnc.gov/divisions/business_registration",
+     "title": "NC Secretary of State: Business Registration Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nc-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "The N.C. Division of Motor Vehicles titles and registers vehicles through local license plate agencies. New residents do it within 60 days, after getting an NC driver license.",
+   "url": "https://www.ncdot.gov/dmv/help/moving/Pages/new-residents.aspx",
+   "sources": [
+    {
+     "url": "https://www.ncdot.gov/dmv/help/moving/Pages/new-residents.aspx",
+     "title": "NCDMV: New residents"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-nc-dor",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 4.75,
+   "unit": "percent",
+   "applies_to": "Retail sales; county rates are added",
+   "url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/current-sales-and-use-tax-rates",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nc-dor",
+   "topic": "income_tax",
+   "name": "Individual income tax (flat)",
+   "value": 3.99,
+   "unit": "percent",
+   "applies_to": "Taxable years after 2025",
+   "period": "2026 onward",
+   "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/tax-rate-schedules",
+   "notes": "4.25% for taxable years beginning in 2025.",
+   "checked": "2026-12-03"
   }
  ]
 }

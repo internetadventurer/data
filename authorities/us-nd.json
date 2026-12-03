@@ -29,6 +29,70 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nd-psc",
+   "name": "North Dakota Public Service Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-nd",
+   "website": "https://www.psc.nd.gov",
+   "summary": "Regulates rates, terms and conditions of investor-owned electric utilities and retail natural gas service. It does not regulate rural electric co-ops or city providers.",
+   "contact": {
+    "phone": "+1 701 328 2400",
+    "address": "600 E Boulevard Ave, Dept 408, Bismarck, ND 58505-0480"
+   },
+   "sources": [
+    {
+     "url": "https://www.psc.nd.gov/jurisdiction/electric-gas",
+     "title": "ND PSC: Electric and gas jurisdiction"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nd-tax",
+   "name": "North Dakota Office of State Tax Commissioner",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-nd",
+   "website": "https://www.tax.nd.gov",
+   "summary": "Administers North Dakota income tax and sales and use tax, and most city and county sales taxes.",
+   "contact": {
+    "phone": "+1 701 328 7088",
+    "address": "600 E. Boulevard Ave., Dept. 127, Bismarck, ND 58505-0599"
+   },
+   "sources": [
+    {
+     "url": "https://www.tax.nd.gov/individual-income-tax",
+     "title": "ND Tax: Individual income tax"
+    },
+    {
+     "url": "https://tax.nd.gov/sales-and-use-tax",
+     "title": "ND Tax: Sales and use tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nd-sos",
+   "name": "North Dakota Secretary of State",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-nd",
+   "website": "https://sos.nd.gov",
+   "summary": "Its Business Services registers businesses through the FirstStop Portal.",
+   "contact": {
+    "phone": "+1 701 328 2900",
+    "address": "600 E Boulevard Avenue, Dept 108, Bismarck, ND 58505"
+   },
+   "sources": [
+    {
+     "url": "https://sos.nd.gov/business/business-services/register-business",
+     "title": "ND SOS: Register a business"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -51,6 +115,116 @@
      "title": "Driver | NDDOT"
     }
    ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nd-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates rates, terms and conditions of investor-owned electric utilities. Not rural electric co-ops or city providers.",
+   "how": "Phone: 701-328-2400.",
+   "url": "https://www.psc.nd.gov/jurisdiction/electric-gas",
+   "sources": [
+    {
+     "url": "https://www.psc.nd.gov/jurisdiction/electric-gas",
+     "title": "ND PSC: Electric and gas jurisdiction"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nd-tax",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects individual income tax. For 2025 the brackets are 0%, 1.95% and 2.5%; a single filer pays 0% up to $48,475 of taxable income.",
+   "how": "File if you must file a federal return or had North Dakota income.",
+   "url": "https://www.tax.nd.gov/individual-income-tax",
+   "sources": [
+    {
+     "url": "https://www.tax.nd.gov/individual-income-tax",
+     "title": "ND Tax: Individual income tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nd-tax",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax: 5% on most retail sales. It also collects most city and county sales taxes for them.",
+   "url": "https://tax.nd.gov/sales-and-use-tax",
+   "sources": [
+    {
+     "url": "https://tax.nd.gov/sales-and-use-tax",
+     "title": "ND Tax: Sales and use tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nd-sos",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers LLCs, corporations and other businesses. LLCs and corporations must keep a North Dakota registered agent with a physical address in the state.",
+   "how": "Start a Business in the FirstStop Portal.",
+   "url": "https://sos.nd.gov/business/business-services/register-business",
+   "sources": [
+    {
+     "url": "https://sos.nd.gov/business/business-services/register-business",
+     "title": "ND SOS: Register a business"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nd-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The Motor Vehicle Division handles first-time registrations, renewals and temporary registrations.",
+   "how": "Renew online, at branch offices, kiosks or by mail. Phone: 701-328-2725.",
+   "url": "https://dot.nd.gov/motor-vehicle",
+   "sources": [
+    {
+     "url": "https://dot.nd.gov/motor-vehicle",
+     "title": "NDDOT: Motor vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-nd-tax",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 5,
+   "unit": "percent",
+   "applies_to": "Most retail sales; 7% on alcohol, 3% on new farm machinery and new mobile homes; local taxes are added",
+   "period": "2026",
+   "url": "https://tax.nd.gov/sales-and-use-tax",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nd-tax",
+   "topic": "income_tax",
+   "name": "Individual income tax, top bracket",
+   "value": 2.5,
+   "unit": "percent",
+   "applies_to": "Single filers, taxable income over $244,825 (1.95% from $48,475; 0% below)",
+   "period": "Tax year 2025",
+   "url": "https://www.tax.nd.gov/individual-income-tax",
    "checked": "2026-12-03"
   }
  ]

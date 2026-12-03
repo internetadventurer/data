@@ -25,6 +25,62 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-mt-psc",
+   "name": "Montana Public Service Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-mt",
+   "website": "https://psc.mt.gov",
+   "summary": "Regulates private investor-owned electric, natural gas, water, wastewater and legacy telecommunication companies. Has limited oversight of some transport services, and covers railroad inspections and intrastate pipeline safety.",
+   "sources": [
+    {
+     "url": "https://www.psc.mt.gov/Consumers/HowDoI/Learn-Which-Companies",
+     "title": "Montana PSC: Learn which companies the PSC regulates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mt-dor",
+   "name": "Montana Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-mt",
+   "website": "https://revenue.mt.gov",
+   "summary": "Administers Montana individual income tax and other state taxes.",
+   "sources": [
+    {
+     "url": "https://www.mtrevenue.gov/taxes/individual-income-tax/individual-tax-rates/",
+     "title": "Montana DOR: Individual tax rates"
+    },
+    {
+     "url": "https://revenuefiles.mt.gov/taxes/general-sales-tax",
+     "title": "Montana DOR: General sales tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mt-sos",
+   "name": "Montana Secretary of State",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-mt",
+   "website": "https://sosmt.gov",
+   "summary": "Its Business Services registers new businesses and keeps business registrations through an online filing portal.",
+   "contact": {
+    "phone": "+1 406 444 3665",
+    "address": "State Capitol, Room 260, 1301 6th Avenue, Helena, MT 59620"
+   },
+   "sources": [
+    {
+     "url": "https://sosmt.gov/business/",
+     "title": "Montana SOS: Business Services"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +100,115 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-mt-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates private investor-owned electric, natural gas, water and wastewater companies doing business in Montana.",
+   "url": "https://psc.mt.gov",
+   "sources": [
+    {
+     "url": "https://www.psc.mt.gov/Consumers/HowDoI/Learn-Which-Companies",
+     "title": "Montana PSC: Learn which companies the PSC regulates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mt-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects Montana individual income tax. Single filers pay 4.7% on ordinary taxable income below $20,500 and 5.9% above it.",
+   "url": "https://www.mtrevenue.gov/taxes/individual-income-tax/individual-tax-rates/",
+   "sources": [
+    {
+     "url": "https://www.mtrevenue.gov/taxes/individual-income-tax/individual-tax-rates/",
+     "title": "Montana DOR: Individual tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mt-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Montana does not have a general sales tax.",
+   "url": "https://revenuefiles.mt.gov/taxes/general-sales-tax",
+   "sources": [
+    {
+     "url": "https://revenuefiles.mt.gov/taxes/general-sales-tax",
+     "title": "Montana DOR: General sales tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mt-sos",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers new businesses and keeps existing business registrations.",
+   "how": "Sign in to the online filing portal (biz.sosmt.gov) and start from its Forms page.",
+   "url": "https://sosmt.gov/business/",
+   "sources": [
+    {
+     "url": "https://sosmt.gov/business/",
+     "title": "Montana SOS: Business Services"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mt-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "State law requires all motor vehicles, trailers, ATVs, snowmobiles and most boats to be registered. Residents can renew through MVD Online Services. Non-residents working in Montana show their out-of-state registration at the County Treasurer's office.",
+   "how": "New residents must title and register their vehicles within 60 days of establishing residency.",
+   "url": "https://mvdmt.gov/vehicle-registration",
+   "sources": [
+    {
+     "url": "https://mvdmt.gov/vehicle-registration",
+     "title": "Montana MVD: Vehicle registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-mt-dor",
+   "topic": "income_tax",
+   "name": "Individual ordinary income tax, lower bracket (single)",
+   "value": 4.7,
+   "unit": "percent",
+   "applies_to": "Single and married filing separately, ordinary taxable income below $20,500",
+   "period": "Rates page as read 2026-12-03 (tax year not stated)",
+   "url": "https://www.mtrevenue.gov/taxes/individual-income-tax/individual-tax-rates/",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mt-dor",
+   "topic": "income_tax",
+   "name": "Individual ordinary income tax, upper bracket (single)",
+   "value": 5.9,
+   "unit": "percent",
+   "applies_to": "Single and married filing separately, ordinary taxable income of $20,500 or more (minus $246)",
+   "period": "Rates page as read 2026-12-03 (tax year not stated)",
+   "url": "https://www.mtrevenue.gov/taxes/individual-income-tax/individual-tax-rates/",
+   "checked": "2026-12-03"
   }
  ]
 }

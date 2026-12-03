@@ -25,6 +25,70 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-ut-psc",
+   "name": "Utah Public Service Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ut",
+   "website": "https://psc.utah.gov",
+   "summary": "Sets the rates of public utilities. Rocky Mountain Power is the only rate-regulated electric utility in Utah; co-ops and service districts file rates for acknowledgement, and city utilities are not regulated by the PSC.",
+   "contact": {
+    "phone": "+1 801 530 6716",
+    "address": "Heber M. Wells Building, 160 East 300 South, 4th Floor, Salt Lake City, UT 84111"
+   },
+   "sources": [
+    {
+     "url": "https://psc.utah.gov/electric/electric-information",
+     "title": "Utah PSC: Electric information"
+    },
+    {
+     "url": "https://commerce.utah.gov/?p=15380",
+     "title": "Utah Department of Commerce: Electric utilities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ut-tax",
+   "name": "Utah State Tax Commission",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-ut",
+   "website": "https://tax.utah.gov",
+   "summary": "Administers Utah income tax and sales and use tax. Its Motor Vehicle Division (DMV) registers and titles vehicles.",
+   "sources": [
+    {
+     "url": "https://incometax.utah.gov/paying/tax-rates",
+     "title": "Utah State Tax Commission: Income tax rates"
+    },
+    {
+     "url": "https://dmv.utah.gov/register/registering-your-vehicle/",
+     "title": "Utah DMV: Registering your vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ut-corporations",
+   "name": "Utah Division of Corporations and Commercial Code",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-ut",
+   "website": "https://commerce.utah.gov/corporations/",
+   "summary": "Part of the Department of Commerce. Registers all statutory business entities, state trademarks and UCC lien notices.",
+   "contact": {
+    "phone": "+1 801 530 4849",
+    "address": "160 East 300 South, Salt Lake City, UT 84111"
+   },
+   "sources": [
+    {
+     "url": "https://commerce.utah.gov/corporations/about",
+     "title": "Utah Division of Corporations: About the Division"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +108,134 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-ut-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Sets the rates of Rocky Mountain Power, the only rate-regulated electric utility in Utah. Co-ops set their own rates under PSC rules; city utilities are not regulated by the PSC.",
+   "how": "Phone: 801-530-6716, toll free 866-772-8824.",
+   "url": "https://psc.utah.gov/electric/electric-information",
+   "sources": [
+    {
+     "url": "https://commerce.utah.gov/?p=15380",
+     "title": "Utah Department of Commerce: Electric utilities"
+    },
+    {
+     "url": "https://psc.utah.gov/electric/electric-information",
+     "title": "Utah PSC: Electric information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ut-tax",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects Utah individual income tax: a single rate of 4.55% for all income levels since January 1, 2024.",
+   "url": "https://incometax.utah.gov/paying/tax-rates",
+   "sources": [
+    {
+     "url": "https://incometax.utah.gov/paying/tax-rates",
+     "title": "Utah State Tax Commission: Income tax rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ut-tax",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax. The state rate is 4.85%; local rates are added.",
+   "url": "https://tax.utah.gov/salestax/rate/25q1combined.pdf",
+   "sources": [
+    {
+     "url": "https://tax.utah.gov/salestax/rate/25q1combined.pdf",
+     "title": "Utah State Tax Commission: Combined sales and use tax rates, Q1 2025"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ut-tax",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Its Motor Vehicle Division (DMV) registers vehicles. Most on- and off-road vehicles, boats, aircraft and commercial vehicles must be registered.",
+   "how": "New residents have 60 days to transfer titles and registrations.",
+   "url": "https://dmv.utah.gov/register/registering-your-vehicle/",
+   "sources": [
+    {
+     "url": "https://dmv.utah.gov/register/registering-your-vehicle/",
+     "title": "Utah DMV: Registering your vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ut-corporations",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers corporations, nonprofit corporations, LLCs and other statutory business entities.",
+   "url": "https://commerce.utah.gov/corporations/",
+   "sources": [
+    {
+     "url": "https://commerce.utah.gov/corporations/about",
+     "title": "Utah Division of Corporations: About the Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ut-corporations",
+   "topic": "trade_name",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers assumed names (DBA) and state trademarks.",
+   "url": "https://commerce.utah.gov/corporations/",
+   "sources": [
+    {
+     "url": "https://commerce.utah.gov/corporations/about",
+     "title": "Utah Division of Corporations: About the Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-ut-tax",
+   "topic": "income_tax",
+   "name": "Individual income tax",
+   "value": 4.55,
+   "unit": "percent",
+   "applies_to": "All income levels",
+   "period": "January 1, 2024 to current",
+   "url": "https://incometax.utah.gov/paying/tax-rates",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ut-tax",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 4.85,
+   "unit": "percent",
+   "applies_to": "General retail sales; local rates are added",
+   "period": "Q1 2025 rate chart",
+   "url": "https://tax.utah.gov/salestax/rate/25q1combined.pdf",
+   "checked": "2026-12-03"
   }
  ]
 }

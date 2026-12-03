@@ -29,6 +29,62 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-oh-puco",
+   "name": "Public Utilities Commission of Ohio",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-oh",
+   "website": "https://puco.ohio.gov",
+   "summary": "Regulates essential utility services, including electric, natural gas, telephone, water and sewer, and monitors commercial transportation safety.",
+   "contact": {
+    "phone": "+1 800 686 7826",
+    "address": "180 E. Broad Street, Columbus, Ohio 43215"
+   },
+   "sources": [
+    {
+     "url": "https://dam.assets.ohio.gov/image/upload/puco.ohio.gov/empliibrary/files/reports/Annual_Report_FY2025.pdf",
+     "title": "PUCO: Annual Report FY2025"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-oh-tax",
+   "name": "Ohio Department of Taxation",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-oh",
+   "website": "https://tax.ohio.gov",
+   "summary": "Administers Ohio individual income tax and sales and use tax.",
+   "sources": [
+    {
+     "url": "https://dam.assets.ohio.gov/image/upload/v1767095693/tax.ohio.gov/forms/ohio_individual/individual/2025/it1040-booklet.pdf",
+     "title": "Ohio Department of Taxation: 2025 IT 1040 instructions"
+    },
+    {
+     "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/tax_analysis/tax_data_series/sales_and_use/Sales%20Tax%20Maps/July%202023%20sales%20tax%20rates%20map.pdf",
+     "title": "Ohio Department of Taxation: Sales tax rates map (July 2023)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-oh-sos",
+   "name": "Ohio Secretary of State",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-oh",
+   "website": "https://www.ohiosos.gov",
+   "summary": "Takes the filings that form corporations, LLCs and other business entities, online at OhioBusinessCentral.gov.",
+   "sources": [
+    {
+     "url": "https://www.ohiosos.gov/assets/business-start-a-corporation.pdf",
+     "title": "Ohio SOS: Starting a corporation (SOS 0202, 12/2023)"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -51,6 +107,120 @@
      "title": "Ohio BMV: Driver License & ID Cards"
     }
    ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-oh-puco",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates electric, natural gas, telephone, water and sewer utility services.",
+   "how": "Phone: 1-800-686-7826.",
+   "url": "https://puco.ohio.gov",
+   "sources": [
+    {
+     "url": "https://dam.assets.ohio.gov/image/upload/puco.ohio.gov/empliibrary/files/reports/Annual_Report_FY2025.pdf",
+     "title": "PUCO: Annual Report FY2025"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-oh-tax",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects Ohio individual income tax. For 2025: 0% up to $26,050 of taxable nonbusiness income, 2.75% up to $100,000, and 3.125% above.",
+   "url": "https://dam.assets.ohio.gov/image/upload/v1767095693/tax.ohio.gov/forms/ohio_individual/individual/2025/it1040-booklet.pdf",
+   "sources": [
+    {
+     "url": "https://dam.assets.ohio.gov/image/upload/v1767095693/tax.ohio.gov/forms/ohio_individual/individual/2025/it1040-booklet.pdf",
+     "title": "Ohio Department of Taxation: 2025 IT 1040 instructions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-oh-tax",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax. The state rate is 5.75%; counties and transit authorities add their own.",
+   "url": "https://tax.ohio.gov",
+   "sources": [
+    {
+     "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/tax_analysis/tax_data_series/sales_and_use/Sales%20Tax%20Maps/July%202023%20sales%20tax%20rates%20map.pdf",
+     "title": "Ohio Department of Taxation: Sales tax rates map (July 2023)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-oh-sos",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "A corporation must file Articles of Incorporation with the Secretary of State before doing business in Ohio. LLCs and other entities also file here.",
+   "how": "File online at OhioBusinessCentral.gov.",
+   "url": "https://www.ohiosos.gov",
+   "fees": "Articles of Incorporation: from $99 (up to 990 authorized shares).",
+   "sources": [
+    {
+     "url": "https://www.ohiosos.gov/assets/business-start-a-corporation.pdf",
+     "title": "Ohio SOS: Starting a corporation (SOS 0202, 12/2023)"
+    },
+    {
+     "url": "https://ohio.gov/business/resources/sos-guides",
+     "title": "Ohio.gov: Secretary of State guides"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-oh-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Registers vehicles through Deputy Registrar licence agencies. Titles come first, from a county Clerk of Courts title office.",
+   "how": "New residents must transfer their title and registration within 30 days of establishing residency.",
+   "url": "https://bmv.ohio.gov/new-to-ohio.aspx",
+   "sources": [
+    {
+     "url": "https://bmv.ohio.gov/new-to-ohio.aspx",
+     "title": "Ohio BMV: New to Ohio"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-oh-tax",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 5.75,
+   "unit": "percent",
+   "applies_to": "Retail sales; county and transit authority rates are added",
+   "period": "July 2023 rate map",
+   "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/tax_analysis/tax_data_series/sales_and_use/Sales%20Tax%20Maps/July%202023%20sales%20tax%20rates%20map.pdf",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-oh-tax",
+   "topic": "income_tax",
+   "name": "Individual income tax, top bracket",
+   "value": 3.125,
+   "unit": "percent",
+   "applies_to": "Taxable nonbusiness income over $100,000 (2.75% from $26,050; 0% below)",
+   "period": "Tax year 2025",
+   "url": "https://dam.assets.ohio.gov/image/upload/v1767095693/tax.ohio.gov/forms/ohio_individual/individual/2025/it1040-booklet.pdf",
    "checked": "2026-12-03"
   }
  ]

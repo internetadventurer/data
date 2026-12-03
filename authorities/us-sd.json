@@ -25,6 +25,68 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-sd-puc",
+   "name": "South Dakota Public Utilities Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-sd",
+   "website": "https://puc.sd.gov",
+   "summary": "Regulates investor-owned electric, natural gas and telephone utilities, with a more limited role for telecom companies and for co-op and city utilities. Also licenses and inspects grain warehouses and grain buyers.",
+   "contact": {
+    "phone": "+1 605 773 3201",
+    "address": "Capitol Building, 1st floor, 500 E. Capitol Ave., Pierre, SD 57501-5070"
+   },
+   "sources": [
+    {
+     "url": "https://puc.sd.gov/whatispuc/default.aspx",
+     "title": "SD PUC: What is the PUC?"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-sd-dor",
+   "name": "South Dakota Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-sd",
+   "website": "https://dor.sd.gov",
+   "summary": "Administers sales and use tax and other state taxes. Its Motor Vehicle Division keeps vehicle records; county treasurers title and register vehicles.",
+   "contact": {
+    "address": "445 E Capitol Avenue, Pierre, SD 57501"
+   },
+   "sources": [
+    {
+     "url": "https://dor.sd.gov/individuals/taxes/",
+     "title": "SD DOR: Taxes for individuals"
+    },
+    {
+     "url": "https://dor.sd.gov/individuals/motor-vehicle",
+     "title": "SD DOR: Motor vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-sd-sos",
+   "name": "South Dakota Secretary of State",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-sd",
+   "website": "https://sdsos.gov",
+   "summary": "Its Business Services forms new businesses, takes Articles electronically, and registers Doing Business As (DBA) names.",
+   "contact": {
+    "phone": "+1 605 773 3537"
+   },
+   "sources": [
+    {
+     "url": "https://sosenterprise.sd.gov/BusinessServices",
+     "title": "SD SOS: Business Services portal"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +106,120 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-sd-puc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates investor-owned electric and natural gas utilities. Its role with co-op and city utilities is limited.",
+   "how": "Phone: (605) 773-3201.",
+   "url": "https://puc.sd.gov",
+   "sources": [
+    {
+     "url": "https://puc.sd.gov/whatispuc/default.aspx",
+     "title": "SD PUC: What is the PUC?"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sd-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "South Dakota does not impose a state income tax.",
+   "url": "https://dor.sd.gov/individuals/taxes/",
+   "sources": [
+    {
+     "url": "https://dor.sd.gov/individuals/taxes/",
+     "title": "SD DOR: Taxes for individuals"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sd-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax. The state rate is 4.2%; cities add municipal sales and gross receipts taxes.",
+   "url": "https://dor.sd.gov/businesses/taxes/sales-use-tax/",
+   "sources": [
+    {
+     "url": "https://dor.sd.gov/businesses/taxes/sales-use-tax/",
+     "title": "SD DOR: Sales and use tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sd-dor",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Titling and registration go through your county treasurer's office. The DOR Motor Vehicle Division keeps the records and runs online renewal.",
+   "how": "New residents have 90 days from arrival to title and license their vehicle. Motor Vehicle Division: (605) 773-3541.",
+   "url": "https://dor.sd.gov/individuals/motor-vehicle",
+   "sources": [
+    {
+     "url": "https://dor.sd.gov/individuals/motor-vehicle",
+     "title": "SD DOR: Motor vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sd-sos",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Forms new businesses; Articles can be filed electronically.",
+   "how": "Use Start a New Business on the SOS Business Services portal.",
+   "url": "https://sosenterprise.sd.gov/BusinessServices",
+   "sources": [
+    {
+     "url": "https://sosenterprise.sd.gov/BusinessServices",
+     "title": "SD SOS: Business Services portal"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sd-sos",
+   "topic": "trade_name",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers, renews, amends and cancels Doing Business As (DBA) names.",
+   "url": "https://sosenterprise.sd.gov/BusinessServices",
+   "sources": [
+    {
+     "url": "https://sosenterprise.sd.gov/BusinessServices",
+     "title": "SD SOS: Business Services portal"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-sd-dor",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 4.2,
+   "unit": "percent",
+   "applies_to": "Retail sales; municipal taxes are added",
+   "period": "2026",
+   "url": "https://dor.sd.gov/businesses/taxes/sales-use-tax/",
+   "checked": "2026-12-03"
   }
  ]
 }
