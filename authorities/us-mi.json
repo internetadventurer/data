@@ -25,6 +25,79 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-mi-mpsc",
+   "name": "Michigan Public Service Commission",
+   "local_name": "MPSC",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-mi",
+   "website": "https://www.michigan.gov/mpsc",
+   "summary": "Regulates electric and steam utilities: 8 investor-owned electric utilities, 9 rural electric co-ops and 1 steam utility. City-owned utilities are mostly outside its authority.",
+   "sources": [
+    {
+     "url": "https://www.michigan.gov/mpsc/regulatory/electricity",
+     "title": "MPSC: Electricity"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mi-treasury",
+   "name": "Michigan Department of Treasury",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-mi",
+   "website": "https://www.michigan.gov/treasury",
+   "summary": "Collects individual income tax and sales and use tax.",
+   "sources": [
+    {
+     "url": "https://www.michigan.gov/treasury/news/2026/04/15/state-individual-income-tax-rate-for-2026-tax-year-determined",
+     "title": "Michigan Treasury: State individual income tax rate for 2026 tax year determined"
+    },
+    {
+     "url": "https://www.michigan.gov/en/taxes/business-taxes/sales-use-tax",
+     "title": "Michigan Treasury: Sales and use taxes"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mi-lara-corporations",
+   "name": "Michigan Department of Licensing and Regulatory Affairs, Corporations Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-mi",
+   "website": "https://www.michigan.gov/lara/bureau-list/cscl/corps",
+   "summary": "Part of the Corporations, Securities and Commercial Licensing Bureau. Forms corporations, limited partnerships and limited liability companies, keeps their filed records public, and runs trademark and service mark registration.",
+   "sources": [
+    {
+     "url": "https://michigan.gov/lara/bureau-list/cscl/corps/about",
+     "title": "LARA: About the Corporations Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mi-ag",
+   "name": "Michigan Department of Attorney General, Consumer Protection",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-mi",
+   "website": "https://www.michigan.gov/ag/consumer-protection",
+   "summary": "Handles about 10,000 consumer complaints a year and issues consumer alerts on scams and data breaches.",
+   "contact": {
+    "phone": "+1 517 335 7599",
+    "address": "Consumer Protection, P.O. Box 30213, Lansing, MI 48909"
+   },
+   "sources": [
+    {
+     "url": "https://www.michigan.gov/ag/consumer-protection",
+     "title": "Michigan Attorney General: Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +117,130 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-mi-mpsc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates electric and steam utilities, including 8 investor-owned electric utilities and 9 rural electric co-ops. City-owned utilities are not subject to MPSC regulation, but must file a renewable energy plan.",
+   "url": "https://www.michigan.gov/mpsc/regulatory/electricity",
+   "sources": [
+    {
+     "url": "https://www.michigan.gov/mpsc/regulatory/electricity",
+     "title": "MPSC: Electricity"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mi-treasury",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects individual income tax at a flat 4.25% for the 2026 tax year.",
+   "url": "https://www.michigan.gov/treasury/news/2026/04/15/state-individual-income-tax-rate-for-2026-tax-year-determined",
+   "sources": [
+    {
+     "url": "https://www.michigan.gov/treasury/news/2026/04/15/state-individual-income-tax-rate-for-2026-tax-year-determined",
+     "title": "Michigan Treasury: State individual income tax rate for 2026 tax year determined"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mi-treasury",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects 6% sales tax on taxable retail sales and 6% use tax. Residential electricity, gas and home heating fuels are taxed at 4%. Cities and other local units may not charge sales tax.",
+   "url": "https://www.michigan.gov/en/taxes/business-taxes/sales-use-tax",
+   "sources": [
+    {
+     "url": "https://www.michigan.gov/en/taxes/business-taxes/sales-use-tax",
+     "title": "Michigan Treasury: Sales and use taxes"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mi-lara-corporations",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Forms corporations, limited partnerships and limited liability companies, and makes their filed documents public.",
+   "url": "https://www.michigan.gov/lara/bureau-list/cscl/corps",
+   "sources": [
+    {
+     "url": "https://michigan.gov/lara/bureau-list/cscl/corps/about",
+     "title": "LARA: About the Corporations Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mi-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Titles and registers vehicles. New residents must title and register their vehicles immediately.",
+   "how": "Apply at any Secretary of State office.",
+   "url": "https://www.michigan.gov/sos/faqs/vehicles/titles",
+   "sources": [
+    {
+     "url": "https://www.michigan.gov/sos/faqs/vehicles/titles",
+     "title": "Michigan Department of State: Titles"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mi-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Handles consumer complaints by informal mediation. If that fails, it cannot act as your private lawyer; small claims court or a private lawyer may be needed.",
+   "how": "File online or by mail to P.O. Box 30213, Lansing, MI 48909. Phone 517-335-7599, toll free 877-765-8388.",
+   "url": "https://www.michigan.gov/ag/consumer-protection",
+   "sources": [
+    {
+     "url": "https://www.michigan.gov/ag/consumer-protection",
+     "title": "Michigan Attorney General: Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-mi-treasury",
+   "topic": "income_tax",
+   "name": "Individual income tax",
+   "value": 4.25,
+   "unit": "percent",
+   "applies_to": "Taxable income (flat rate)",
+   "period": "2026 tax year",
+   "url": "https://www.michigan.gov/treasury/news/2026/04/15/state-individual-income-tax-rate-for-2026-tax-year-determined",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mi-treasury",
+   "topic": "sales_tax",
+   "name": "Sales tax",
+   "value": 6,
+   "unit": "percent",
+   "applies_to": "Taxable retail sales; no local sales tax",
+   "url": "https://www.michigan.gov/en/taxes/business-taxes/sales-use-tax",
+   "notes": "Residential electricity, gas and home heating fuels: 4%. Use tax: 6%.",
+   "checked": "2026-12-03"
   }
  ]
 }

@@ -25,6 +25,74 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-ne-nprb",
+   "name": "Nebraska Power Review Board",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ne",
+   "website": "https://powerreview.nebraska.gov/",
+   "summary": "Regulates Nebraska's publicly owned electric utilities: public power districts, cooperatives and municipalities. Nebraska is the only state served entirely by consumer-owned power. Approves service area agreements, new generation and transmission lines over 700 volts.",
+   "contact": {
+    "phone": "+1 402 471 2301",
+    "address": "301 Centennial Mall South, P.O. Box 94713, Lincoln, NE 68509-4713"
+   },
+   "sources": [
+    {
+     "url": "https://powerreview.nebraska.gov/about-nprb",
+     "title": "Nebraska Power Review Board: About the NPRB"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ne-dor",
+   "name": "Nebraska Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-ne",
+   "website": "https://revenue.nebraska.gov/",
+   "summary": "Collects individual income tax and state and local sales and use tax.",
+   "sources": [
+    {
+     "url": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+     "title": "Nebraska DOR: Sales and use tax"
+    },
+    {
+     "url": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2025/2025_Tax_Calculation_Schedule.pdf",
+     "title": "Nebraska DOR: 2025 tax calculation schedule"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ne-sos-corporations",
+   "name": "Nebraska Secretary of State, Corporate Department",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-ne",
+   "website": "https://sos.nebraska.gov/business-services/new-business-information",
+   "summary": "Files articles of incorporation for corporations and certificates of organization for LLCs, online or in person.",
+   "contact": {
+    "phone": "+1 402 471 4079",
+    "email": "sos.corp@nebraska.gov",
+    "address": "1201 N Street, Suite 120, Lincoln, NE 68508 (mail: P.O. Box 94608, Lincoln, NE 68509-4608)"
+   },
+   "digital": [
+    {
+     "name": "Online business filing",
+     "kind": "portal",
+     "url": "https://www.nebraska.gov/apps-sos-edocs/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://sos.nebraska.gov/business-services/new-business-information",
+     "title": "Nebraska SOS: New business information"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +112,127 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-ne-nprb",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates the publicly owned electric utilities that serve all of Nebraska. Can hold hearings on disputes between a utility and its customers in limited cases.",
+   "url": "https://powerreview.nebraska.gov/about-nprb",
+   "sources": [
+    {
+     "url": "https://powerreview.nebraska.gov/about-nprb",
+     "title": "Nebraska Power Review Board: About the NPRB"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ne-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects individual income tax. For 2025 the rates run from 2.46% to 5.20% across four brackets.",
+   "url": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2025/2025_Tax_Calculation_Schedule.pdf",
+   "sources": [
+    {
+     "url": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2025/2025_Tax_Calculation_Schedule.pdf",
+     "title": "Nebraska DOR: 2025 tax calculation schedule"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ne-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Collects sales and use tax. The state rate is 5.5%. Many cities and villages add a local rate, which the department also lists.",
+   "url": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+   "sources": [
+    {
+     "url": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+     "title": "Nebraska DOR: Sales and use tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ne-sos-corporations",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "A corporation is formed by filing articles of incorporation; an LLC by filing a certificate of organization.",
+   "how": "File online or in person at the Secretary of State's office.",
+   "url": "https://sos.nebraska.gov/business-services/new-business-information",
+   "sources": [
+    {
+     "url": "https://sos.nebraska.gov/business-services/new-business-information",
+     "title": "Nebraska SOS: New business information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ne-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees vehicle titles and registration; county motor vehicle offices do the work. New residents have 30 days to get a Nebraska title and registration.",
+   "how": "Go to the county motor vehicle office where you will live. Get a sheriff's inspection first ($10), then bring your title, the title application, proof of insurance and your last registration.",
+   "url": "https://dmv.nebraska.gov/node/526",
+   "sources": [
+    {
+     "url": "https://dmv.nebraska.gov/node/526",
+     "title": "Nebraska DMV: New to Nebraska"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-ne-dor",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 5.5,
+   "unit": "percent",
+   "applies_to": "Retail sales; many cities and villages add a local rate",
+   "url": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ne-dor",
+   "topic": "income_tax",
+   "name": "Individual income tax, lowest bracket",
+   "value": 2.46,
+   "unit": "percent",
+   "applies_to": "Nebraska taxable income up to $4,030 (single) or $8,040 (married filing jointly)",
+   "period": "2025",
+   "url": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2025/2025_Tax_Calculation_Schedule.pdf",
+   "notes": "2025, single: up to $4,030 2.46%; $4,030-$24,120 3.51%; $24,120-$38,870 5.01%; over $38,870 5.20%. Married filing jointly: up to $8,040 2.46%; $8,040-$48,250 3.51%; $48,250-$77,730 5.01%; over $77,730 5.20%. Head of household: up to $7,510; $7,510-$38,590; $38,590-$57,630; over $57,630.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ne-dor",
+   "topic": "income_tax",
+   "name": "Individual income tax, top bracket",
+   "value": 5.2,
+   "unit": "percent",
+   "applies_to": "Nebraska taxable income over $38,870 (single) or $77,730 (married filing jointly)",
+   "period": "2025",
+   "url": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2025/2025_Tax_Calculation_Schedule.pdf",
+   "notes": "2025, single: up to $4,030 2.46%; $4,030-$24,120 3.51%; $24,120-$38,870 5.01%; over $38,870 5.20%. Married filing jointly: up to $8,040 2.46%; $8,040-$48,250 3.51%; $48,250-$77,730 5.01%; over $77,730 5.20%. Head of household: up to $7,510; $7,510-$38,590; $38,590-$57,630; over $57,630.",
+   "checked": "2026-12-03"
   }
  ]
 }

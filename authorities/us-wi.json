@@ -25,6 +25,73 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-wi-psc",
+   "name": "Public Service Commission of Wisconsin",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-wi",
+   "website": "https://psc.wi.gov/",
+   "summary": "Regulates Wisconsin public utilities, including those owned by cities: electric, natural gas, water and certain parts of local telephone service.",
+   "contact": {
+    "address": "North Tower, 6th Floor, Hill Farms State Office Building, 4822 Madison Yards Way, Madison, WI 53705"
+   },
+   "sources": [
+    {
+     "url": "https://psc.wi.gov/Pages/AboutPSC/Regulation.aspx",
+     "title": "PSC of Wisconsin: Regulation"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wi-dor",
+   "name": "Wisconsin Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-wi",
+   "website": "https://www.revenue.wi.gov/",
+   "summary": "Collects individual income tax and state and county sales and use tax.",
+   "sources": [
+    {
+     "url": "https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx",
+     "title": "Wisconsin DOR: What are the individual income tax rates?"
+    },
+    {
+     "url": "https://revenue.wi.gov/Pages/FAQS/pcs-county.aspx",
+     "title": "Wisconsin DOR: What is county sales and use tax?"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wi-dfi-corporations",
+   "name": "Wisconsin Department of Financial Institutions, Division of Corporate and Consumer Services",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-wi",
+   "website": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/FileOnline.aspx",
+   "summary": "Files articles of incorporation for business, close and nonstock corporations and articles of organization for LLCs. Most online filings are accepted on receipt.",
+   "contact": {
+    "phone": "+1 608 261 7577",
+    "email": "DFICorporations@dfi.wisconsin.gov",
+    "address": "4822 Madison Yards Way, North Tower, Madison, WI 53705 (mail: PO Box 93348, Milwaukee, WI 53293-0348)"
+   },
+   "digital": [
+    {
+     "name": "Online formation (CorpFormation)",
+     "kind": "portal",
+     "url": "https://dfi.wi.gov/apps/CorpFormation"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/FileOnline.aspx",
+     "title": "Wisconsin DFI: Business entity file online"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +111,128 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-wi-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates electric utilities, including those owned by cities.",
+   "url": "https://psc.wi.gov/Pages/AboutPSC/Regulation.aspx",
+   "sources": [
+    {
+     "url": "https://psc.wi.gov/Pages/AboutPSC/Regulation.aspx",
+     "title": "PSC of Wisconsin: Regulation"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wi-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects individual income tax. For 2026 the rates run from 3.50% to 7.65% across four brackets.",
+   "url": "https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx",
+   "sources": [
+    {
+     "url": "https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx",
+     "title": "Wisconsin DOR: What are the individual income tax rates?"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wi-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Collects the 5% state sales and use tax. Counties that levy a county tax add 0.5%, or 0.9% in Milwaukee County. The city of Milwaukee adds another 2%.",
+   "url": "https://revenue.wi.gov/Pages/FAQS/pcs-county.aspx",
+   "sources": [
+    {
+     "url": "https://revenue.wi.gov/Pages/FAQS/pcs-county.aspx",
+     "title": "Wisconsin DOR: What is county sales and use tax?"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wi-dfi-corporations",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Forms corporations and LLCs. In most cases an online filing is accepted on receipt and you get notice at once.",
+   "how": "File online at dfi.wi.gov/apps/CorpFormation, or use the paper forms.",
+   "url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/FileOnline.aspx",
+   "sources": [
+    {
+     "url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/FileOnline.aspx",
+     "title": "Wisconsin DFI: Business entity file online"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wi-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Titles and registers vehicles. New residents must apply for a Wisconsin title and plates; out-of-state plates can't be used until they expire. Some counties require an emissions test within 45 days of first registering.",
+   "how": "Apply online (eMV Public), by mail with form MV1, or at a DMV service center or agent with your original title.",
+   "url": "https://wisconsindot.gov/pages/dmv/vehicles/title-plates/new-res-default.aspx",
+   "sources": [
+    {
+     "url": "https://wisconsindot.gov/pages/dmv/vehicles/title-plates/new-res-default.aspx",
+     "title": "WisDOT: New residents"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-wi-dor",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 5,
+   "unit": "percent",
+   "applies_to": "Retail sales; county tax of 0.5% or 0.9% and other local taxes may be added",
+   "url": "https://revenue.wi.gov/Pages/FAQS/pcs-county.aspx",
+   "notes": "Milwaukee County 0.9% from 1 January 2024; city of Milwaukee 2% from 1 January 2024.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wi-dor",
+   "topic": "income_tax",
+   "name": "Individual income tax, lowest bracket",
+   "value": 3.5,
+   "unit": "percent",
+   "applies_to": "Taxable income up to $15,110 (single, head of household) or $20,150 (married filing jointly)",
+   "period": "2026",
+   "url": "https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx",
+   "notes": "2026, single and head of household: up to $15,110 3.50%; $15,110-$51,950 4.4%; $51,950-$332,720 5.3%; over $332,720 7.65%. Married filing jointly: up to $20,150 3.50%; $20,150-$69,260 4.4%; $69,260-$443,630 5.3%; over $443,630 7.65%.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wi-dor",
+   "topic": "income_tax",
+   "name": "Individual income tax, top bracket",
+   "value": 7.65,
+   "unit": "percent",
+   "applies_to": "Taxable income over $332,720 (single, head of household) or $443,630 (married filing jointly)",
+   "period": "2026",
+   "url": "https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx",
+   "notes": "2026, single and head of household: up to $15,110 3.50%; $15,110-$51,950 4.4%; $51,950-$332,720 5.3%; over $332,720 7.65%. Married filing jointly: up to $20,150 3.50%; $20,150-$69,260 4.4%; $69,260-$443,630 5.3%; over $443,630 7.65%.",
+   "checked": "2026-12-03"
   }
  ]
 }

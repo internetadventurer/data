@@ -25,6 +25,87 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-mn-puc",
+   "name": "Minnesota Public Utilities Commission",
+   "local_name": "PUC",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-mn",
+   "website": "https://mn.gov/puc/",
+   "summary": "Regulates electricity, natural gas and telephone service. Sets rates and terms of service for eight major investor-owned electric and natural gas utilities.",
+   "contact": {
+    "phone": "+1 651 296 0406"
+   },
+   "sources": [
+    {
+     "url": "https://mn.gov/puc/about-us/what-we-regulate",
+     "title": "Minnesota PUC: What the MN PUC regulates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mn-revenue",
+   "name": "Minnesota Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-mn",
+   "website": "https://www.revenue.state.mn.us/",
+   "summary": "Collects individual income tax and sales and use tax.",
+   "sources": [
+    {
+     "url": "https://www.revenue.state.mn.us/press-release/2025-12-16/minnesota-income-tax-brackets-standard-deduction-and-dependent-exemption",
+     "title": "Minnesota Department of Revenue: Income tax brackets, standard deduction and dependent exemption amounts for tax year 2026"
+    },
+    {
+     "url": "https://www.revenue.state.mn.us/guide/taxes-and-rates",
+     "title": "Minnesota Department of Revenue: Taxes and rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mn-sos-business",
+   "name": "Minnesota Secretary of State, Business Services",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-mn",
+   "website": "https://sos.mn.gov/register",
+   "summary": "Registers almost all businesses in Minnesota, including corporations, LLCs and sole proprietorships.",
+   "contact": {
+    "phone": "+1 651 296 2803",
+    "email": "business.services@state.mn.us",
+    "address": "First National Bank Building, 332 Minnesota Street, Suite N201, Saint Paul, MN 55101",
+    "hours": "Phone 9 a.m. to 4 p.m.; in-person visits by appointment"
+   },
+   "sources": [
+    {
+     "url": "https://sos.mn.gov/register",
+     "title": "Minnesota Secretary of State: How to register your business"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mn-ag",
+   "name": "Minnesota Attorney General's Office",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-mn",
+   "website": "https://www.ag.state.mn.us/",
+   "summary": "Takes consumer complaints and mediates them informally. It may sue companies that show a pattern of illegal behavior.",
+   "contact": {
+    "phone": "+1 651 296 3353"
+   },
+   "sources": [
+    {
+     "url": "https://www.ag.state.mn.us/office/complaint.asp",
+     "title": "Minnesota Attorney General: File a complaint"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +125,177 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-mn-puc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Sets the rates and terms of service for the major investor-owned electric utilities: Xcel Energy, Minnesota Power, Otter Tail Power and Dakota Electric Association. Also some city or co-op utilities whose members chose rate regulation.",
+   "how": "Consumer Affairs Office: 651-296-0406 or 800-657-3782.",
+   "url": "https://mn.gov/puc/about-us/what-we-regulate",
+   "sources": [
+    {
+     "url": "https://mn.gov/puc/about-us/what-we-regulate",
+     "title": "Minnesota PUC: What the MN PUC regulates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mn-puc",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Sets the rates and terms of service for the major investor-owned natural gas utilities.",
+   "url": "https://mn.gov/puc/about-us/what-we-regulate",
+   "sources": [
+    {
+     "url": "https://mn.gov/puc/about-us/what-we-regulate",
+     "title": "Minnesota PUC: What the MN PUC regulates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mn-puc",
+   "topic": "telecom",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees service quality and reliability of local landline phone providers. It usually does not set their rates and does not regulate cell phones.",
+   "url": "https://mn.gov/puc/about-us/what-we-regulate",
+   "sources": [
+    {
+     "url": "https://mn.gov/puc/about-us/what-we-regulate",
+     "title": "Minnesota PUC: What the MN PUC regulates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mn-revenue",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects individual income tax in four brackets, from 5.35% to 9.85% for tax year 2026.",
+   "url": "https://www.revenue.state.mn.us/press-release/2025-12-16/minnesota-income-tax-brackets-standard-deduction-and-dependent-exemption",
+   "sources": [
+    {
+     "url": "https://www.revenue.state.mn.us/press-release/2025-12-16/minnesota-income-tax-brackets-standard-deduction-and-dependent-exemption",
+     "title": "Minnesota Department of Revenue: Income tax brackets, standard deduction and dependent exemption amounts for tax year 2026"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mn-revenue",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects sales and use tax at the state general rate of 6.875%. Some cities and counties add local sales and use taxes, based on where the customer receives the product.",
+   "url": "https://www.revenue.state.mn.us/guide/taxes-and-rates",
+   "sources": [
+    {
+     "url": "https://www.revenue.state.mn.us/guide/taxes-and-rates",
+     "title": "Minnesota Department of Revenue: Taxes and rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mn-sos-business",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Almost all businesses in Minnesota must register with the Secretary of State.",
+   "how": "Choose a structure and file through Business Filings Online. The office emails a link to the filing once it is processed.",
+   "url": "https://sos.mn.gov/register",
+   "sources": [
+    {
+     "url": "https://sos.mn.gov/register",
+     "title": "Minnesota Secretary of State: How to register your business"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mn-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Driver and Vehicle Services registers vehicles. New residents have 60 days to register a passenger vehicle, motorcycle or utility or house trailer. Registration is due at once if the old registration has expired, or for a commercial truck or trailer.",
+   "how": "Register at a deputy registrar office, or mail the application and fees to Driver and Vehicle Services. Bring the current title, ID, odometer reading, insurance details and any lienholder names.",
+   "url": "https://dps.mn.gov/divisions/dvs/vehicle/vehicle-registration/vehicle-registration-new-mn-resident",
+   "sources": [
+    {
+     "url": "https://dps.mn.gov/divisions/dvs/vehicle/vehicle-registration/vehicle-registration-new-mn-resident",
+     "title": "Minnesota DPS: Vehicle registration for new Minnesota resident"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mn-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Evaluates consumer complaints and usually sends them to the business for a response. It cannot sue for individuals, but may sue companies that show a pattern of illegal behavior.",
+   "how": "File online. Phone (651) 296-3353 in the Twin Cities or (800) 657-3787 outside, Monday to Friday.",
+   "url": "https://www.ag.state.mn.us/office/complaint.asp",
+   "sources": [
+    {
+     "url": "https://www.ag.state.mn.us/office/complaint.asp",
+     "title": "Minnesota Attorney General: File a complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-mn-revenue",
+   "topic": "income_tax",
+   "name": "Individual income tax, lowest bracket",
+   "value": 5.35,
+   "unit": "percent",
+   "applies_to": "Taxable income up to $33,310 (single), $48,700 (married filing jointly) or $41,010 (head of household)",
+   "period": "Tax year 2026",
+   "url": "https://www.revenue.state.mn.us/press-release/2025-12-16/minnesota-income-tax-brackets-standard-deduction-and-dependent-exemption",
+   "notes": "Four brackets for 2026. Single: 5.35% up to $33,310; 6.80% $33,311 to $109,430; 7.85% $109,431 to $203,150; 9.85% $203,151 and over. Married filing jointly: 5.35% up to $48,700; 6.80% $48,701 to $193,480; 7.85% $193,481 to $337,930; 9.85% $337,931 and over. Head of household: 5.35% up to $41,010; 6.80% $41,011 to $164,800; 7.85% $164,801 to $270,060; 9.85% $270,061 and over.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mn-revenue",
+   "topic": "income_tax",
+   "name": "Individual income tax, top bracket",
+   "value": 9.85,
+   "unit": "percent",
+   "applies_to": "Taxable income from $203,151 (single), $337,931 (married filing jointly) or $270,061 (head of household)",
+   "period": "Tax year 2026",
+   "url": "https://www.revenue.state.mn.us/press-release/2025-12-16/minnesota-income-tax-brackets-standard-deduction-and-dependent-exemption",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mn-revenue",
+   "topic": "sales_tax",
+   "name": "State general sales and use tax",
+   "value": 6.875,
+   "unit": "percent",
+   "applies_to": "Taxable sales; local taxes are added",
+   "url": "https://www.revenue.state.mn.us/guide/taxes-and-rates",
+   "checked": "2026-12-03"
   }
  ]
 }

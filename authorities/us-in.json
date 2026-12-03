@@ -25,6 +25,93 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-in-iurc",
+   "name": "Indiana Utility Regulatory Commission",
+   "local_name": "IURC",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-in",
+   "website": "https://www.in.gov/iurc/",
+   "summary": "Regulates electric, natural gas, steam, water and wastewater utilities.",
+   "digital": [
+    {
+     "name": "Consumer complaint portal",
+     "kind": "portal",
+     "url": "https://iurc.portal.in.gov/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.in.gov/iurc/about-us/about-the-iurc",
+     "title": "IURC: About the IURC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-in-dor",
+   "name": "Indiana Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-in",
+   "website": "https://www.in.gov/dor/",
+   "summary": "Collects individual and corporate income tax and sales tax.",
+   "sources": [
+    {
+     "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/",
+     "title": "Indiana Department of Revenue: Rates, fees and penalties"
+    },
+    {
+     "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/corporate-sales-tax-history/",
+     "title": "Indiana Department of Revenue: Corporate and sales tax history"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-in-sos-business",
+   "name": "Indiana Secretary of State, Business Services Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-in",
+   "website": "https://inbiz.in.gov/",
+   "summary": "Runs INBiz, the state's one-stop site for registering and managing a business.",
+   "contact": {
+    "phone": "+1 317 234 9768",
+    "hours": "8 a.m. to 4:30 p.m., Monday to Friday"
+   },
+   "digital": [
+    {
+     "name": "INBiz",
+     "kind": "portal",
+     "url": "https://inbiz.in.gov/start-business"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://inbiz.in.gov/about",
+     "title": "INBiz: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-in-ag",
+   "name": "Indiana Attorney General, Consumer Protection Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-in",
+   "website": "https://www.in.gov/attorneygeneral/consumer-protection-division/",
+   "summary": "Mediates and investigates consumer complaints against businesses, and takes legal action for the state under Indiana's Deceptive Consumer Sales Act.",
+   "sources": [
+    {
+     "url": "https://www.in.gov/attorneygeneral/consumer-protection-division/",
+     "title": "Indiana Attorney General: Consumer Protection Division"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +131,192 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-in-iurc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates electric utilities.",
+   "how": "File a complaint through the online consumer portal.",
+   "url": "https://www.in.gov/iurc/about-us/about-the-iurc",
+   "sources": [
+    {
+     "url": "https://www.in.gov/iurc/about-us/about-the-iurc",
+     "title": "IURC: About the IURC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-in-iurc",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates natural gas utilities.",
+   "url": "https://www.in.gov/iurc/about-us/about-the-iurc",
+   "sources": [
+    {
+     "url": "https://www.in.gov/iurc/about-us/about-the-iurc",
+     "title": "IURC: About the IURC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-in-iurc",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates water and wastewater utilities.",
+   "url": "https://www.in.gov/iurc/about-us/about-the-iurc",
+   "sources": [
+    {
+     "url": "https://www.in.gov/iurc/about-us/about-the-iurc",
+     "title": "IURC: About the IURC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-in-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects individual adjusted gross income tax: 2.95% for 2026, falling to 2.90% in 2027.",
+   "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/",
+   "sources": [
+    {
+     "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/",
+     "title": "Indiana Department of Revenue: Rates, fees and penalties"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-in-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects state sales tax at 7%, the rate since 1 April 2008.",
+   "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/corporate-sales-tax-history/",
+   "sources": [
+    {
+     "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/corporate-sales-tax-history/",
+     "title": "Indiana Department of Revenue: Corporate and sales tax history"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-in-dor",
+   "topic": "corporate_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects corporate adjusted gross income tax at 4.90%, the rate since 1 July 2021.",
+   "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/corporate-sales-tax-history/",
+   "sources": [
+    {
+     "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/corporate-sales-tax-history/",
+     "title": "Indiana Department of Revenue: Corporate and sales tax history"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-in-sos-business",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Registers new businesses and takes their required filings through INBiz.",
+   "url": "https://inbiz.in.gov/start-business",
+   "sources": [
+    {
+     "url": "https://inbiz.in.gov/about",
+     "title": "INBiz: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-in-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Registers vehicles. New residents must register all their vehicles within 60 days. A newly bought vehicle must be registered within 45 days. The vehicle must be titled first.",
+   "how": "Register online at myBMV.com (in some cases), at a BMV Connect kiosk or at a BMV branch. Lake and Porter county residents need an emissions test.",
+   "url": "https://www.in.gov/bmv/registration-plates/vehicle-registrations",
+   "sources": [
+    {
+     "url": "https://www.in.gov/bmv/registration-plates/vehicle-registrations",
+     "title": "Indiana BMV: Vehicle registrations"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-in-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Mediates and investigates consumer complaints against businesses and takes legal action under the Deceptive Consumer Sales Act. It cannot act as a private lawyer or give legal advice.",
+   "how": "File online with the consumer complaint form. Separate forms cover do-not-call complaints and identity theft.",
+   "url": "https://www.in.gov/attorneygeneral/consumer-protection-division/",
+   "sources": [
+    {
+     "url": "https://www.in.gov/attorneygeneral/consumer-protection-division/",
+     "title": "Indiana Attorney General: Consumer Protection Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-in-dor",
+   "topic": "income_tax",
+   "name": "Individual adjusted gross income tax",
+   "value": 2.95,
+   "unit": "percent",
+   "applies_to": "Adjusted gross income (flat rate)",
+   "period": "2026",
+   "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/",
+   "notes": "The rate falls to 2.90% in 2027.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-in-dor",
+   "topic": "sales_tax",
+   "name": "State sales tax",
+   "value": 7,
+   "unit": "percent",
+   "applies_to": "Retail sales",
+   "period": "Since 1 April 2008",
+   "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/corporate-sales-tax-history/",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-in-dor",
+   "topic": "corporate_tax",
+   "name": "Corporate adjusted gross income tax",
+   "value": 4.9,
+   "unit": "percent",
+   "period": "Since 1 July 2021",
+   "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/corporate-sales-tax-history/",
+   "checked": "2026-12-03"
   }
  ]
 }

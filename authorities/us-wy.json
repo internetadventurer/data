@@ -25,6 +25,63 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-wy-psc",
+   "name": "Wyoming Public Service Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-wy",
+   "website": "https://psc.wyo.gov/",
+   "summary": "Regulates monopoly public utilities that serve Wyoming: investor-owned electric utilities, natural gas utilities, intrastate pipelines, small private water utilities and local exchange telephone companies. Has limited jurisdiction over rural electric co-ops. Does not cover broadband, cable or wireless.",
+   "contact": {
+    "email": "wyoming_psc@wyo.gov",
+    "contact_url": "https://psc.wyo.gov/about-us/contact-us"
+   },
+   "sources": [
+    {
+     "url": "https://psc.wyo.gov/about-us",
+     "title": "Wyoming PSC: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wy-dor",
+   "name": "Wyoming Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-wy",
+   "website": "https://revenue.wyo.gov/",
+   "summary": "Its Excise Tax Division administers state and local sales and use tax.",
+   "sources": [
+    {
+     "url": "https://revenue.wyo.gov/divisions/excise-tax",
+     "title": "Wyoming DOR: Excise (sales and use) tax division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wy-sos-business",
+   "name": "Wyoming Secretary of State, Business Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-wy",
+   "website": "https://sos.wyo.gov/",
+   "summary": "Forms companies. Domestic profit and nonprofit corporations, LLCs and limited partnerships can file online; other types and foreign qualifications file on paper.",
+   "contact": {
+    "phone": "+1 307 777 7311",
+    "email": "business@wyo.gov",
+    "address": "Herschler Building East, Suite 101, 122 W 25th Street, Cheyenne, WY 82002-0020"
+   },
+   "sources": [
+    {
+     "url": "https://sos.wyo.gov/Business/Docs/HowToCreateAWyomingCompany.pdf",
+     "title": "Wyoming SOS: How to create a Wyoming company"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +101,120 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-wy-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates the four investor-owned electric utilities in Wyoming. Has limited jurisdiction over 18 retail rural electric co-ops. Wholesale generation and transmission co-ops are regulated by FERC.",
+   "url": "https://psc.wyo.gov/about-us",
+   "sources": [
+    {
+     "url": "https://psc.wyo.gov/about-us",
+     "title": "Wyoming PSC: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wy-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "None: Wyoming has no personal or corporate income tax.",
+   "url": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf",
+   "sources": [
+    {
+     "url": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf",
+     "title": "Wyoming Legislative Service Office: Wyoming tax structure, rates and collections (June 2025)"
+    },
+    {
+     "url": "https://wyomingbusiness.org/?p=1222",
+     "title": "Wyoming Business Council: Business resources"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wy-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The statewide sales tax is 4%. Local and optional taxes can be added if voters approve them.",
+   "url": "https://revenue.wyo.gov/divisions/excise-tax",
+   "sources": [
+    {
+     "url": "https://revenue.wyo.gov/divisions/excise-tax",
+     "title": "Wyoming DOR: Excise (sales and use) tax division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wy-sos-business",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Forms corporations, LLCs and limited partnerships. A company filed online is active as soon as the filing is done.",
+   "how": "Domestic corporations, LLCs and LPs can file online with a Visa or MasterCard. Other entity types and foreign qualifications must file on paper.",
+   "url": "https://sos.wyo.gov/Business/Docs/HowToCreateAWyomingCompany.pdf",
+   "sources": [
+    {
+     "url": "https://sos.wyo.gov/Business/Docs/HowToCreateAWyomingCompany.pdf",
+     "title": "Wyoming SOS: How to create a Wyoming company"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wy-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Plates and registration come from the county treasurer, and titles and liens from the county clerk, in the county seat where you live. WYDOT Motor Vehicle Services handles title searches, state-assigned VINs and specialty plates.",
+   "how": "Questions about branded titles: WYDOT Motor Vehicle Services, 307-777-4709.",
+   "url": "https://dot.state.wy.us/home/titles_plates_registration.html",
+   "sources": [
+    {
+     "url": "https://dot.state.wy.us/home/titles_plates_registration.html",
+     "title": "WYDOT: License plates and vehicle registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-wy-dor",
+   "topic": "sales_tax",
+   "name": "State sales tax",
+   "value": 4,
+   "unit": "percent",
+   "applies_to": "Statewide; local option taxes may be added with voter approval",
+   "url": "https://revenue.wyo.gov/divisions/excise-tax",
+   "notes": "The Legislative Service Office lists local option rates of 0-3%.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wy-dor",
+   "topic": "income_tax",
+   "name": "Individual income tax",
+   "value": 0,
+   "unit": "percent",
+   "applies_to": "None: Wyoming has no individual income tax",
+   "period": "June 2025",
+   "url": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf",
+   "notes": "The Legislative Service Office table lists individual and corporate income tax at 0%, citing Wyoming Constitution Art. 15, Sec. 18.",
+   "checked": "2026-12-03"
   }
  ]
 }

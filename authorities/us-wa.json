@@ -25,6 +25,58 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-wa-utc",
+   "name": "Washington Utilities and Transportation Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-wa",
+   "website": "https://www.utc.wa.gov/",
+   "summary": "Regulates the rates and services of investor-owned electric, natural gas and water utilities, telecommunications companies, solid waste collectors, household-goods movers, passenger transportation companies, commercial ferries and pipeline companies.",
+   "sources": [
+    {
+     "url": "https://www.utc.wa.gov/aboutUs",
+     "title": "UTC: About the Commission"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wa-dor",
+   "name": "Washington State Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-wa",
+   "website": "https://dor.wa.gov/",
+   "summary": "Collects state and local retail sales tax and other business taxes. Washington has no corporate or personal income tax.",
+   "sources": [
+    {
+     "url": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "title": "Washington DOR: Retail sales tax"
+    },
+    {
+     "url": "https://dor.wa.gov/node/1092",
+     "title": "Washington DOR: Business tax structure in Washington State"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wa-sos-corporations",
+   "name": "Washington Secretary of State, Corporations and Charities Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-wa",
+   "website": "https://sos.wa.gov/node/12458",
+   "summary": "Takes formation filings for LLCs, profit corporations and nonprofit corporations, online through the Corporations and Charities Filing System (CCFS), by mail or in person.",
+   "sources": [
+    {
+     "url": "https://sos.wa.gov/node/12458",
+     "title": "Washington SOS: FAQ, how to start a Washington business"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +96,119 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-wa-utc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates the rates and services of investor-owned electric utilities.",
+   "how": "Complaints: https://www.utc.wa.gov/FileComplaint",
+   "url": "https://www.utc.wa.gov/aboutUs",
+   "sources": [
+    {
+     "url": "https://www.utc.wa.gov/aboutUs",
+     "title": "UTC: About the Commission"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wa-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "None: Washington has no personal income tax. It is one of seven states with no individual income tax.",
+   "url": "https://dor.wa.gov/about/statistics-reports/comparative-state-and-local-taxes",
+   "sources": [
+    {
+     "url": "https://dor.wa.gov/node/1092",
+     "title": "Washington DOR: Business tax structure in Washington State"
+    },
+    {
+     "url": "https://dor.wa.gov/about/statistics-reports/comparative-state-and-local-taxes",
+     "title": "Washington DOR: Comparative state and local taxes"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wa-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Collects retail sales tax. The state rate is 6.5%; a local rate that varies by city and county is added. Sellers use the rate where the buyer receives the goods or services.",
+   "url": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+   "sources": [
+    {
+     "url": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "title": "Washington DOR: Retail sales tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wa-sos-corporations",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Forms LLCs, profit corporations and nonprofit corporations. Online filings through CCFS are generally processed within 5 business days.",
+   "how": "File online in CCFS, by mail or in person (same-day service costs extra). Then apply for a business license with the Department of Revenue.",
+   "url": "https://sos.wa.gov/node/12458",
+   "sources": [
+    {
+     "url": "https://sos.wa.gov/node/12458",
+     "title": "Washington SOS: FAQ, how to start a Washington business"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wa-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Registers vehicles. New residents have 30 days after moving to get a Washington driver licence and register their vehicle.",
+   "how": "Get your Washington driver licence first. Then take your current title to a vehicle licensing office (separate from driver licensing offices), or call one to register by mail.",
+   "url": "https://dol.wa.gov/node/472",
+   "sources": [
+    {
+     "url": "https://dol.wa.gov/node/472",
+     "title": "Washington DOL: Moving to Washington, register your vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-wa-dor",
+   "topic": "sales_tax",
+   "name": "State retail sales tax",
+   "value": 6.5,
+   "unit": "percent",
+   "applies_to": "Retail sales; a local rate that varies by city and county is added",
+   "url": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wa-dor",
+   "topic": "income_tax",
+   "name": "Personal income tax",
+   "value": 0,
+   "unit": "percent",
+   "applies_to": "None: Washington has no personal income tax",
+   "url": "https://dor.wa.gov/node/1092",
+   "notes": "The page says Washington has no corporate or personal income tax.",
+   "checked": "2026-12-03"
   }
  ]
 }

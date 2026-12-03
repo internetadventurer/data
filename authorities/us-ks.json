@@ -25,6 +25,65 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-ks-kcc",
+   "name": "Kansas Corporation Commission",
+   "local_name": "KCC",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ks",
+   "website": "https://kcc.ks.gov/",
+   "summary": "Sets and regulates rates for public utilities, including electricity, natural gas and telecommunications. Also regulates oil and gas production and motor carriers.",
+   "sources": [
+    {
+     "url": "https://kcc.ks.gov/about-us/the-commissions-s-role",
+     "title": "Kansas Corporation Commission: The Commission's role"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ks-sos-business",
+   "name": "Kansas Secretary of State, Business Services Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-ks",
+   "website": "https://sos.ks.gov/businesses/register-a-business.html",
+   "summary": "Registers corporations, LLCs, LLPs, LPs and other business entities.",
+   "contact": {
+    "phone": "+1 785 296 4564",
+    "email": "kssos@ks.gov",
+    "address": "Docking State Office Building, 915 SW Harrison Street, Topeka, KS 66612",
+    "hours": "8 a.m. to 5 p.m."
+   },
+   "sources": [
+    {
+     "url": "https://sos.ks.gov/businesses/register-a-business.html",
+     "title": "Kansas Secretary of State: Register a business"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ks-ag",
+   "name": "Kansas Attorney General, Consumer Protection Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ks",
+   "website": "https://ag.ks.gov/divisions/public-protection/consumer-protection",
+   "summary": "Investigates scams, and mediates and prosecutes violations of the Consumer Protection Act and other laws.",
+   "sources": [
+    {
+     "url": "https://ag.ks.gov/divisions/public-protection/consumer-protection",
+     "title": "Kansas Attorney General: Consumer Protection"
+    },
+    {
+     "url": "https://www.ag.ks.gov/file-a-complaint",
+     "title": "Kansas Attorney General: File a complaint"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +103,168 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-ks-kcc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Sets and regulates rates for electric utilities. It does not regulate most electric cooperatives or city-owned utilities.",
+   "url": "https://kcc.ks.gov/about-us/the-commissions-s-role",
+   "sources": [
+    {
+     "url": "https://kcc.ks.gov/about-us/the-commissions-s-role",
+     "title": "Kansas Corporation Commission: The Commission's role"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ks-kcc",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Sets and regulates rates for natural gas utilities.",
+   "url": "https://kcc.ks.gov/about-us/the-commissions-s-role",
+   "sources": [
+    {
+     "url": "https://kcc.ks.gov/about-us/the-commissions-s-role",
+     "title": "Kansas Corporation Commission: The Commission's role"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ks-driver-licensing",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "The Kansas Department of Revenue collects individual income tax. Since 2024 there are two rates: 5.2% and 5.58%.",
+   "url": "https://ksrevisor.gov/statutes/chapters/ch79/079_032_0110.html",
+   "sources": [
+    {
+     "url": "https://ksrevisor.gov/statutes/chapters/ch79/079_032_0110.html",
+     "title": "K.S.A. 79-32,110: Imposition of tax; rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ks-driver-licensing",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "The Kansas Department of Revenue collects state retailers' sales tax at 6.5%, plus local taxes. Since 1 January 2025 the state rate on food and food ingredients is 0%; local taxes still apply.",
+   "url": "https://ksrevenue.gov/bustaxtypessales.html",
+   "sources": [
+    {
+     "url": "https://ksrevenue.gov/bustaxtypessales.html",
+     "title": "Kansas Department of Revenue: Sales (retailers)"
+    },
+    {
+     "url": "https://ksrevenue.gov/pub1223.html",
+     "title": "Kansas Department of Revenue: Pub. KS-1223, Food sales tax rate reduction"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ks-sos-business",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Corporations, LLCs, LLPs, LPs and other entities must register with the Secretary of State. Kansas entities can file online; foreign entities file on paper. Sole proprietors do not register.",
+   "url": "https://sos.ks.gov/businesses/register-a-business.html",
+   "sources": [
+    {
+     "url": "https://sos.ks.gov/businesses/register-a-business.html",
+     "title": "Kansas Secretary of State: Register a business"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ks-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The Division of Vehicles titles and registers vehicles through the county treasurer's office where the vehicle is kept. Registration is due within 60 days of purchase.",
+   "how": "A vehicle from another state needs a Kansas vehicle inspection and form MVE-1 before you go to the county treasurer.",
+   "url": "https://ksrevenue.gov/dovtitle.html",
+   "sources": [
+    {
+     "url": "https://ksrevenue.gov/dovtitle.html",
+     "title": "Kansas Division of Vehicles: Vehicle tags, titles and registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ks-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Investigates scams, and mediates and prosecutes violations of the Consumer Protection Act.",
+   "how": "Start at the File a Complaint page and choose the topic, such as a complaint against a business.",
+   "url": "https://ag.ks.gov/divisions/public-protection/consumer-protection",
+   "sources": [
+    {
+     "url": "https://ag.ks.gov/divisions/public-protection/consumer-protection",
+     "title": "Kansas Attorney General: Consumer Protection"
+    },
+    {
+     "url": "https://www.ag.ks.gov/file-a-complaint",
+     "title": "Kansas Attorney General: File a complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-ks-driver-licensing",
+   "topic": "income_tax",
+   "name": "Individual income tax, lowest bracket",
+   "value": 5.2,
+   "unit": "percent",
+   "applies_to": "Taxable income up to $23,000 (single) or $46,000 (married filing jointly)",
+   "period": "2024 and after",
+   "url": "https://ksrevisor.gov/statutes/chapters/ch79/079_032_0110.html",
+   "notes": "Two brackets. Single and other filers: 5.2% up to $23,000; over that, $1,196 plus 5.58% of the excess. Married filing jointly: 5.2% up to $46,000; over that, $2,392 plus 5.58% of the excess. The statute allows changes under K.S.A. 79-32,110c.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ks-driver-licensing",
+   "topic": "income_tax",
+   "name": "Individual income tax, top bracket",
+   "value": 5.58,
+   "unit": "percent",
+   "applies_to": "Taxable income over $23,000 (single) or $46,000 (married filing jointly)",
+   "period": "2024 and after",
+   "url": "https://ksrevisor.gov/statutes/chapters/ch79/079_032_0110.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ks-driver-licensing",
+   "topic": "sales_tax",
+   "name": "State retailers' sales tax",
+   "value": 6.5,
+   "unit": "percent",
+   "applies_to": "Retail sales; local taxes are added",
+   "period": "Since 1 July 2015",
+   "url": "https://ksrevenue.gov/bustaxtypessales.html",
+   "notes": "Food and food ingredients: 0% state rate since 1 January 2025 (Pub. KS-1223); local taxes still apply.",
+   "checked": "2026-12-03"
   }
  ]
 }

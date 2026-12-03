@@ -25,6 +25,87 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-ia-iuc",
+   "name": "Iowa Utilities Commission",
+   "local_name": "IUC",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ia",
+   "website": "https://iuc.iowa.gov/",
+   "summary": "Regulates the rates and services of investor-owned electric, natural gas and water utilities.",
+   "contact": {
+    "address": "1375 E. Court Ave., Des Moines, IA 50319"
+   },
+   "sources": [
+    {
+     "url": "https://iuc.iowa.gov/about/iuc-jurisdiction",
+     "title": "Iowa Utilities Commission: Jurisdiction and regulatory authority"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ia-revenue",
+   "name": "Iowa Department of Revenue",
+   "local_name": "IDR",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-ia",
+   "website": "https://revenue.iowa.gov/",
+   "summary": "Collects individual income tax and sales tax.",
+   "sources": [
+    {
+     "url": "https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates",
+     "title": "Iowa Department of Revenue: IDR announces 2026 individual income tax and interest rates"
+    },
+    {
+     "url": "https://tax.iowa.gov/node/778/printable/print",
+     "title": "Iowa Department of Revenue: Iowa tax and fee descriptions and rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ia-sos-business",
+   "name": "Iowa Secretary of State, Business Services Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-ia",
+   "website": "https://sos.iowa.gov/business-services",
+   "summary": "Handles business registration, notary commissions and apostilles.",
+   "contact": {
+    "phone": "+1 515 281 5204"
+   },
+   "sources": [
+    {
+     "url": "https://sos.iowa.gov/business-services",
+     "title": "Iowa Secretary of State: Business Services Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ia-ag",
+   "name": "Iowa Attorney General, Consumer Protection Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ia",
+   "website": "https://www.iowaattorneygeneral.gov/for-consumers/file-a-consumer-complaint",
+   "summary": "Reviews consumer complaints and may investigate or refer them.",
+   "contact": {
+    "phone": "+1 515 281 5926",
+    "email": "consumer@ag.iowa.gov",
+    "address": "Office of the Attorney General of Iowa, Consumer Protection Division, Hoover State Office Building, 1305 E. Walnut Street, Des Moines, Iowa 50319-0106"
+   },
+   "sources": [
+    {
+     "url": "https://www.iowaattorneygeneral.gov/for-consumers/file-a-consumer-complaint",
+     "title": "Iowa Attorney General: File a consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +125,165 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-ia-iuc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates the rates and services of the two investor-owned electric utilities: MidAmerican Energy Company and Interstate Power and Light Company.",
+   "url": "https://iuc.iowa.gov/about/iuc-jurisdiction",
+   "sources": [
+    {
+     "url": "https://iuc.iowa.gov/about/iuc-jurisdiction",
+     "title": "Iowa Utilities Commission: Jurisdiction and regulatory authority"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ia-iuc",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates the rates and services of four investor-owned natural gas utilities.",
+   "url": "https://iuc.iowa.gov/about/iuc-jurisdiction",
+   "sources": [
+    {
+     "url": "https://iuc.iowa.gov/about/iuc-jurisdiction",
+     "title": "Iowa Utilities Commission: Jurisdiction and regulatory authority"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ia-iuc",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates one investor-owned water utility, Iowa-American Water Company.",
+   "url": "https://iuc.iowa.gov/about/iuc-jurisdiction",
+   "sources": [
+    {
+     "url": "https://iuc.iowa.gov/about/iuc-jurisdiction",
+     "title": "Iowa Utilities Commission: Jurisdiction and regulatory authority"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ia-revenue",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects individual income tax at a flat 3.8% for 2026, on all levels of taxable income.",
+   "url": "https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates",
+   "sources": [
+    {
+     "url": "https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates",
+     "title": "Iowa Department of Revenue: IDR announces 2026 individual income tax and interest rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ia-revenue",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Collects state sales tax at 6%, plus a 1% local option sales tax where the local jurisdiction has authorized it.",
+   "url": "https://tax.iowa.gov/node/778/printable/print",
+   "sources": [
+    {
+     "url": "https://tax.iowa.gov/node/778/printable/print",
+     "title": "Iowa Department of Revenue: Iowa tax and fee descriptions and rates"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ia-sos-business",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Handles business registration.",
+   "how": "Questions: 515-281-5204.",
+   "url": "https://sos.iowa.gov/business-services",
+   "sources": [
+    {
+     "url": "https://sos.iowa.gov/business-services",
+     "title": "Iowa Secretary of State: Business Services Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ia-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Vehicles are titled and registered at any county treasurer's office. New residents must title and register within 30 days of establishing residency, even if out-of-state plates are still valid.",
+   "how": "Bring your certificate of title and an application signed by all owners.",
+   "url": "https://iowadot.gov/registration-plates/vehicle-registration-titles/register-vehicle",
+   "sources": [
+    {
+     "url": "https://iowadot.gov/registration-plates/vehicle-registration-titles/register-vehicle",
+     "title": "Iowa DOT: Register a vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ia-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Reviews consumer complaints, usually within 1 to 3 business days of a complete filing. A complaint does not guarantee an investigation, and the office cannot act as a private lawyer.",
+   "how": "File online (standard form, or special forms for bank, credit card, mortgage and price gouging complaints), or by mail. Phone 515-281-5926, or 888-777-4590 outside the Des Moines area.",
+   "url": "https://www.iowaattorneygeneral.gov/for-consumers/file-a-consumer-complaint",
+   "sources": [
+    {
+     "url": "https://www.iowaattorneygeneral.gov/for-consumers/file-a-consumer-complaint",
+     "title": "Iowa Attorney General: File a consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-ia-revenue",
+   "topic": "income_tax",
+   "name": "Individual income tax",
+   "value": 3.8,
+   "unit": "percent",
+   "applies_to": "All taxable income (flat rate)",
+   "period": "2026",
+   "url": "https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ia-revenue",
+   "topic": "sales_tax",
+   "name": "State sales tax",
+   "value": 6,
+   "unit": "percent",
+   "applies_to": "Retail sales",
+   "url": "https://tax.iowa.gov/node/778/printable/print",
+   "notes": "Local option sales tax adds 1% where the local jurisdiction has authorized it.",
+   "checked": "2026-12-03"
   }
  ]
 }

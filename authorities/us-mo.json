@@ -25,6 +25,134 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-mo-psc",
+   "name": "Missouri Public Service Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-mo",
+   "website": "https://psc.mo.gov/",
+   "summary": "Regulates investor-owned electric, natural gas, steam, water and sewer utilities. Has limited jurisdiction over telecommunications providers. Oversees the operational safety of rural electric cooperatives and city-owned gas utilities.",
+   "contact": {
+    "phone": "+1 800 392 4211",
+    "email": "pscinfo@psc.mo.gov",
+    "address": "200 Madison Street, PO Box 360, Jefferson City, MO 65102-0360"
+   },
+   "sources": [
+    {
+     "url": "https://psc.mo.gov/General/About_The_PSC",
+     "title": "Missouri PSC: About the PSC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mo-dor",
+   "name": "Missouri Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-mo",
+   "website": "https://dor.mo.gov/",
+   "summary": "Collects individual income tax and sales and use tax. Its Motor Vehicle Bureau and license offices title and register vehicles.",
+   "sources": [
+    {
+     "url": "https://dor.mo.gov/taxation/individual/tax-types/income/",
+     "title": "Missouri DOR: Individual income tax"
+    },
+    {
+     "url": "https://dor.mo.gov/taxation/business/tax-types/sales-use/",
+     "title": "Missouri DOR: Sales/use tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mo-sos-corporations",
+   "name": "Missouri Secretary of State, Corporations Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-mo",
+   "website": "https://www.sos.mo.gov/business/corporations/about.asp",
+   "summary": "Takes the filings that create Missouri corporations, LLCs and certain partnerships, and grants certificates of authority to out-of-state entities. Also takes amendments, mergers, dissolutions, annual reports and registered agent changes.",
+   "contact": {
+    "phone": "+1 573 751 4153",
+    "address": "600 West Main Street, Jefferson City, MO 65101"
+   },
+   "digital": [
+    {
+     "name": "Online Services",
+     "kind": "portal",
+     "url": "https://bsd.sos.mo.gov"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sos.mo.gov/business/corporations/about.asp",
+     "title": "Missouri SOS: About the Corporations Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mo-ago",
+   "name": "Missouri Attorney General's Office",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-mo",
+   "website": "https://ago.mo.gov",
+   "summary": "The state's attorney general. Has a Consumer Protection division and takes consumer complaints online.",
+   "digital": [
+    {
+     "name": "Submit consumer complaint",
+     "kind": "portal",
+     "url": "https://app.ago.mo.gov/app/consumercomplaint"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://ago.mo.gov/get-help/programs-services-from-a-z/",
+     "title": "Missouri AGO: Programs and services from A to Z"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mo-sos-elections",
+   "name": "Missouri Secretary of State, Elections Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-mo",
+   "website": "https://www.sos.mo.gov/elections",
+   "summary": "Runs the state's online voter registration portal. Local election authorities register voters and keep the records.",
+   "sources": [
+    {
+     "url": "https://www.sos.mo.gov/elections",
+     "title": "Missouri SOS: Elections"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mo-sema",
+   "name": "Missouri State Emergency Management Agency",
+   "local_name": "SEMA",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-mo",
+   "website": "https://sema.dps.mo.gov/",
+   "summary": "The state's coordinating agency for disaster planning, response and recovery. Runs the State Emergency Operations Center when the Governor declares a State of Emergency.",
+   "contact": {
+    "phone": "+1 573 526 9100",
+    "address": "2302 Militia Drive, P.O. Box 116, Jefferson City, MO 65102"
+   },
+   "sources": [
+    {
+     "url": "https://sema.dps.mo.gov/about/branches.php",
+     "title": "SEMA: Divisions"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +172,183 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-mo-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates investor-owned electric utilities. For rural electric co-ops, it oversees operational safety only.",
+   "how": "Utility Consumer Hotline: 1-800-392-4211.",
+   "url": "https://psc.mo.gov/General/About_The_PSC",
+   "sources": [
+    {
+     "url": "https://psc.mo.gov/General/About_The_PSC",
+     "title": "Missouri PSC: About the PSC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mo-dor",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects individual income tax. For 2025 the rates run from 2% to 4.7% across eight brackets; the first $1,313 is taxed at 0%.",
+   "url": "https://dor.mo.gov/taxation/individual/tax-types/income/",
+   "sources": [
+    {
+     "url": "https://dor.mo.gov/forms/2025%20Tax%20Chart_2025.pdf",
+     "title": "Missouri DOR: 2025 tax chart"
+    },
+    {
+     "url": "https://dor.mo.gov/taxation/individual/tax-types/income/",
+     "title": "Missouri DOR: Individual income tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mo-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Collects sales and use tax. The state rate is 4.225%. Cities and counties may add a local sales and use tax.",
+   "url": "https://dor.mo.gov/taxation/business/tax-types/sales-use/",
+   "sources": [
+    {
+     "url": "https://dor.mo.gov/taxation/business/tax-types/sales-use/",
+     "title": "Missouri DOR: Sales/use tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mo-sos-corporations",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Corporations and LLCs are created by filing articles of incorporation or organization here. Out-of-state entities that do business in Missouri need a certificate of authority.",
+   "how": "File online through Online Services (bsd.sos.mo.gov).",
+   "url": "https://www.sos.mo.gov/business/corporations/about.asp",
+   "sources": [
+    {
+     "url": "https://www.sos.mo.gov/business/corporations/about.asp",
+     "title": "Missouri SOS: About the Corporations Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mo-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Titles and registers vehicles. New residents have 30 days to title their vehicle.",
+   "how": "Apply at any license office or by mail. Bring the out-of-state title, a VIN and odometer inspection, a safety inspection if needed, proof of insurance and proof of personal property tax. St. Louis City and Jefferson, St. Charles and St. Louis counties also need an emissions inspection.",
+   "url": "https://dor.mo.gov/motor-vehicle/titling-registration",
+   "sources": [
+    {
+     "url": "https://dor.mo.gov/forms/Title-and-Registration-for-New-Resident.pdf",
+     "title": "Missouri DOR: Title and registration for new residents"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mo-ago",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Its Consumer Protection division takes consumer complaints.",
+   "how": "Submit a complaint online at app.ago.mo.gov/app/consumercomplaint.",
+   "url": "https://ago.mo.gov/get-help/programs-services-from-a-z/",
+   "sources": [
+    {
+     "url": "https://ago.mo.gov/get-help/programs-services-from-a-z/",
+     "title": "Missouri AGO: Programs and services from A to Z"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mo-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Local election authorities (county clerks or boards of election commissioners, 116 in all) register voters and keep the records. The Secretary of State runs an online registration portal.",
+   "how": "Register online at sos.mo.gov/elections/goVoteMissouri/register.",
+   "url": "https://www.sos.mo.gov/elections/goVoteMissouri/register",
+   "sources": [
+    {
+     "url": "https://www.sos.mo.gov/elections",
+     "title": "Missouri SOS: Elections"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mo-sema",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Coordinates disaster planning, response and recovery with other state agencies, the federal government and local governments.",
+   "url": "https://sema.dps.mo.gov/about/branches.php",
+   "sources": [
+    {
+     "url": "https://sema.dps.mo.gov/about/branches.php",
+     "title": "SEMA: Divisions"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-mo-dor",
+   "topic": "sales_tax",
+   "name": "State sales and use tax",
+   "value": 4.225,
+   "unit": "percent",
+   "applies_to": "Retail sales; cities and counties may add local tax",
+   "url": "https://dor.mo.gov/taxation/business/tax-types/sales-use/",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mo-dor",
+   "topic": "income_tax",
+   "name": "Individual income tax, lowest bracket",
+   "value": 2,
+   "unit": "percent",
+   "applies_to": "Missouri taxable income over $1,313 up to $2,626 (income up to $1,313 is taxed at 0%)",
+   "period": "2025",
+   "url": "https://dor.mo.gov/forms/2025%20Tax%20Chart_2025.pdf",
+   "notes": "2025 brackets: $0-$1,313 0%; $1,313-$2,626 2%; $2,626-$3,939 2.5%; $3,939-$5,252 3%; $5,252-$6,565 3.5%; $6,565-$7,878 4%; $7,878-$9,191 4.5%; over $9,191 4.7%.",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mo-dor",
+   "topic": "income_tax",
+   "name": "Individual income tax, top bracket",
+   "value": 4.7,
+   "unit": "percent",
+   "applies_to": "Missouri taxable income over $9,191",
+   "period": "2025",
+   "url": "https://dor.mo.gov/forms/2025%20Tax%20Chart_2025.pdf",
+   "notes": "2025 brackets: $0-$1,313 0%; $1,313-$2,626 2%; $2,626-$3,939 2.5%; $3,939-$5,252 3%; $5,252-$6,565 3.5%; $6,565-$7,878 4%; $7,878-$9,191 4.5%; over $9,191 4.7%.",
+   "checked": "2026-12-03"
   }
  ]
 }
