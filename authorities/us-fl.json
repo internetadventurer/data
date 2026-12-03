@@ -7,7 +7,7 @@
   "parent": "us",
   "place": "US-FL",
   "admin_name": "State",
-  "summary": "Florida: who handles what. Started with driver licensing; add more authorities with their sources."
+  "summary": "Florida: who handles what at state level: driver and vehicle services, utility regulation, emergency management, environment, taxes, business registration, licensing, boating, hunting and fishing."
  },
  "authorities": [
   {
@@ -25,6 +25,292 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-fl-psc",
+   "name": "Florida Public Service Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-fl",
+   "website": "https://www.floridapsc.com",
+   "summary": "Regulates investor-owned electric, natural gas and water and wastewater companies, and some telephone services. It does not set rates for city-owned or co-op utilities.",
+   "contact": {
+    "phone": "+1 800 342 3552",
+    "email": "contact@psc.state.fl.us"
+   },
+   "sources": [
+    {
+     "url": "https://www.floridapsc.com/pscfiles/website-files//PDF/Publications/Consumer/Brochure/When_to_Call_the_PSC.pdf",
+     "title": "Florida PSC: When to call the PSC (2026)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-broadband",
+   "name": "Florida Office of Broadband",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-fl",
+   "website": "https://www.floridajobs.org/community-planning-and-development/broadband/office-of-broadband",
+   "summary": "The state broadband office, part of the Florida Department of Commerce (FloridaCommerce).",
+   "sources": [
+    {
+     "url": "https://broadbandusa.ntia.gov/node/174",
+     "title": "NTIA BroadbandUSA: Florida state broadband website(s)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-dem",
+   "name": "Florida Division of Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-fl",
+   "website": "https://www.floridadisaster.org",
+   "summary": "State emergency management: plans for and coordinates the response to hurricanes and other disasters, with each county's emergency management office.",
+   "contact": {
+    "phone": "+1 850 815 4000",
+    "address": "2489 Shumard Oak Blvd, Tallahassee, FL 32311",
+    "contact_url": "https://www.floridadisaster.org/contact-us/"
+   },
+   "digital": [
+    {
+     "name": "Know Your Zone, Know Your Home",
+     "kind": "lookup",
+     "url": "https://www.floridadisaster.org/planprepare/make-an-evacuation-plan/know-your-zone-know-your-home/",
+     "notes": "Evacuation zone lookup."
+    },
+    {
+     "name": "Alert Florida",
+     "kind": "alerts",
+     "url": "https://apps.floridadisaster.org/alertflorida"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.floridadisaster.org/contact-us/",
+     "title": "Florida Division of Emergency Management: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-dep",
+   "name": "Florida Department of Environmental Protection",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-fl",
+   "website": "https://floridadep.gov",
+   "summary": "The state's environmental agency, with district offices and an emergency response line.",
+   "contact": {
+    "phone": "+1 850 245 2118",
+    "email": "Public.Services@FloridaDEP.gov",
+    "address": "3900 Commonwealth Boulevard, Tallahassee, FL 32399-3000",
+    "contact_url": "https://floridadep.gov/comm/comm/content/contact-us"
+   },
+   "sources": [
+    {
+     "url": "https://floridadep.gov/comm/comm/content/contact-us",
+     "title": "Florida DEP: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-dor",
+   "name": "Florida Department of Revenue",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-fl",
+   "website": "https://floridarevenue.com",
+   "summary": "Registers businesses for and collects state taxes and fees, including sales and use tax and reemployment tax.",
+   "contact": {
+    "phone": "+1 850 488 6800",
+    "email": "fdortaxpayerservices@floridarevenue.com"
+   },
+   "digital": [
+    {
+     "name": "Business tax registration",
+     "kind": "portal",
+     "url": "https://floridarevenue.com/taxes/registration"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://floridarevenue.com/forms_library/current/dr1n.pdf",
+     "title": "Florida Department of Revenue: Registering your business (DR-1N)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-sunbiz",
+   "name": "Florida Department of State, Division of Corporations",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-fl",
+   "local_name": "Sunbiz",
+   "website": "https://dos.fl.gov/sunbiz/",
+   "summary": "Florida's business registry (Sunbiz): corporations, limited liability companies, foreign qualifications, annual reports and fictitious names.",
+   "contact": {
+    "address": "The Centre of Tallahassee, 2415 N. Monroe Street, Suite 810, Tallahassee, FL 32303",
+    "hours": "8:00 AM to 5:00 PM Eastern",
+    "contact_url": "https://dos.fl.gov/sunbiz/contact/address-phone-numbers/"
+   },
+   "sources": [
+    {
+     "url": "https://dos.fl.gov/sunbiz/contact/address-phone-numbers/",
+     "title": "Florida Division of Corporations: Telephone numbers, addresses and email"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-dbpr",
+   "name": "Florida Department of Business and Professional Regulation",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-fl",
+   "website": "https://www2.myfloridalicense.com",
+   "summary": "Licenses businesses and professionals, including vacation rentals through its Division of Hotels and Restaurants. Some professions are licensed by other state agencies.",
+   "contact": {
+    "phone": "+1 850 487 1395",
+    "address": "2601 Blair Stone Road, Tallahassee, FL 32399",
+    "hours": "Monday to Friday, 8:00 a.m. to 5:00 p.m. Eastern",
+    "contact_url": "https://www2.myfloridalicense.com/contactus/"
+   },
+   "digital": [
+    {
+     "name": "Online services",
+     "kind": "portal",
+     "url": "https://www2.myfloridalicense.com/online-services/",
+     "notes": "Apply, verify a licence or file a complaint."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www2.myfloridalicense.com/contact-us/",
+     "title": "Florida DBPR: Contact us"
+    },
+    {
+     "url": "https://www2.myfloridalicense.com/hotels-restaurants/licensing/vrtsp-guide/",
+     "title": "DBPR Hotels and Restaurants: Vacation rental and timeshare licensing guide"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-fwc",
+   "name": "Florida Fish and Wildlife Conservation Commission",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-fl",
+   "website": "https://myfwc.com",
+   "summary": "Sets boating rules and boater education, and sells hunting and fishing licences. It does not register or title boats.",
+   "digital": [
+    {
+     "name": "Go Outdoors Florida",
+     "kind": "portal",
+     "url": "https://gooutdoorsflorida.com",
+     "notes": "Buy hunting and fishing licences online."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://myfwc.com/license/boating-navigation/",
+     "title": "FWC: Boating and navigation"
+    },
+    {
+     "url": "https://myfwc.com/license/recreational/how-to-order/",
+     "title": "FWC: How to order your license or permit"
+    },
+    {
+     "url": "https://myfwc.com/license/recreational/hunting/",
+     "title": "FWC: Recreational hunting licenses and permits"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-circuit-19",
+   "name": "Nineteenth Judicial Circuit of Florida",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-fl",
+   "website": "https://www.circuit19.org",
+   "summary": "State trial courts for Indian River, Martin, Okeechobee and St. Lucie counties.",
+   "contact": {
+    "phone": "+1 772 807 4370",
+    "address": "250 NW Country Club Dr, Suite 217, Port Saint Lucie, FL 34986"
+   },
+   "digital": [
+    {
+     "name": "Florida Courts E-Filing Portal",
+     "kind": "portal",
+     "url": "https://www.myflcourtaccess.com/"
+    },
+    {
+     "name": "Court calendars",
+     "kind": "portal",
+     "url": "https://www.circuit19.org/judicialcalendar/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.circuit19.org/",
+     "title": "Nineteenth Judicial Circuit of Florida: home"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-fpl",
+   "name": "Florida Power & Light",
+   "kind": "provider",
+   "level": "state",
+   "jurisdiction": "us-fl",
+   "website": "https://www.fpl.com",
+   "summary": "Investor-owned electric utility regulated by the Florida PSC. Bought the City of Vero Beach electric system, about 35,000 customers, in December 2018.",
+   "sources": [
+    {
+     "url": "https://newsroom.fpl.com/2018-06-05-FPL-receives-final-approval-to-purchase-the-City-of-Vero-Beach-electric-system-and-welcome-35-000-new-customers-this-fall",
+     "title": "FPL newsroom, 5 June 2018: final approval to buy the City of Vero Beach electric system"
+    },
+    {
+     "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2018/12-17-2018-161654643",
+     "title": "NextEra Energy, 17 December 2018: FPL completes purchase of Vero Beach electric utility"
+    },
+    {
+     "url": "https://www.floridapsc.com/pscfiles/website-files//PDF/Publications/Consumer/Brochure/When_to_Call_the_PSC.pdf",
+     "title": "Florida PSC: When to call the PSC (2026)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-florida-city-gas",
+   "name": "Florida City Gas",
+   "kind": "provider",
+   "level": "state",
+   "jurisdiction": "us-fl",
+   "website": "https://www.floridacitygas.com",
+   "summary": "Investor-owned natural gas utility serving Miami-Dade, Broward, Brevard, Palm Beach, Hendry, Martin, St. Lucie and Indian River counties.",
+   "contact": {
+    "phone": "+1 800 993 7546"
+   },
+   "sources": [
+    {
+     "url": "https://www.floridacitygas.com/?p=34",
+     "title": "Florida City Gas: About Florida City Gas"
+    },
+    {
+     "url": "https://www.floridapsc.com/pscfiles/website-files//PDF/Publications/Consumer/Brochure/When_to_Call_the_PSC.pdf",
+     "title": "Florida PSC: When to call the PSC (2026)"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +330,313 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-fl-psc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates rates, billing accuracy and reliability of investor-owned electric companies such as Florida Power & Light. Not the rates of city-owned or co-op utilities.",
+   "how": "Consumer complaints: 1-800-342-3552.",
+   "url": "https://www.floridapsc.com",
+   "sources": [
+    {
+     "url": "https://www.floridapsc.com/pscfiles/website-files//PDF/Publications/Consumer/Brochure/When_to_Call_the_PSC.pdf",
+     "title": "Florida PSC: When to call the PSC (2026)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-psc",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates rates, billing and pipeline safety of investor-owned natural gas companies such as Florida City Gas.",
+   "url": "https://www.floridapsc.com",
+   "sources": [
+    {
+     "url": "https://www.floridapsc.com/pscfiles/website-files//PDF/Publications/Consumer/Brochure/When_to_Call_the_PSC.pdf",
+     "title": "Florida PSC: When to call the PSC (2026)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-psc",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Regulates investor-owned water and wastewater companies in 40 counties. City- and county-owned utilities are not regulated by the PSC.",
+   "url": "https://www.floridapsc.com",
+   "sources": [
+    {
+     "url": "https://www.floridapsc.com/pscfiles/website-files//PDF/Publications/Consumer/Brochure/When_to_Call_the_PSC.pdf",
+     "title": "Florida PSC: When to call the PSC (2026)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-psc",
+   "topic": "telecom",
+   "audience": [
+    "person"
+   ],
+   "what": "Oversees a few telephone services: Lifeline assistance, relay service and pay telephones. Not wireless, cable, VoIP or internet service.",
+   "url": "https://www.floridapsc.com",
+   "sources": [
+    {
+     "url": "https://www.floridapsc.com/pscfiles/website-files//PDF/Publications/Consumer/Brochure/When_to_Call_the_PSC.pdf",
+     "title": "Florida PSC: When to call the PSC (2026)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-broadband",
+   "topic": "internet",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "State broadband office within FloridaCommerce.",
+   "url": "https://www.floridajobs.org/community-planning-and-development/broadband/office-of-broadband",
+   "sources": [
+    {
+     "url": "https://broadbandusa.ntia.gov/node/174",
+     "title": "NTIA BroadbandUSA: Florida state broadband website(s)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-dem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide disaster planning and response. Find your evacuation zone and sign up for Alert Florida.",
+   "url": "https://www.floridadisaster.org",
+   "sources": [
+    {
+     "url": "https://www.floridadisaster.org/contact-us/",
+     "title": "Florida Division of Emergency Management: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-dep",
+   "topic": "environmental_permits",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state's environmental agency. District offices handle local matters; environmental emergencies go to its Emergency Response line, 850-245-2010.",
+   "url": "https://floridadep.gov",
+   "sources": [
+    {
+     "url": "https://floridadep.gov/comm/comm/content/contact-us",
+     "title": "Florida DEP: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Titles and registers vehicles, vessels and mobile homes. New residents need Florida insurance within 10 days of establishing residency to title and register.",
+   "how": "Bring proof of identity, Florida insurance and the out-of-state title to a motor vehicle service centre; the VIN must be verified on form HSMV 82040 or 82042.",
+   "url": "https://www.flhsmv.gov/new-resident/",
+   "sources": [
+    {
+     "url": "https://www.flhsmv.gov/new-resident/",
+     "title": "FLHSMV: New resident, welcome to Florida"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-dor",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Register before starting business activity subject to Florida taxes, including sales and use tax.",
+   "url": "https://floridarevenue.com/taxes/registration",
+   "sources": [
+    {
+     "url": "https://floridarevenue.com/forms_library/current/dr1n.pdf",
+     "title": "Florida Department of Revenue: Registering your business (DR-1N)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-dor",
+   "topic": "payroll_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Reemployment tax registration for businesses with employees.",
+   "url": "https://floridarevenue.com/taxes/registration",
+   "sources": [
+    {
+     "url": "https://floridarevenue.com/forms_library/current/dr1n.pdf",
+     "title": "Florida Department of Revenue: Registering your business (DR-1N)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-sunbiz",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Files articles of incorporation and organization, foreign qualifications, amendments, annual reports and reinstatements.",
+   "url": "https://dos.fl.gov/sunbiz/",
+   "sources": [
+    {
+     "url": "https://dos.fl.gov/sunbiz/contact/address-phone-numbers/",
+     "title": "Florida Division of Corporations: Telephone numbers, addresses and email"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-sunbiz",
+   "topic": "trade_name",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Registers fictitious names (doing-business-as names) at sunbiz.org.",
+   "url": "https://dos.fl.gov/sunbiz/",
+   "sources": [
+    {
+     "url": "https://services.irctax.com/hc/en-us/articles/41504484978963-Local-Business-Tax-Receipt-Overview",
+     "title": "Indian River County Tax Collector: Local business tax receipt overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-dbpr",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses many professions and businesses; search licensees, apply or file a complaint online.",
+   "how": "Unlicensed activity complaints: 1-866-532-1440.",
+   "url": "https://www2.myfloridalicense.com/online-services/",
+   "sources": [
+    {
+     "url": "https://www2.myfloridalicense.com/contact-us/",
+     "title": "Florida DBPR: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-dbpr",
+   "topic": "short_term_rental",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "A vacation rental licence is generally needed to rent a whole unit more than three times a year for under 30 days, or to advertise it as regularly rented that way. Local rules may also apply.",
+   "url": "https://www2.myfloridalicense.com/hotels-restaurants/licensing/vrtsp-guide/",
+   "fees": "$50 application fee for new applications, $10 Hospitality Education Program fee, plus a licence fee by county, district and unit count.",
+   "sources": [
+    {
+     "url": "https://www2.myfloridalicense.com/hotels-restaurants/licensing/vrtsp-guide/",
+     "title": "DBPR Hotels and Restaurants: Vacation rental and timeshare licensing guide"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-fwc",
+   "topic": "boater_license",
+   "audience": [
+    "person"
+   ],
+   "what": "Anyone born on or after 1 January 1988 who operates a vessel of 10 horsepower or more must pass an approved course and carry a boating safety education ID card with photo ID.",
+   "url": "https://myfwc.com/license/boating-navigation/id-card/",
+   "sources": [
+    {
+     "url": "https://myfwc.com/license/boating-navigation/",
+     "title": "FWC: Boating and navigation"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-fwc",
+   "topic": "maritime_safety",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Publishes Florida boating regulations, manatee protection zones and waterway markers.",
+   "url": "https://myfwc.com/boating/regulations/",
+   "sources": [
+    {
+     "url": "https://myfwc.com/license/boating-navigation/",
+     "title": "FWC: Boating and navigation"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-fwc",
+   "topic": "fishing_license",
+   "audience": [
+    "person"
+   ],
+   "what": "Sells fishing licences and permits online, by phone (888-347-4356), through licence agents and at tax collector offices.",
+   "url": "https://myfwc.com/license/recreational/how-to-order/",
+   "sources": [
+    {
+     "url": "https://myfwc.com/license/recreational/how-to-order/",
+     "title": "FWC: How to order your license or permit"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-fwc",
+   "topic": "hunting_license",
+   "audience": [
+    "person"
+   ],
+   "what": "A hunting licence is required to take game or furbearing animals; some hunts need extra permits. Buy online, by phone (888-486-8356), from agents or at tax collector offices.",
+   "url": "https://myfwc.com/license/recreational/hunting/",
+   "sources": [
+    {
+     "url": "https://myfwc.com/license/recreational/hunting/",
+     "title": "FWC: Recreational hunting licenses and permits"
+    },
+    {
+     "url": "https://myfwc.com/license/recreational/how-to-order/",
+     "title": "FWC: How to order your license or permit"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ]
 }

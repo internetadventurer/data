@@ -52,6 +52,34 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-fcc",
+   "name": "Federal Communications Commission",
+   "kind": "regulator",
+   "level": "national",
+   "jurisdiction": "us",
+   "website": "https://www.fcc.gov",
+   "summary": "Federal communications regulator. Publishes the National Broadband Map from its Broadband Data Collection, where people can see the internet providers reported at an address and challenge the data.",
+   "digital": [
+    {
+     "name": "National Broadband Map",
+     "kind": "map",
+     "url": "https://broadbandmap.fcc.gov/",
+     "notes": "Search an address for the fixed and mobile providers reported there."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://help.bdc.fcc.gov/hc/en-us/articles/10467446103579-How-to-Use-the-FCC-s-National-Broadband-Map",
+     "title": "FCC: How to use the FCC's National Broadband Map"
+    },
+    {
+     "url": "https://www.fcc.gov/BroadbandData/consumers",
+     "title": "FCC: Broadband Data Collection, consumer information"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -88,6 +116,24 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-fcc",
+   "topic": "internet",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The National Broadband Map shows which providers report fixed (fibre, cable, DSL, satellite, fixed wireless) and mobile service at each location, with technologies and maximum advertised speeds.",
+   "how": "Search by address. Wrong or missing data can be challenged from the map.",
+   "url": "https://broadbandmap.fcc.gov/",
+   "sources": [
+    {
+     "url": "https://help.bdc.fcc.gov/hc/en-us/articles/10467446103579-How-to-Use-the-FCC-s-National-Broadband-Map",
+     "title": "FCC: How to use the FCC's National Broadband Map"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ]
 }

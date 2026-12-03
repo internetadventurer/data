@@ -1,0 +1,690 @@
+{
+ "jurisdiction": {
+  "id": "us-fl-vero-beach",
+  "name": "City of Vero Beach",
+  "level": "municipality",
+  "cc": "US",
+  "parent": "us-fl-indian-river",
+  "admin_name": "City",
+  "summary": "City in Indian River County, Florida. The city runs water and sewer, garbage collection, police, planning and parks; Indian River County issues building permits and provides fire rescue and emergency management. Electricity has come from Florida Power & Light since the city sold its electric system in 2018.",
+  "website": "https://www.covb.org"
+ },
+ "authorities": [
+  {
+   "id": "us-fl-vero-beach-city",
+   "name": "City of Vero Beach",
+   "kind": "executive",
+   "level": "municipality",
+   "jurisdiction": "us-fl-vero-beach",
+   "website": "https://www.covb.org",
+   "summary": "City government, run from City Hall. Provides its own water and sewer, garbage collection, police, planning and parks; the county provides building permits, fire rescue and emergency management.",
+   "contact": {
+    "phone": "+1 772 978 5151",
+    "address": "1053 20th Place, Vero Beach, FL 32960"
+   },
+   "digital": [
+    {
+     "name": "City or county resident lookup",
+     "kind": "lookup",
+     "url": "https://covb.maps.arcgis.com/apps/instant/lookup/index.html?appid=b7a5e904d23d479ca3f7d80403b7757c",
+     "notes": "Also shows whether an address is on city or county water and sewer."
+    },
+    {
+     "name": "GIS maps",
+     "kind": "map",
+     "url": "https://covb.maps.arcgis.com/apps/instant/filtergallery/index.html?appid=9f308a4a69714c45a62c07b4f30a88e3"
+    },
+    {
+     "name": "Website account (notifications)",
+     "kind": "alerts",
+     "url": "https://www.covb.org/MyAccount"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.covb.org/170/Customer-Service-Water-and-Sewer",
+     "title": "City of Vero Beach: Customer Service, Water and Sewer"
+    },
+    {
+     "url": "https://www.covb.org/152/Building-Department",
+     "title": "City of Vero Beach: Building Department"
+    },
+    {
+     "url": "https://www.covb.org/350/Hurricane-Disaster-Preparedness",
+     "title": "City of Vero Beach: Hurricane and disaster preparedness"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-vero-beach-solid-waste",
+   "name": "Vero Beach Solid Waste Division",
+   "kind": "utility",
+   "level": "municipality",
+   "jurisdiction": "us-fl-vero-beach",
+   "parent": "us-fl-vero-beach-public-works",
+   "website": "https://www.covb.org/293/Solid-Waste-Division",
+   "summary": "City garbage, yard trash, special pickup and dumpster service, part of Public Works.",
+   "contact": {
+    "phone": "+1 772 978 5300",
+    "email": "pwadmin@covb.org",
+    "address": "1053 20th Place, Vero Beach, FL 32960",
+    "hours": "Monday to Friday, 7 a.m. to 3:30 p.m."
+   },
+   "sources": [
+    {
+     "url": "https://www.covb.org/309/Residential-Services",
+     "title": "City of Vero Beach: Solid Waste Residential Services"
+    },
+    {
+     "url": "https://www.covb.org/DocumentCenter/View/8847/Solid-Waste-Collection-Services-Informational-Flyer-November-2025",
+     "title": "City of Vero Beach: Solid waste collection services flyer (November 2025)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-vero-beach-utilities",
+   "name": "Vero Beach Water and Sewer (Customer Service)",
+   "kind": "utility",
+   "level": "municipality",
+   "jurisdiction": "us-fl-vero-beach",
+   "parent": "us-fl-vero-beach-city",
+   "website": "https://www.covb.org/170/Customer-Service-Water-and-Sewer",
+   "summary": "City-owned water and sewer utility: service applications, billing and payments.",
+   "contact": {
+    "phone": "+1 772 978 5100",
+    "address": "1036 20th Street, Vero Beach, FL 32960",
+    "hours": "Monday to Friday, 8:30 a.m. to 5 p.m."
+   },
+   "digital": [
+    {
+     "name": "Pay my utility bill",
+     "kind": "payment",
+     "url": "https://customerservice.covb.org/css/public/login/form"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.covb.org/170/Customer-Service-Water-and-Sewer",
+     "title": "City of Vero Beach: Customer Service, Water and Sewer"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-vero-beach-public-works",
+   "name": "Vero Beach Public Works Department",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-fl-vero-beach",
+   "parent": "us-fl-vero-beach-city",
+   "website": "https://www.covb.org/279/Public-Works-Department",
+   "summary": "Streets, traffic, stormwater, solid waste, GIS and right-of-way permits.",
+   "contact": {
+    "phone": "+1 772 978 4870",
+    "address": "City Hall, 1053 20th Place, Vero Beach, FL 32960"
+   },
+   "digital": [
+    {
+     "name": "Submit a service request",
+     "kind": "form",
+     "url": "https://www.covb.org/577/Submit-a-Service-Request"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.covb.org/279/Public-Works-Department",
+     "title": "City of Vero Beach: Public Works Department"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-vero-beach-planning",
+   "name": "Vero Beach Planning and Development Department",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-fl-vero-beach",
+   "parent": "us-fl-vero-beach-city",
+   "website": "https://www.covb.org/248/Planning-Development",
+   "summary": "Zoning, site plans, historic preservation, code compliance reviews and local business tax receipts.",
+   "contact": {
+    "phone": "+1 772 978 4550",
+    "address": "1053 20th Place, Vero Beach, FL 32960"
+   },
+   "sources": [
+    {
+     "url": "https://www.covb.org/248/Planning-Development",
+     "title": "City of Vero Beach: Planning and Development"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-vero-beach-code-enforcement",
+   "name": "Vero Beach Code Enforcement Division",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-fl-vero-beach",
+   "parent": "us-fl-vero-beach-city",
+   "website": "https://www.covb.org/249/Code-Enforcement",
+   "summary": "Encourages compliance with the city code of ordinances.",
+   "contact": {
+    "phone": "+1 772 978 4640",
+    "address": "1055 20th Street, Vero Beach, FL 32960"
+   },
+   "digital": [
+    {
+     "name": "Online complaint form",
+     "kind": "form",
+     "url": "https://www.covb.org/FormCenter/Planning-Development-Code-Enforcement-Di-5/Complaint-Form-44"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.covb.org/249/Code-Enforcement",
+     "title": "City of Vero Beach: Code Enforcement"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-vero-beach-police",
+   "name": "Vero Beach Police Department",
+   "kind": "police",
+   "level": "municipality",
+   "jurisdiction": "us-fl-vero-beach",
+   "parent": "us-fl-vero-beach-city",
+   "website": "https://www.vbpd.org",
+   "summary": "City police, including a communications centre answering 911 and non-emergency calls and a parking enforcement unit.",
+   "contact": {
+    "phone": "+1 772 978 4600",
+    "address": "1055 20th St, Vero Beach, FL 32960",
+    "contact_url": "https://www.vbpd.org/contact.html"
+   },
+   "digital": [
+    {
+     "name": "Public records request",
+     "kind": "form",
+     "url": "https://www.vbpd.org/public-records-request.html"
+    },
+    {
+     "name": "Alarm permits",
+     "kind": "portal",
+     "url": "https://cityalarmpermit.com/fams/Citizen/City/VeroBeach/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.vbpd.org/contact.html",
+     "title": "Vero Beach Police Department: Contact"
+    },
+    {
+     "url": "https://www.vbpd.org/divisions.html",
+     "title": "Vero Beach Police Department: Divisions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-vero-beach-city-clerk",
+   "name": "Vero Beach Office of the City Clerk",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-fl-vero-beach",
+   "parent": "us-fl-vero-beach-city",
+   "website": "https://www.covb.org/155/City-Clerk",
+   "summary": "Keeps council records and official documents, handles public records requests and serves as supervisor of elections for city elections.",
+   "contact": {
+    "phone": "+1 772 978 4700",
+    "address": "1053 20th Place, Vero Beach, FL 32960"
+   },
+   "sources": [
+    {
+     "url": "https://www.covb.org/155/City-Clerk",
+     "title": "City of Vero Beach: City Clerk"
+    },
+    {
+     "url": "https://www.covb.org/351/Public-Records-Request",
+     "title": "City of Vero Beach: Public records request"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-vero-beach-recreation",
+   "name": "Vero Beach Recreation Department",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-fl-vero-beach",
+   "parent": "us-fl-vero-beach-city",
+   "website": "https://www.covb.org/206/Recreation-Department",
+   "summary": "Runs city parks and beach parks, such as Humiston, Jaycee and South Beach parks.",
+   "contact": {
+    "phone": "+1 772 978 5151",
+    "address": "City Hall, 1053 20th Place, Vero Beach, FL 32960"
+   },
+   "sources": [
+    {
+     "url": "https://www.covb.org/210/City-Parks-Information",
+     "title": "City of Vero Beach: City parks information"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-fl-vero-beach-solid-waste",
+   "topic": "trash",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Garbage twice a week: Monday and Thursday east of the railroad, Tuesday and Friday west. Yard trash on Wednesdays. Special pickups on request, billed on the utility bill.",
+   "how": "Put trash out no earlier than 5 p.m. the day before and no later than 6 a.m. on collection day.",
+   "url": "https://www.covb.org/309/Residential-Services",
+   "fees": "Special pickup $5.70 a cubic yard, $45 minimum.",
+   "sources": [
+    {
+     "url": "https://www.covb.org/309/Residential-Services",
+     "title": "City of Vero Beach: Solid Waste Residential Services"
+    },
+    {
+     "url": "https://www.covb.org/DocumentCenter/View/8847/Solid-Waste-Collection-Services-Informational-Flyer-November-2025",
+     "title": "City of Vero Beach: Solid waste collection services flyer (November 2025)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-wm",
+   "topic": "trash",
+   "audience": [
+    "person"
+   ],
+   "what": "Recycling in Vero Beach is collected once a week by WM under contract with the county Solid Waste Disposal District.",
+   "how": "Find your recycling day on the county route schedule.",
+   "url": "https://gisportal.ircgov.com/irc-swdd/garbage-recycle.html",
+   "sources": [
+    {
+     "url": "https://www.covb.org/309/Residential-Services",
+     "title": "City of Vero Beach: Solid Waste Residential Services"
+    },
+    {
+     "url": "https://www.covb.org/DocumentCenter/View/8847/Solid-Waste-Collection-Services-Informational-Flyer-November-2025",
+     "title": "City of Vero Beach: Solid waste collection services flyer (November 2025)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-swdd",
+   "topic": "trash",
+   "audience": [
+    "person"
+   ],
+   "what": "Household hazardous waste (paint, pesticides, batteries, tyres, oil) goes to the county landfill or transfer station.",
+   "url": "https://indianriver.gov/services/solid_waste_disposal_district/residential_waste.php",
+   "sources": [
+    {
+     "url": "https://www.covb.org/DocumentCenter/View/8847/Solid-Waste-Collection-Services-Informational-Flyer-November-2025",
+     "title": "City of Vero Beach: Solid waste collection services flyer (November 2025)"
+    },
+    {
+     "url": "https://www.covb.org/309/Residential-Services",
+     "title": "City of Vero Beach: Solid Waste Residential Services"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-fpl",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Electricity in Vero Beach comes from Florida Power & Light, which bought the city's electric system in December 2018. Report outages to FPL.",
+   "how": "FPL outages: (800) 468-8243.",
+   "url": "https://www.fpl.com",
+   "sources": [
+    {
+     "url": "https://newsroom.fpl.com/2018-06-05-FPL-receives-final-approval-to-purchase-the-City-of-Vero-Beach-electric-system-and-welcome-35-000-new-customers-this-fall",
+     "title": "FPL newsroom, 5 June 2018: final approval to buy the City of Vero Beach electric system"
+    },
+    {
+     "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2018/12-17-2018-161654643",
+     "title": "NextEra Energy, 17 December 2018: FPL completes purchase of Vero Beach electric utility"
+    },
+    {
+     "url": "https://www.covb.org/170/Customer-Service-Water-and-Sewer",
+     "title": "City of Vero Beach: Customer Service, Water and Sewer"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-vero-beach-utilities",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "City water: apply for service, pay bills and report problems. Some addresses are on county water; check with the lookup.",
+   "url": "https://www.covb.org/170/Customer-Service-Water-and-Sewer",
+   "sources": [
+    {
+     "url": "https://www.covb.org/170/Customer-Service-Water-and-Sewer",
+     "title": "City of Vero Beach: Customer Service, Water and Sewer"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-vero-beach-utilities",
+   "topic": "sewer",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "City sewer service, including the septic tank effluent pump (STEP) system.",
+   "url": "https://www.covb.org/170/Customer-Service-Water-and-Sewer",
+   "sources": [
+    {
+     "url": "https://www.covb.org/170/Customer-Service-Water-and-Sewer",
+     "title": "City of Vero Beach: Customer Service, Water and Sewer"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fcc",
+   "topic": "internet",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "No city or state page names the internet providers here. The FCC National Broadband Map shows the fixed and mobile providers reported at each address.",
+   "url": "https://broadbandmap.fcc.gov/",
+   "sources": [
+    {
+     "url": "https://help.bdc.fcc.gov/hc/en-us/articles/10467446103579-How-to-Use-the-FCC-s-National-Broadband-Map",
+     "title": "FCC: How to use the FCC's National Broadband Map"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-vero-beach-police",
+   "topic": "police",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "City police. Call 911 in an emergency; the department's main line is (772) 978-4600.",
+   "url": "https://www.vbpd.org/contact.html",
+   "sources": [
+    {
+     "url": "https://www.vbpd.org/contact.html",
+     "title": "Vero Beach Police Department: Contact"
+    },
+    {
+     "url": "https://www.vbpd.org/divisions.html",
+     "title": "Vero Beach Police Department: Divisions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-vero-beach-police",
+   "topic": "parking",
+   "audience": [
+    "person"
+   ],
+   "what": "The Parking Enforcement Unit enforces state and local parking laws on the mainland and beachside within city limits.",
+   "url": "https://www.vbpd.org/parking.html",
+   "sources": [
+    {
+     "url": "https://www.vbpd.org/divisions.html",
+     "title": "Vero Beach Police Department: Divisions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-fire-rescue",
+   "topic": "fire",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The city website lists no fire department of its own. Indian River County Fire Rescue serves the county; a 2003 county report says fire and EMS are provided countywide except in Indian River Shores.",
+   "url": "https://www.indianriver.gov/services/emergency_services/fire_rescue/index.php",
+   "sources": [
+    {
+     "url": "https://www.indianriver.gov/services/emergency_services/fire_rescue/index.php",
+     "title": "Indian River County: Fire Rescue"
+    },
+    {
+     "url": "https://indianriver.gov/Interlocal%20Service%20Delivery%20Agreement%20Report.pdf",
+     "title": "Indian River County: Interlocal Service Delivery Agreement Report (23 December 2003)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-emergency-management",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The city points residents to Indian River County Emergency Management for disaster information. Sign up for Alert Indian River.",
+   "url": "https://indianriver.gov/services/emergency_services/emergency_management/index.php",
+   "sources": [
+    {
+     "url": "https://www.covb.org/350/Hurricane-Disaster-Preparedness",
+     "title": "City of Vero Beach: Hurricane and disaster preparedness"
+    },
+    {
+     "url": "https://indianriver.gov/services/emergency_services/emergency_management/index.php",
+     "title": "Indian River County: Emergency Management"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-vero-beach-public-works",
+   "topic": "roads",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The city's request line for streets, traffic, stormwater and right-of-way problems; it also issues right-of-way permits.",
+   "url": "https://www.covb.org/577/Submit-a-Service-Request",
+   "sources": [
+    {
+     "url": "https://www.covb.org/279/Public-Works-Department",
+     "title": "City of Vero Beach: Public Works Department"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-vero-beach-public-works",
+   "topic": "open_data",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "City GIS maps, run by the Public Works GIS Division.",
+   "url": "https://covb.maps.arcgis.com/apps/instant/filtergallery/index.html?appid=9f308a4a69714c45a62c07b4f30a88e3",
+   "sources": [
+    {
+     "url": "https://www.covb.org/279/Public-Works-Department",
+     "title": "City of Vero Beach: Public Works Department"
+    },
+    {
+     "url": "https://www.covb.org/248/Planning-Development",
+     "title": "City of Vero Beach: Planning and Development"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-building",
+   "topic": "building_permit",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The city shares the county's Building Department: building permits and inspections in Vero Beach come from Indian River County. City site plan, historic or code compliance approval is needed first.",
+   "url": "https://indianriver.gov/services/building_and_facilities_services/building_division/index.php",
+   "sources": [
+    {
+     "url": "https://www.covb.org/152/Building-Department",
+     "title": "City of Vero Beach: Building Department"
+    },
+    {
+     "url": "https://indianriver.gov/services/building_and_facilities_services/building_division/index.php",
+     "title": "Indian River County: Building Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-vero-beach-planning",
+   "topic": "zoning",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Keeps the official zoning map and the zoning rules (Chapters 61 and 62 of the city code), and checks that building permits match them.",
+   "url": "https://www.covb.org/616/Zoning-Land-Development-Regulations",
+   "sources": [
+    {
+     "url": "https://www.covb.org/248/Planning-Development",
+     "title": "City of Vero Beach: Planning and Development"
+    },
+    {
+     "url": "https://www.covb.org/616/Zoning-Land-Development-Regulations",
+     "title": "City of Vero Beach: Zoning and land development regulations"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-vero-beach-planning",
+   "topic": "business_license",
+   "audience": [
+    "company"
+   ],
+   "what": "Issues the city's local business tax receipts, payable each year from 1 July to 30 September.",
+   "url": "https://www.covb.org/248/Planning-Development",
+   "sources": [
+    {
+     "url": "https://www.covb.org/248/Planning-Development",
+     "title": "City of Vero Beach: Planning and Development"
+    },
+    {
+     "url": "https://services.irctax.com/hc/en-us/articles/41504484978963-Local-Business-Tax-Receipt-Overview",
+     "title": "Indian River County Tax Collector: Local business tax receipt overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-vero-beach-code-enforcement",
+   "topic": "code_enforcement",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "City code enforcement, with north and south zone officers and an online complaint form.",
+   "url": "https://www.covb.org/249/Code-Enforcement",
+   "sources": [
+    {
+     "url": "https://www.covb.org/249/Code-Enforcement",
+     "title": "City of Vero Beach: Code Enforcement"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-vero-beach-city-clerk",
+   "topic": "public_records",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The City Clerk is the city's custodian of public records.",
+   "how": "Phone 772-978-4700.",
+   "url": "https://www.covb.org/351/Public-Records-Request",
+   "sources": [
+    {
+     "url": "https://www.covb.org/351/Public-Records-Request",
+     "title": "City of Vero Beach: Public records request"
+    },
+    {
+     "url": "https://www.covb.org/155/City-Clerk",
+     "title": "City of Vero Beach: City Clerk"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-vero-beach-city-clerk",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Runs city elections and referenda as the city's supervisor of elections; council candidates file here. Voter registration and mail ballots are handled by the county Supervisor of Elections.",
+   "url": "https://www.covb.org/161/Election-Information",
+   "sources": [
+    {
+     "url": "https://www.covb.org/155/City-Clerk",
+     "title": "City of Vero Beach: City Clerk"
+    },
+    {
+     "url": "https://www.covb.org/161/Election-Information",
+     "title": "City of Vero Beach: Election information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-supervisor-of-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Mail ballot requests for city voters go to the Indian River County elections office (772-226-4700).",
+   "url": "https://www.voteindianriver.gov/VOTE-BY-MAIL",
+   "sources": [
+    {
+     "url": "https://www.covb.org/161/Election-Information",
+     "title": "City of Vero Beach: Election information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-vero-beach-recreation",
+   "topic": "parks",
+   "audience": [
+    "person"
+   ],
+   "what": "City parks and beaches, including Humiston, Jaycee and South Beach parks and an off-leash dog park.",
+   "url": "https://www.covb.org/210/City-Parks-Information",
+   "sources": [
+    {
+     "url": "https://www.covb.org/210/City-Parks-Information",
+     "title": "City of Vero Beach: City parks information"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ]
+}

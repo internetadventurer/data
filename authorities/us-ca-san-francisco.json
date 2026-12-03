@@ -1,0 +1,1223 @@
+{
+ "jurisdiction": {
+  "id": "us-ca-san-francisco",
+  "name": "City and County of San Francisco",
+  "level": "municipality",
+  "cc": "US",
+  "parent": "us-ca",
+  "admin_name": "City and County",
+  "summary": "A consolidated city and county. The Board of Supervisors legislates; city departments run water, sewer and some power (SFPUC), police, fire, permits and transit. PG&E delivers electricity and gas; CleanPowerSF is the default electricity supplier.",
+  "website": "https://www.sf.gov"
+ },
+ "authorities": [
+  {
+   "id": "us-ca-san-francisco-bos",
+   "name": "San Francisco Board of Supervisors",
+   "kind": "legislature",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "website": "https://www.sf.gov/departments--board-supervisors",
+   "summary": "The legislative branch of the City and County of San Francisco: 11 members, each elected on a non-partisan basis from a district.",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/about-board-of-supervisors",
+     "title": "SF.gov: About the Board of Supervisors"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-311",
+   "name": "SF311 Customer Service Center",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "website": "https://www.sf.gov/departments--311-customer-service-center",
+   "summary": "The city's service line, open 24 hours a day by phone, web and app.",
+   "contact": {
+    "phone": "+1 415 701 2311",
+    "hours": "24 hours a day, every day"
+   },
+   "digital": [
+    {
+     "name": "311 online services",
+     "kind": "portal",
+     "url": "https://www.sf.gov/topics--311-online-services/"
+    },
+    {
+     "name": "SF311 app",
+     "kind": "app",
+     "url": "https://sf.gov/sf311-mobile-app"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--311-customer-service-center",
+     "title": "SF.gov: 311 Customer Service Center"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-public-works",
+   "name": "San Francisco Public Works",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "summary": "Repairs streets and sewers, including potholes, through its street and sewer repair programme.",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/report-pothole-and-street-issues",
+     "title": "SF.gov: Report pothole and street issues"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-recology",
+   "name": "Recology (Recology Sunset Scavenger and Recology Golden Gate)",
+   "kind": "provider",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "website": "https://www.recology.com/recology-san-francisco/",
+   "summary": "The licensed collectors of garbage, recycling and compost in San Francisco.",
+   "contact": {
+    "phone": "+1 415 330 1300",
+    "email": "customerservice@recologySF.com",
+    "address": "250 Executive Park Blvd., Suite 2100, San Francisco, CA 94134"
+   },
+   "digital": [
+    {
+     "name": "Collection calendar",
+     "kind": "lookup",
+     "url": "https://www.recology.com/recology-san-francisco/collection-calendar/"
+    },
+    {
+     "name": "Bulky item collection",
+     "kind": "form",
+     "url": "https://www.recology.com/recology-san-francisco/bulky-item-collection/"
+    },
+    {
+     "name": "Pay garbage bill",
+     "kind": "payment",
+     "url": "https://www.recology.com/bill-pay/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sf.gov/respond-notice-subscribe-mandatory-refuse-collection-service",
+     "title": "SF.gov: Respond to a notice to subscribe for mandatory refuse collection service"
+    },
+    {
+     "url": "https://www.recology.com/recology-san-francisco/contact/",
+     "title": "Recology San Francisco: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-sfpuc",
+   "name": "San Francisco Public Utilities Commission",
+   "kind": "utility",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "local_name": "SFPUC",
+   "website": "https://www.sfpuc.gov",
+   "summary": "City-owned water, sewer and power utility (Hetch Hetchy Power), and the CleanPowerSF electricity programme.",
+   "contact": {
+    "phone": "+1 415 551 3000",
+    "email": "CustomerService@sfwater.org",
+    "address": "525 Golden Gate Ave, San Francisco, CA 94102",
+    "hours": "Phone and email 8 am to 5 pm (Wednesdays 9 am); in person 9 am to 4:30 pm",
+    "contact_url": "https://www.sfpuc.gov/about-us/contact-us"
+   },
+   "digital": [
+    {
+     "name": "Water account",
+     "kind": "portal",
+     "url": "https://myaccount-water.sfpuc.org/"
+    },
+    {
+     "name": "Power account",
+     "kind": "portal",
+     "url": "https://myaccount-power.sfwater.org/portal/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sfpuc.gov/about-us/contact-us",
+     "title": "SFPUC: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-cleanpowersf",
+   "name": "CleanPowerSF",
+   "kind": "utility",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "parent": "us-ca-san-francisco-sfpuc",
+   "website": "https://www.cleanpowersf.org",
+   "summary": "Not-for-profit electricity supply programme of the SFPUC. Customers are enrolled automatically and may opt out; PG&E delivers the power and sends the bill.",
+   "contact": {
+    "phone": "+1 415 554 0773",
+    "email": "CleanPowerSF@sfwater.org",
+    "address": "525 Golden Gate Ave., San Francisco, CA 94102",
+    "hours": "Monday to Friday, 8 a.m. to 5 p.m."
+   },
+   "digital": [
+    {
+     "name": "Opt out",
+     "kind": "form",
+     "url": "https://www.cleanpowersf.org/optout"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://cleanpowersf.org/faq",
+     "title": "CleanPowerSF: Frequently asked questions"
+    },
+    {
+     "url": "https://www.sfpuc.gov/about-us/contact-us",
+     "title": "SFPUC: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-technology",
+   "name": "San Francisco Department of Technology",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "website": "https://www.sf.gov/departments--department-technology/",
+   "summary": "Runs San Francisco Digital Equity, including Fiber to Housing and free #SFWiFi.",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/san-francisco-digital-equity",
+     "title": "SF.gov: San Francisco Digital Equity"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-police",
+   "name": "San Francisco Police Department",
+   "kind": "police",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "local_name": "SFPD",
+   "website": "https://www.sanfranciscopolice.org",
+   "summary": "City police.",
+   "contact": {
+    "phone": "+1 415 553 0123",
+    "address": "1245 3rd Street, San Francisco, CA 94158"
+   },
+   "digital": [
+    {
+     "name": "Police reports",
+     "kind": "portal",
+     "url": "https://www.sanfranciscopolice.org/get-service/police-reports"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sanfranciscopolice.org/sfpd-non-emergency-number",
+     "title": "SFPD: Non-emergency number"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-fire",
+   "name": "San Francisco Fire Department",
+   "kind": "fire",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "local_name": "SFFD",
+   "website": "https://sf-fire.org",
+   "summary": "City fire department.",
+   "contact": {
+    "phone": "+1 415 558 3200",
+    "address": "698 2nd Street, San Francisco, CA 94107",
+    "hours": "Monday to Friday, 8:00 a.m. to 5:00 p.m."
+   },
+   "digital": [
+    {
+     "name": "Report a fire safety concern",
+     "kind": "form",
+     "url": "https://sf-fire.org/report-fire-safety-concerns-complaints"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://sf-fire.org/contact-us/hq",
+     "title": "San Francisco Fire Department: Headquarters"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-dem",
+   "name": "San Francisco Department of Emergency Management",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "local_name": "DEM",
+   "website": "https://www.sf.gov/departments--department-emergency-management",
+   "summary": "Runs the city's 911 dispatch centre and large-scale emergency operations, and the AlertSF notification system.",
+   "contact": {
+    "address": "1011 Turk Street, San Francisco, CA 94102",
+    "contact_url": "https://sf.gov/information/contact-department-emergency-management"
+   },
+   "digital": [
+    {
+     "name": "AlertSF",
+     "kind": "alerts",
+     "url": "https://www.sf.gov/sign-up-for-alertsf/",
+     "notes": "Or text your ZIP code to 888-777."
+    },
+    {
+     "name": "ReadySF",
+     "kind": "guide",
+     "url": "https://www.sf.gov/ReadySF"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--department-emergency-management",
+     "title": "SF.gov: Department of Emergency Management"
+    },
+    {
+     "url": "https://www.sf.gov/information--be-know-official-emergency-alerts",
+     "title": "SF.gov: Be in the know with official emergency alerts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-superior-court",
+   "name": "Superior Court of California, County of San Francisco",
+   "kind": "court",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "website": "https://sf.courts.ca.gov",
+   "summary": "The trial court for San Francisco, at the Civic Center Courthouse, the Hall of Justice, the Polk Street Annex and the Juvenile Justice Center.",
+   "contact": {
+    "phone": "+1 415 551 4000",
+    "address": "Civic Center Courthouse, 400 McAllister Street, San Francisco, CA 94102"
+   },
+   "digital": [
+    {
+     "name": "Case information",
+     "kind": "lookup",
+     "url": "https://sf.courts.ca.gov/online-services/case-information"
+    },
+    {
+     "name": "E-filing",
+     "kind": "portal",
+     "url": "https://sf.courts.ca.gov/online-services/e-filing"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://sf.courts.ca.gov/general-information/locations-contact-information",
+     "title": "Superior Court of California, County of San Francisco: Locations and contact information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-dbi",
+   "name": "San Francisco Department of Building Inspection",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "local_name": "DBI",
+   "website": "https://www.sf.gov/departments--department-building-inspection",
+   "summary": "Approves plans and issues permits for all construction in San Francisco, inspects buildings, enforces building and housing codes and keeps building records.",
+   "contact": {
+    "phone": "+1 628 652 3200",
+    "email": "dbicustomerservice@sfgov.org",
+    "address": "49 South Van Ness Avenue, San Francisco, CA 94103",
+    "hours": "Monday 9:00 am to 5:00 pm; Tuesday to Friday 8:00 am to 5:00 pm"
+   },
+   "digital": [
+    {
+     "name": "PermitSF",
+     "kind": "portal",
+     "url": "https://sanfranciscoca.portal.opengov.com/",
+     "notes": "From 14 September 2026 most over-the-counter permits are only here."
+    },
+    {
+     "name": "Report a building problem",
+     "kind": "form",
+     "url": "https://www.sf.gov/report-building-problem/"
+    },
+    {
+     "name": "Public records (NextRequest)",
+     "kind": "portal",
+     "url": "https://sanfrancisco.nextrequest.com/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--department-building-inspection",
+     "title": "SF.gov: Department of Building Inspection"
+    },
+    {
+     "url": "https://www.sf.gov/departments--department-building-inspection--code-enforcement-dbi",
+     "title": "SF.gov: Code Enforcement at DBI"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-planning",
+   "name": "San Francisco Planning Department",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "website": "https://sfplanning.org",
+   "summary": "City planning and zoning; runs the Property Information Map and the Office of Short-Term Rentals.",
+   "contact": {
+    "phone": "+1 628 652 7300",
+    "email": "pic@sfgov.org",
+    "contact_url": "https://sfplanning.org/location"
+   },
+   "digital": [
+    {
+     "name": "Property Information Map",
+     "kind": "lookup",
+     "url": "https://sfplanninggis.org/pim/",
+     "notes": "Zoning by address or block and lot."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://sfplanning.org/resource/find-my-zoning",
+     "title": "SF Planning: Find my zoning"
+    },
+    {
+     "url": "https://sfplanning.org/office-short-term-rentals",
+     "title": "SF Planning: Office of Short-Term Rentals"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-ostr",
+   "name": "San Francisco Office of Short-Term Rentals",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "parent": "us-ca-san-francisco-planning",
+   "local_name": "OSTR",
+   "website": "https://sfplanning.org/office-short-term-rentals",
+   "summary": "Registers short-term rental hosts and enforces the city's short-term residential rental rules.",
+   "contact": {
+    "phone": "+1 628 652 7599",
+    "email": "shorttermrentals@sfgov.org"
+   },
+   "digital": [
+    {
+     "name": "Become a certified host",
+     "kind": "form",
+     "url": "https://sfplanning.org/str/become-certified-host"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://sfplanning.org/office-short-term-rentals",
+     "title": "SF Planning: Office of Short-Term Rentals"
+    },
+    {
+     "url": "https://www.sf.gov/guide-opening-short-term-residential-rental",
+     "title": "SF.gov: Guide to opening a short-term residential rental"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-treasurer",
+   "name": "San Francisco Office of the Treasurer and Tax Collector",
+   "kind": "tax_authority",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "website": "https://sftreasurer.org",
+   "summary": "Registers businesses and collects city taxes, including property tax and the transient occupancy tax.",
+   "contact": {
+    "address": "City Hall, 1 Dr. Carlton B. Goodlett Place, Room 140, San Francisco, CA 94102",
+    "hours": "Monday to Friday, 8 a.m. to 5 p.m.; walk-in help until 4 p.m.",
+    "contact_url": "https://sftreasurer.org/help-center"
+   },
+   "digital": [
+    {
+     "name": "Register a business",
+     "kind": "form",
+     "url": "https://etaxstatement.sfgov.org/NewBusinessRegistration/application"
+    },
+    {
+     "name": "Property tax payment portal",
+     "kind": "payment",
+     "url": "https://sanfrancisco-ca.county-taxes.com/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://sftreasurer.org/business/register-business",
+     "title": "SF Treasurer and Tax Collector: Register a business"
+    },
+    {
+     "url": "https://sftreasurer.org/payments/property-tax-payment",
+     "title": "SF Treasurer and Tax Collector: Property tax payment"
+    },
+    {
+     "url": "https://sftreasurer.org/business/taxes-fees/transient-occupancy-tax-tot",
+     "title": "SF Treasurer and Tax Collector: Transient occupancy tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-assessor-recorder",
+   "name": "San Francisco Office of the Assessor-Recorder",
+   "kind": "elected_office",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "website": "https://www.sf.gov/departments--assessor-recorder",
+   "summary": "Values taxable property, records documents about marriage, real property and business, and administers the transfer tax.",
+   "contact": {
+    "phone": "+1 628 652 8100",
+    "email": "assessor@sfgov.org",
+    "address": "City Hall, 1 Dr. Carlton B. Goodlett Place, Room 190, San Francisco, CA 94102",
+    "hours": "8:00 am to 5:00 pm; document recording 8:00 am to 4:00 pm"
+   },
+   "digital": [
+    {
+     "name": "Community portal",
+     "kind": "portal",
+     "url": "https://www.sf.gov/asr-community-portal/"
+    },
+    {
+     "name": "Public records request",
+     "kind": "form",
+     "url": "https://www.sf.gov/public-records-request"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--assessor-recorder",
+     "title": "SF.gov: Assessor-Recorder"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-elections",
+   "name": "San Francisco Department of Elections",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "website": "https://www.sf.gov/departments--department-elections",
+   "summary": "Runs elections for the City and County of San Francisco.",
+   "contact": {
+    "phone": "+1 415 558 6100",
+    "email": "sfvote@sfgov.org",
+    "address": "City Hall, 1 Dr. Carlton B. Goodlett Place, Room 48, San Francisco, CA 94102",
+    "hours": "Monday to Friday, 8:00 am to 5:00 pm"
+   },
+   "digital": [
+    {
+     "name": "Voter portal",
+     "kind": "portal",
+     "url": "https://sfelections.org/tools/portal/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--department-elections",
+     "title": "SF.gov: Department of Elections"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-sfmta",
+   "name": "San Francisco Municipal Transportation Agency",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "local_name": "SFMTA",
+   "website": "https://www.sfmta.com",
+   "summary": "Runs Muni and handles parking citations, permits, enforcement and regulated mobility such as taxis and shared bikes and scooters.",
+   "contact": {
+    "phone": "+1 415 701 2311",
+    "address": "SFMTA Customer Service Center, 11 South Van Ness Avenue, San Francisco",
+    "contact_url": "https://www.sfmta.com/contact-us"
+   },
+   "sources": [
+    {
+     "url": "https://www.sfmta.com/contact-us",
+     "title": "SFMTA: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-recpark",
+   "name": "San Francisco Recreation and Parks",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "website": "https://recpark.sf.gov",
+   "summary": "Runs the city's parks, recreation programmes and park permits and reservations.",
+   "contact": {
+    "phone": "+1 415 831 2700",
+    "address": "McLaren Lodge, Golden Gate Park, 501 Stanyan Street, San Francisco, CA 94117"
+   },
+   "digital": [
+    {
+     "name": "Permits and reservations",
+     "kind": "portal",
+     "url": "https://recpark.sf.gov/387/PERMITS-RESERVATIONS"
+    },
+    {
+     "name": "Find a program",
+     "kind": "portal",
+     "url": "https://recpark.sf.gov/386/FIND-A-PROGRAM"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://recpark.sf.gov/1247/Contact-Us--Permits-Reservations",
+     "title": "SF Recreation and Parks: Contact us, permits and reservations"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-sfusd",
+   "name": "San Francisco Unified School District",
+   "kind": "district",
+   "level": "special_district",
+   "jurisdiction": "us-ca-san-francisco",
+   "local_name": "SFUSD",
+   "website": "https://www.sfusd.edu",
+   "summary": "Public school district for San Francisco.",
+   "contact": {
+    "phone": "+1 415 241 6000",
+    "address": "555 Franklin Street, San Francisco, CA 94102"
+   },
+   "digital": [
+    {
+     "name": "Enroll in SFUSD",
+     "kind": "guide",
+     "url": "https://www.sfusd.edu/schools/enroll"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sfusd.edu/about-sfusd/contact-us",
+     "title": "SFUSD: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-datasf",
+   "name": "DataSF (Office of the Chief Data Officer)",
+   "kind": "agency",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "website": "https://www.sf.gov/departments--city-administrator--datasf",
+   "summary": "The city's data office, under the City Administrator; runs the open data portal.",
+   "contact": {
+    "email": "support@datasf.org"
+   },
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--city-administrator--datasf",
+     "title": "SF.gov: DataSF"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-ca-san-francisco-311",
+   "topic": "roads",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The citizen request line: report potholes, street, sidewalk, streetlight and sign problems and more, by phone, online or in the app, and track them.",
+   "how": "Call 311 (415-701-2311 from outside San Francisco).",
+   "url": "https://www.sf.gov/topics--311-online-services/",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--311-customer-service-center",
+     "title": "SF.gov: 311 Customer Service Center"
+    },
+    {
+     "url": "https://www.sf.gov/report-pothole-and-street-issues",
+     "title": "SF.gov: Report pothole and street issues"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-public-works",
+   "topic": "roads",
+   "audience": [
+    "person"
+   ],
+   "what": "Repairs potholes and other pavement defects; typical response is 3 calendar days after a 311 report.",
+   "url": "https://www.sf.gov/report-pothole-and-street-issues",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/report-pothole-and-street-issues",
+     "title": "SF.gov: Report pothole and street issues"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-recology",
+   "topic": "trash",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Recology Sunset Scavenger and Recology Golden Gate are the licensed collectors. Owners of occupied buildings must subscribe to refuse collection and pay for it (Health Code Article 6).",
+   "how": "Mandatory Refuse Service Program: 415-252-3872.",
+   "url": "https://www.recology.com/recology-san-francisco/collection-calendar/",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/respond-notice-subscribe-mandatory-refuse-collection-service",
+     "title": "SF.gov: Respond to a notice to subscribe for mandatory refuse collection service"
+    },
+    {
+     "url": "https://www.recology.com/recology-san-francisco/contact/",
+     "title": "Recology San Francisco: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-sfpuc",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "City water service: accounts, bills and service. For water emergencies call 311.",
+   "url": "https://www.sfpuc.gov/about-us/contact-us",
+   "sources": [
+    {
+     "url": "https://www.sfpuc.gov/about-us/contact-us",
+     "title": "SFPUC: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-sfpuc",
+   "topic": "sewer",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "City sewer service. For sewer emergencies call 311.",
+   "url": "https://www.sfpuc.gov/about-us/contact-us",
+   "sources": [
+    {
+     "url": "https://www.sfpuc.gov/about-us/contact-us",
+     "title": "SFPUC: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-sfpuc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Hetch Hetchy Power serves some customers directly (power customer service 415-551-4720).",
+   "url": "https://www.sfpuc.gov/about-us/contact-us",
+   "sources": [
+    {
+     "url": "https://www.sfpuc.gov/about-us/contact-us",
+     "title": "SFPUC: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-cleanpowersf",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Default electricity supplier for San Francisco customers under California's community choice law; customers can opt out to PG&E supply.",
+   "url": "https://cleanpowersf.org/faq",
+   "fees": "Opt-out is free in the enrolment period or first 60 days; after that $5 residential, $25 non-residential (not charged to CARE or FERA customers).",
+   "sources": [
+    {
+     "url": "https://cleanpowersf.org/faq",
+     "title": "CleanPowerSF: Frequently asked questions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-pge",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Delivers electricity, bills customers, turns service on and off, maintains power lines and responds to outages, including for CleanPowerSF customers.",
+   "url": "https://www.pge.com",
+   "sources": [
+    {
+     "url": "https://cleanpowersf.org/faq",
+     "title": "CleanPowerSF: Frequently asked questions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-pge",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Provides natural gas service in San Francisco.",
+   "url": "https://www.pge.com",
+   "sources": [
+    {
+     "url": "https://cleanpowersf.org/faq",
+     "title": "CleanPowerSF: Frequently asked questions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-technology",
+   "topic": "internet",
+   "audience": [
+    "person"
+   ],
+   "what": "Runs city digital equity programmes: Fiber to Housing (free in-unit internet in affordable housing) and free #SFWiFi in selected areas and parks. The city page names no commercial providers.",
+   "url": "https://www.sf.gov/san-francisco-digital-equity",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/san-francisco-digital-equity",
+     "title": "SF.gov: San Francisco Digital Equity"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fcc",
+   "topic": "internet",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "For the full list of internet providers at an address, use the FCC National Broadband Map.",
+   "url": "https://broadbandmap.fcc.gov/",
+   "sources": [
+    {
+     "url": "https://help.bdc.fcc.gov/hc/en-us/articles/10467446103579-How-to-Use-the-FCC-s-National-Broadband-Map",
+     "title": "FCC: How to use the FCC's National Broadband Map"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-police",
+   "topic": "police",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "City police. Call 911 for emergencies; the non-emergency line is 415-553-0123.",
+   "url": "https://www.sanfranciscopolice.org/sfpd-non-emergency-number",
+   "sources": [
+    {
+     "url": "https://www.sanfranciscopolice.org/sfpd-non-emergency-number",
+     "title": "SFPD: Non-emergency number"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-fire",
+   "topic": "fire",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "City fire department. Call or text 911 in an emergency; non-emergencies go to 311.",
+   "url": "https://sf-fire.org",
+   "sources": [
+    {
+     "url": "https://sf-fire.org/contact-us/hq",
+     "title": "San Francisco Fire Department: Headquarters"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-dem",
+   "topic": "emergency",
+   "audience": [
+    "person"
+   ],
+   "what": "Runs the city's 911 dispatch centre.",
+   "url": "https://www.sf.gov/departments--department-emergency-management",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--department-emergency-management",
+     "title": "SF.gov: Department of Emergency Management"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-dem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Plans for, responds to and helps recover from emergencies and disasters. Sign up for AlertSF by texting your ZIP code to 888-777.",
+   "url": "https://www.sf.gov/sign-up-for-alertsf/",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--department-emergency-management",
+     "title": "SF.gov: Department of Emergency Management"
+    },
+    {
+     "url": "https://www.sf.gov/information--be-know-official-emergency-alerts",
+     "title": "SF.gov: Be in the know with official emergency alerts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-superior-court",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "State trial court for San Francisco; case information and e-filing online.",
+   "url": "https://sf.courts.ca.gov",
+   "sources": [
+    {
+     "url": "https://sf.courts.ca.gov/general-information/locations-contact-information",
+     "title": "Superior Court of California, County of San Francisco: Locations and contact information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-dbi",
+   "topic": "building_permit",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Building permits and inspections for all construction in San Francisco.",
+   "url": "https://sanfranciscoca.portal.opengov.com/",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--department-building-inspection",
+     "title": "SF.gov: Department of Building Inspection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-dbi",
+   "topic": "code_enforcement",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Investigates complaints of building and housing code violations and requires owners to fix them.",
+   "how": "Code Enforcement: 628-652-3430, dbi.codeenforcement@sfgov.org.",
+   "url": "https://www.sf.gov/report-building-problem/",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--department-building-inspection--code-enforcement-dbi",
+     "title": "SF.gov: Code Enforcement at DBI"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-dbi",
+   "topic": "public_records",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Building records (plans, permit applications, job cards) and other public records requests through NextRequest.",
+   "url": "https://sanfrancisco.nextrequest.com/",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--department-building-inspection",
+     "title": "SF.gov: Department of Building Inspection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-planning",
+   "topic": "zoning",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Find the zoning of any parcel on the Property Information Map; the Planning counter answers questions.",
+   "url": "https://sfplanninggis.org/pim/",
+   "sources": [
+    {
+     "url": "https://sfplanning.org/resource/find-my-zoning",
+     "title": "SF Planning: Find my zoning"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-ostr",
+   "topic": "short_term_rental",
+   "audience": [
+    "person"
+   ],
+   "what": "Hosts must be permanent residents living in the unit at least 275 nights a year, register with the Office of Short-Term Rentals and hold a business registration. Unhosted stays are generally limited to 90 nights a year. Approved hosts file quarterly reports.",
+   "how": "Certificates are valid for two years; $500,000 liability insurance is required unless the platform provides it.",
+   "url": "https://www.sf.gov/guide-opening-short-term-residential-rental",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/guide-opening-short-term-residential-rental",
+     "title": "SF.gov: Guide to opening a short-term residential rental"
+    },
+    {
+     "url": "https://sfplanning.org/office-short-term-rentals",
+     "title": "SF Planning: Office of Short-Term Rentals"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-treasurer",
+   "topic": "business_license",
+   "audience": [
+    "company"
+   ],
+   "what": "Everyone doing business in San Francisco must register within 30 days of starting, and renew each year by 31 May.",
+   "url": "https://sftreasurer.org/business/register-business",
+   "fees": "Based on San Francisco gross receipts or payroll; for 2026-27 from $55 (gross receipts up to $100,000), each including a $4 state fee.",
+   "sources": [
+    {
+     "url": "https://sftreasurer.org/business/register-business",
+     "title": "SF Treasurer and Tax Collector: Register a business"
+    },
+    {
+     "url": "https://www.sf.gov/guide-opening-short-term-residential-rental",
+     "title": "SF.gov: Guide to opening a short-term residential rental"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-treasurer",
+   "topic": "property_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Collects property tax: pay online, by mail, by wire or at City Hall Room 140.",
+   "url": "https://sftreasurer.org/payments/property-tax-payment",
+   "sources": [
+    {
+     "url": "https://sftreasurer.org/payments/property-tax-payment",
+     "title": "SF Treasurer and Tax Collector: Property tax payment"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-treasurer",
+   "topic": "tourist_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Transient occupancy tax of 14% on stays under 30 nights. Hotels file monthly; short-term rental hosts file once a year by 31 January, unless a qualified platform collects for them.",
+   "url": "https://sftreasurer.org/business/taxes-fees/transient-occupancy-tax-tot",
+   "sources": [
+    {
+     "url": "https://sftreasurer.org/business/taxes-fees/transient-occupancy-tax-tot",
+     "title": "SF Treasurer and Tax Collector: Transient occupancy tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-assessor-recorder",
+   "topic": "property_appraisal",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Finds and values taxable property and applies exemptions.",
+   "url": "https://www.sf.gov/departments--assessor-recorder",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--assessor-recorder",
+     "title": "SF.gov: Assessor-Recorder"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-assessor-recorder",
+   "topic": "land_records",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Records real property documents and provides copies; administers the transfer tax.",
+   "url": "https://www.sf.gov/recording-document/",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--assessor-recorder",
+     "title": "SF.gov: Assessor-Recorder"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Voter registration and elections in San Francisco.",
+   "url": "https://www.sf.gov/register-to-vote/",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--department-elections",
+     "title": "SF.gov: Department of Elections"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-sfmta",
+   "topic": "public_transit",
+   "audience": [
+    "person"
+   ],
+   "what": "Runs Muni; passes are sold at the Customer Service Center.",
+   "url": "https://www.sfmta.com",
+   "sources": [
+    {
+     "url": "https://www.sfmta.com/contact-us",
+     "title": "SFMTA: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-sfmta",
+   "topic": "parking",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Parking citations and residential parking permits.",
+   "url": "https://www.sfmta.com/getting-around/drive-park/citations",
+   "sources": [
+    {
+     "url": "https://www.sfmta.com/contact-us",
+     "title": "SFMTA: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-recpark",
+   "topic": "parks",
+   "audience": [
+    "person"
+   ],
+   "what": "City parks, recreation programmes, and park permits and reservations (415-831-5500).",
+   "url": "https://recpark.sf.gov",
+   "sources": [
+    {
+     "url": "https://recpark.sf.gov/1247/Contact-Us--Permits-Reservations",
+     "title": "SF Recreation and Parks: Contact us, permits and reservations"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-sfusd",
+   "topic": "schools",
+   "audience": [
+    "person"
+   ],
+   "what": "Public schools in San Francisco.",
+   "url": "https://www.sfusd.edu/schools/enroll",
+   "sources": [
+    {
+     "url": "https://www.sfusd.edu/about-sfusd/contact-us",
+     "title": "SFUSD: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-datasf",
+   "topic": "open_data",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The city's open data portal.",
+   "url": "https://data.sf.gov",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--city-administrator--datasf",
+     "title": "SF.gov: DataSF"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-ca-san-francisco-treasurer",
+   "topic": "tourist_tax",
+   "name": "Transient occupancy tax",
+   "value": 14,
+   "unit": "percent",
+   "applies_to": "Stays of less than 30 consecutive nights in hotels and short-term rentals",
+   "url": "https://sftreasurer.org/business/taxes-fees/transient-occupancy-tax-tot",
+   "checked": "2026-12-03"
+  }
+ ]
+}

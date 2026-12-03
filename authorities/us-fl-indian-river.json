@@ -1,0 +1,1106 @@
+{
+ "jurisdiction": {
+  "id": "us-fl-indian-river",
+  "name": "Indian River County",
+  "level": "county",
+  "cc": "US",
+  "parent": "us-fl",
+  "admin_name": "County",
+  "summary": "County on Florida's Atlantic coast; the county seat is Vero Beach. The Board of County Commissioners runs county services; a sheriff, property appraiser, tax collector, clerk and supervisor of elections are elected.",
+  "website": "https://www.indianriver.gov"
+ },
+ "authorities": [
+  {
+   "id": "us-fl-indian-river-bcc",
+   "name": "Indian River County Board of County Commissioners",
+   "kind": "executive",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "website": "https://www.indianriver.gov",
+   "summary": "County government. Runs county services such as building permits, planning, utilities, solid waste, fire rescue, emergency management and parks.",
+   "contact": {
+    "phone": "+1 772 567 8000",
+    "address": "1801 27th Street, Vero Beach, FL 32960",
+    "hours": "Monday to Friday, 8:30 am to 5:00 pm",
+    "contact_url": "https://indianriver.gov/contact_us/index.php"
+   },
+   "digital": [
+    {
+     "name": "Public Service Requests",
+     "kind": "portal",
+     "url": "https://cms.revize.com/revize/apps/revize_psr/public/index.php?client_department_id=480",
+     "notes": "Report road, sign, drainage, right-of-way and similar problems."
+    },
+    {
+     "name": "Public records portal (JustFOIA)",
+     "kind": "portal",
+     "url": "https://indianriver.justfoia.com/publicportal/"
+    },
+    {
+     "name": "GIS map gallery",
+     "kind": "map",
+     "url": "https://ircgis.maps.arcgis.com/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.indianriver.gov/",
+     "title": "Indian River County Board of County Commissioners: home"
+    },
+    {
+     "url": "https://indianriver.gov/contact_us/index.php",
+     "title": "Indian River County: Contact information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-building",
+   "name": "Indian River County Building Division",
+   "kind": "agency",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "parent": "us-fl-indian-river-bcc",
+   "website": "https://indianriver.gov/services/building_and_facilities_services/building_division/index.php",
+   "summary": "Reviews plans, issues construction, repair and demolition permits, inspects work and registers contractors for the unincorporated county and the City of Vero Beach.",
+   "contact": {
+    "phone": "+1 772 226 1260",
+    "address": "1801 27th Street, Vero Beach, FL 32960",
+    "hours": "Monday to Friday, 8:30 a.m. to 5:00 p.m."
+   },
+   "digital": [
+    {
+     "name": "MGO Connect",
+     "kind": "portal",
+     "url": "https://www.mgoconnect.org/cp/login",
+     "notes": "Online permitting and inspections."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://indianriver.gov/services/building_and_facilities_services/building_division/index.php",
+     "title": "Indian River County: Building Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-planning",
+   "name": "Indian River County Planning Division",
+   "kind": "agency",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "parent": "us-fl-indian-river-bcc",
+   "website": "https://indianriver.gov/services/community_development/planning_division/index.php",
+   "summary": "Long-range planning and current development: the comprehensive plan, land development regulations, site plans, plats and zoning and land use maps.",
+   "contact": {
+    "phone": "+1 772 226 1259",
+    "address": "1801 27th Street, Vero Beach, FL 32960-3388",
+    "hours": "Monday to Friday, 8:30 a.m. to 5:00 p.m."
+   },
+   "sources": [
+    {
+     "url": "https://indianriver.gov/services/community_development/planning_division/index.php",
+     "title": "Indian River County: Planning Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-code-enforcement",
+   "name": "Indian River County Code Enforcement",
+   "kind": "agency",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "parent": "us-fl-indian-river-bcc",
+   "website": "https://indianriver.gov/services/community_development/code_enforcement/index.php",
+   "summary": "Enforces county codes and issues home occupation permits and county vacation rental licences.",
+   "contact": {
+    "phone": "+1 772 226 1249",
+    "address": "1801 27th Street, Building A, Vero Beach, FL 32960"
+   },
+   "sources": [
+    {
+     "url": "https://indianriver.gov/contact_us/index.php",
+     "title": "Indian River County: Contact information"
+    },
+    {
+     "url": "https://indianriver.gov/Document%20Center/Services/Planning-and-Development/Vacation_Rentals.pdf",
+     "title": "Indian River County: Vacation rentals"
+    },
+    {
+     "url": "https://services.irctax.com/hc/en-us/articles/41504484978963-Local-Business-Tax-Receipt-Overview",
+     "title": "Indian River County Tax Collector: Local business tax receipt overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-swdd",
+   "name": "Indian River County Solid Waste Disposal District",
+   "kind": "district",
+   "level": "special_district",
+   "jurisdiction": "us-fl-indian-river",
+   "parent": "us-fl-indian-river-bcc",
+   "website": "https://indianriver.gov/services/solid_waste_disposal_district/index.php",
+   "summary": "County solid waste district: landfill and convenience centres, recycling and, since 1 October 2025, universal curbside collection in the unincorporated county.",
+   "contact": {
+    "phone": "+1 772 226 3212",
+    "address": "1801 27th Street, Vero Beach, FL 32960-3388"
+   },
+   "digital": [
+    {
+     "name": "Find my pickup day",
+     "kind": "lookup",
+     "url": "https://gisportal.ircgov.com/irc-swdd/garbage-recycle.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://indianriver.gov/services/solid_waste_disposal_district/residential_waste.php",
+     "title": "Indian River County SWDD: Residential waste services effective October 1, 2025"
+    },
+    {
+     "url": "https://indianriver.gov/contact_us/index.php",
+     "title": "Indian River County: Contact information"
+    },
+    {
+     "url": "https://indianriver.gov/Interlocal%20Service%20Delivery%20Agreement%20Report.pdf",
+     "title": "Indian River County: Interlocal Service Delivery Agreement Report (23 December 2003)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-wm",
+   "name": "WM (Waste Management Inc. of Florida)",
+   "kind": "provider",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "website": "https://www.wm.com",
+   "summary": "Private hauler. Collects trash in the unincorporated county and recycling in the City of Vero Beach under contract with the Solid Waste Disposal District.",
+   "contact": {
+    "phone": "+1 772 569 1776"
+   },
+   "sources": [
+    {
+     "url": "https://indianriver.gov/services/solid_waste_disposal_district/residential_waste.php",
+     "title": "Indian River County SWDD: Residential waste services effective October 1, 2025"
+    },
+    {
+     "url": "https://www.covb.org/309/Residential-Services",
+     "title": "City of Vero Beach: Solid Waste Residential Services"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-utilities",
+   "name": "Indian River County Department of Utility Services",
+   "kind": "utility",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "parent": "us-fl-indian-river-bcc",
+   "website": "https://indianriver.gov/services/utilities/index.php",
+   "summary": "County-owned water and sewer utility.",
+   "contact": {
+    "phone": "+1 772 770 5300",
+    "address": "Indian River County Administration Complex, Building A, First Floor, 1801 27th Street, Vero Beach, FL 32960",
+    "hours": "8:00 am to 5:00 pm",
+    "contact_url": "https://indianriver.gov/services/utilities/customer_service.php"
+   },
+   "digital": [
+    {
+     "name": "Pay utility bill",
+     "kind": "payment",
+     "url": "https://utilweb.ircgov.com/"
+    },
+    {
+     "name": "Report a water or wastewater issue",
+     "kind": "form",
+     "url": "https://indianriver.gov/services/utilities/report_a_concern.php"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://indianriver.gov/services/utilities/customer_service.php",
+     "title": "Indian River County Utilities: Customer service"
+    },
+    {
+     "url": "https://indianriver.gov/contact_us/index.php",
+     "title": "Indian River County: Contact information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-fire-rescue",
+   "name": "Indian River County Fire Rescue",
+   "kind": "fire",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "parent": "us-fl-indian-river-bcc",
+   "website": "https://www.indianriver.gov/services/emergency_services/fire_rescue/index.php",
+   "summary": "Fire protection, rescue and emergency medical services for Indian River County, part of the county's Department of Emergency Services.",
+   "contact": {
+    "phone": "+1 772 226 3900",
+    "address": "4225 43rd Ave, Vero Beach, FL 32967"
+   },
+   "digital": [
+    {
+     "name": "Fire Rescue and EMS record requests",
+     "kind": "form",
+     "url": "https://www.indianriver.gov/services/emergency_services/fire_rescue/fire_rescue___ems_record_requests.php"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.indianriver.gov/services/emergency_services/fire_rescue/index.php",
+     "title": "Indian River County: Fire Rescue"
+    },
+    {
+     "url": "https://indianriver.gov/Interlocal%20Service%20Delivery%20Agreement%20Report.pdf",
+     "title": "Indian River County: Interlocal Service Delivery Agreement Report (23 December 2003)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-emergency-management",
+   "name": "Indian River County Emergency Management",
+   "kind": "agency",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "parent": "us-fl-indian-river-bcc",
+   "website": "https://indianriver.gov/services/emergency_services/emergency_management/index.php",
+   "summary": "Plans for and coordinates the county's response to disasters under Florida Statute 252, and runs public warning and preparedness.",
+   "contact": {
+    "phone": "+1 772 226 3900",
+    "address": "4225 43rd Ave, Vero Beach, FL 32967"
+   },
+   "digital": [
+    {
+     "name": "Alert Indian River",
+     "kind": "alerts",
+     "url": "https://member.everbridge.net/index/892807736723332#/signup",
+     "notes": "Emergency notification sign-up."
+    },
+    {
+     "name": "Evacuation zones",
+     "kind": "map",
+     "url": "https://ircgis.maps.arcgis.com/apps/webappviewer/index.html?id=08fa7027a6154029a91ffc4d99b78d9d"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://indianriver.gov/services/emergency_services/emergency_management/index.php",
+     "title": "Indian River County: Emergency Management"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-sheriff",
+   "name": "Indian River County Sheriff's Office",
+   "kind": "police",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "website": "https://ircsheriff.org",
+   "summary": "County sheriff: law enforcement, jail and civil process.",
+   "contact": {
+    "phone": "+1 772 569 6700",
+    "address": "4055 41st Avenue, Vero Beach, FL 32960",
+    "hours": "Lobby 8 AM to 5 PM Monday, Wednesday, Thursday, Friday; 8 AM to 7 PM Tuesday"
+   },
+   "digital": [
+    {
+     "name": "Online crime reports",
+     "kind": "form",
+     "url": "https://ircsheriff.org/online-reports"
+    },
+    {
+     "name": "Public records (NextRequest)",
+     "kind": "portal",
+     "url": "https://ircso-fl.nextrequest.com/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://ircsheriff.org/public-records",
+     "title": "Indian River County Sheriff's Office: Public records"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-property-appraiser",
+   "name": "Indian River County Property Appraiser",
+   "kind": "elected_office",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "website": "https://www.ircpa.org",
+   "summary": "Appraises property and handles exemptions such as homestead. Wesley Davis, CFA, is the Property Appraiser.",
+   "contact": {
+    "phone": "+1 772 226 1469",
+    "address": "1800 27th Street, Vero Beach, FL 32960",
+    "hours": "Monday to Friday, 8:00 AM to 5:00 PM",
+    "contact_url": "https://www.ircpa.org/site-links/contactus/"
+   },
+   "digital": [
+    {
+     "name": "Property search",
+     "kind": "lookup",
+     "url": "https://qpublic.schneidercorp.com/Application.aspx?App=IndianRiverCountyFL&PageType=Search"
+    },
+    {
+     "name": "Homestead exemption application",
+     "kind": "form",
+     "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1109&LayerID=27655&PageTypeID=30&PageID=11344"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ircpa.org/site-links/about-us-page/",
+     "title": "Indian River County Property Appraiser: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-tax-collector",
+   "name": "Indian River County Tax Collector",
+   "kind": "elected_office",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "website": "https://www.irctax.com",
+   "summary": "Collects local business tax in the unincorporated county and serves as the local office for state services such as boat registration and hunting and fishing licences. Carole Jean Jordan, CFC, is the Tax Collector.",
+   "contact": {
+    "phone": "+1 772 226 1358",
+    "address": "1800 27th Street, Building B, Vero Beach, Florida",
+    "contact_url": "https://services.irctax.com/hc/en-us/requests/new"
+   },
+   "digital": [
+    {
+     "name": "Pay taxes online",
+     "kind": "payment",
+     "url": "https://county-taxes.net/indianriver"
+    },
+    {
+     "name": "Make an appointment",
+     "kind": "booking",
+     "url": "https://indianrivertaxappt.cxmflow.com/Appointment/Index/2b44d644-ff51-4c57-975e-cc6a560c0f0f"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://irctax.com/forms/local-business-tax/LocBusTaxAppNewBusChklist.pdf",
+     "title": "Indian River County Tax Collector: Local business tax application checklist"
+    },
+    {
+     "url": "https://services.irctax.com/hc/en-us/articles/41504484978963-Local-Business-Tax-Receipt-Overview",
+     "title": "Indian River County Tax Collector: Local business tax receipt overview"
+    },
+    {
+     "url": "https://myfwc.com/license/boating-navigation/",
+     "title": "FWC: Boating and navigation"
+    },
+    {
+     "url": "https://myfwc.com/license/recreational/how-to-order/",
+     "title": "FWC: How to order your license or permit"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-clerk",
+   "name": "Indian River County Clerk of the Circuit Court and Comptroller",
+   "kind": "elected_office",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "website": "https://indianriverclerk.com",
+   "summary": "Keeps court records and official records, issues marriage licences, accepts passport applications and collects the tourist development tax. Ryan L. Butler is the Clerk.",
+   "contact": {
+    "phone": "+1 772 226 3100",
+    "address": "2000 16th Avenue, Vero Beach, FL 32960",
+    "contact_url": "https://indianriverclerk.com/contact-us/"
+   },
+   "digital": [
+    {
+     "name": "Court records search",
+     "kind": "lookup",
+     "url": "https://indianriverclerk.com/court-records/online-case-view/"
+    },
+    {
+     "name": "Official records search",
+     "kind": "lookup",
+     "url": "https://ori.indian-river.org/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://indianriverclerk.com/about-us/",
+     "title": "Indian River County Clerk of the Circuit Court and Comptroller: About us"
+    },
+    {
+     "url": "https://indianriverclerk.com/tourist-development-tax/",
+     "title": "Indian River County Clerk: Tourist development tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-supervisor-of-elections",
+   "name": "Indian River County Supervisor of Elections",
+   "kind": "elected_office",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "website": "https://www.voteindianriver.gov",
+   "summary": "Registers voters and runs elections in the county. Leslie Rossway Swan is the Supervisor.",
+   "contact": {
+    "phone": "+1 772 226 4700",
+    "address": "4375 43rd Avenue, Vero Beach, FL 32967",
+    "hours": "Monday to Friday, 8:30 a.m. to 5:00 p.m."
+   },
+   "sources": [
+    {
+     "url": "https://dos.elections.myflorida.com/Supervisors/countyInfo.asp?county=IND",
+     "title": "Florida Division of Elections: Indian River County Supervisor of Elections"
+    },
+    {
+     "url": "https://voteindianriver.gov/voter_registration/register_to_vote_update_your_voter_record.php",
+     "title": "Indian River County Supervisor of Elections: Register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-schools",
+   "name": "School District of Indian River County",
+   "kind": "district",
+   "level": "special_district",
+   "jurisdiction": "us-fl-indian-river",
+   "website": "https://www.indianriverschools.org",
+   "summary": "Public school district for the county: 13 elementary, 4 middle and 2 high schools, plus alternative, technical, exceptional student education and charter schools.",
+   "contact": {
+    "phone": "+1 772 564 3000",
+    "address": "6500 57th Street, Vero Beach, FL 32967"
+   },
+   "sources": [
+    {
+     "url": "https://indianriverschools.org/district",
+     "title": "School District of Indian River County: Welcome"
+    },
+    {
+     "url": "https://www.indianriverschools.org/page/contact-us/",
+     "title": "School District of Indian River County: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-parks",
+   "name": "Indian River County Parks, Recreation and Conservation",
+   "kind": "agency",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "parent": "us-fl-indian-river-bcc",
+   "website": "https://indianriver.gov/services/parks_and_recreation/index.php",
+   "summary": "Runs county parks, beach parks and conservation lands.",
+   "contact": {
+    "phone": "+1 772 226 1780",
+    "address": "1590 9th St SW, Vero Beach, FL 32962"
+   },
+   "sources": [
+    {
+     "url": "https://indianriver.gov/contact_us/index.php",
+     "title": "Indian River County: Contact information"
+    },
+    {
+     "url": "https://indianriver.gov/business_detail_T21_R12.php",
+     "title": "Indian River County: Golden Sands Beach Park"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-indian-river-goline",
+   "name": "GoLine (Senior Resource Association)",
+   "kind": "provider",
+   "level": "county",
+   "jurisdiction": "us-fl-indian-river",
+   "website": "https://www.seniorresourceassociation.org/services/goline/",
+   "summary": "Zero-fare bus service for county residents and visitors, run by the Senior Resource Association.",
+   "contact": {
+    "phone": "+1 772 569 0760"
+   },
+   "sources": [
+    {
+     "url": "https://www.seniorresourceassociation.org/services/transportation/",
+     "title": "Senior Resource Association: Transportation (GoLine)"
+    },
+    {
+     "url": "https://indianriver.gov/contact_us/index.php",
+     "title": "Indian River County: Contact information"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "responsibilities": [
+  {
+   "authority": "us-fl-indian-river-bcc",
+   "topic": "roads",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The county's citizen request line: report potholes, drainage, debris, damaged signs and signals, right-of-way mowing, illegal dumping and similar problems online, and track them.",
+   "how": "Or call 772-567-8000.",
+   "url": "https://www.indianriver.gov/i_want_to/report/service_requests/index.php",
+   "sources": [
+    {
+     "url": "https://www.indianriver.gov/i_want_to/report/service_requests/index.php",
+     "title": "Indian River County: Public service requests"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-bcc",
+   "topic": "public_records",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The County Attorney's Office handles public records requests for the county commission, through the JustFOIA portal, by phone (772-226-1424), by mail or in person.",
+   "url": "https://indianriver.gov/services/county_attorney/public_records_request/index.php",
+   "sources": [
+    {
+     "url": "https://indianriver.gov/services/county_attorney/public_records_request/index.php",
+     "title": "Indian River County: Public records request"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-bcc",
+   "topic": "open_data",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "County GIS maps and data in an online map gallery.",
+   "url": "https://ircgis.maps.arcgis.com/",
+   "sources": [
+    {
+     "url": "https://www.indianriver.gov/",
+     "title": "Indian River County Board of County Commissioners: home"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-building",
+   "topic": "building_permit",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Building permits and inspections for the unincorporated county and the City of Vero Beach.",
+   "how": "Apply in MGO Connect. At most 10 permits a day from one applicant.",
+   "url": "https://indianriver.gov/services/building_and_facilities_services/building_division/index.php",
+   "sources": [
+    {
+     "url": "https://indianriver.gov/services/building_and_facilities_services/building_division/index.php",
+     "title": "Indian River County: Building Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-planning",
+   "topic": "zoning",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Zoning and land use maps, land development regulations and site plan review for the county.",
+   "how": "A Planner of the Day answers questions.",
+   "url": "https://www.indianriver.gov/services/planning_development_services/planning_division/zoning_maps.php",
+   "sources": [
+    {
+     "url": "https://indianriver.gov/services/community_development/planning_division/index.php",
+     "title": "Indian River County: Planning Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-code-enforcement",
+   "topic": "code_enforcement",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Enforces county codes and issues home occupation permits for home-based businesses in the unincorporated county.",
+   "url": "https://indianriver.gov/services/community_development/code_enforcement/index.php",
+   "sources": [
+    {
+     "url": "https://indianriver.gov/contact_us/index.php",
+     "title": "Indian River County: Contact information"
+    },
+    {
+     "url": "https://services.irctax.com/hc/en-us/articles/41504484978963-Local-Business-Tax-Receipt-Overview",
+     "title": "Indian River County Tax Collector: Local business tax receipt overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-code-enforcement",
+   "topic": "short_term_rental",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "In the unincorporated county, a home rented for less than 30 days needs a county vacation rental licence, valid three years, after an inspection. It also needs the state DBPR licence, a local business tax receipt and a tourist tax account.",
+   "how": "Occupancy is capped at 10 persons unless grandfathered; commercial events are not allowed.",
+   "url": "https://indianriver.gov/Document%20Center/Services/Planning-and-Development/Vacation_Rentals.pdf",
+   "fees": "$250 county application fee.",
+   "sources": [
+    {
+     "url": "https://indianriver.gov/Document%20Center/Services/Planning-and-Development/Vacation_Rentals.pdf",
+     "title": "Indian River County: Vacation rentals"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-swdd",
+   "topic": "trash",
+   "audience": [
+    "person"
+   ],
+   "what": "Runs universal curbside collection in the unincorporated county from 1 October 2025; the cost is on the property tax bill as a non-ad valorem assessment. Also runs the landfill, convenience centres and household hazardous waste.",
+   "how": "Find your pickup day: https://gisportal.ircgov.com/irc-swdd/garbage-recycle.html",
+   "url": "https://indianriver.gov/services/solid_waste_disposal_district/residential_waste.php",
+   "sources": [
+    {
+     "url": "https://indianriver.gov/services/solid_waste_disposal_district/residential_waste.php",
+     "title": "Indian River County SWDD: Residential waste services effective October 1, 2025"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-wm",
+   "topic": "trash",
+   "audience": [
+    "person"
+   ],
+   "what": "Collects trash weekly in the unincorporated county (95-gallon cart); call WM to change cart size.",
+   "url": "https://indianriver.gov/services/solid_waste_disposal_district/residential_waste.php",
+   "sources": [
+    {
+     "url": "https://indianriver.gov/services/solid_waste_disposal_district/residential_waste.php",
+     "title": "Indian River County SWDD: Residential waste services effective October 1, 2025"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-utilities",
+   "topic": "water",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "County water service: apply for service, pay bills and report problems.",
+   "how": "After-hours emergencies: 772-231-7176.",
+   "url": "https://indianriver.gov/services/utilities/customer_service.php",
+   "sources": [
+    {
+     "url": "https://indianriver.gov/services/utilities/customer_service.php",
+     "title": "Indian River County Utilities: Customer service"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-utilities",
+   "topic": "sewer",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "County sewer service, including septic-to-sewer projects.",
+   "url": "https://indianriver.gov/services/utilities/customer_service.php",
+   "sources": [
+    {
+     "url": "https://indianriver.gov/services/utilities/customer_service.php",
+     "title": "Indian River County Utilities: Customer service"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-florida-city-gas",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Florida City Gas lists Indian River County among the counties it serves. Leaks, odours and emergencies: 800-993-7546.",
+   "url": "https://www.floridacitygas.com",
+   "sources": [
+    {
+     "url": "https://www.floridacitygas.com/?p=34",
+     "title": "Florida City Gas: About Florida City Gas"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fcc",
+   "topic": "internet",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "No county page names internet providers. The FCC National Broadband Map shows the fixed and mobile providers reported at each address.",
+   "url": "https://broadbandmap.fcc.gov/",
+   "sources": [
+    {
+     "url": "https://help.bdc.fcc.gov/hc/en-us/articles/10467446103579-How-to-Use-the-FCC-s-National-Broadband-Map",
+     "title": "FCC: How to use the FCC's National Broadband Map"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-fire-rescue",
+   "topic": "fire",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Firefighting and rescue in the county. A 2003 county report says the Emergency Services District provides fire and emergency medical services countywide, except the Town of Indian River Shores.",
+   "url": "https://www.indianriver.gov/services/emergency_services/fire_rescue/index.php",
+   "sources": [
+    {
+     "url": "https://www.indianriver.gov/services/emergency_services/fire_rescue/index.php",
+     "title": "Indian River County: Fire Rescue"
+    },
+    {
+     "url": "https://indianriver.gov/Interlocal%20Service%20Delivery%20Agreement%20Report.pdf",
+     "title": "Indian River County: Interlocal Service Delivery Agreement Report (23 December 2003)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-fire-rescue",
+   "topic": "emergency",
+   "audience": [
+    "person"
+   ],
+   "what": "Emergency medical services: assess, treat and transport patients. Call 911 in an emergency.",
+   "url": "https://www.indianriver.gov/services/emergency_services/fire_rescue/index.php",
+   "sources": [
+    {
+     "url": "https://www.indianriver.gov/services/emergency_services/fire_rescue/index.php",
+     "title": "Indian River County: Fire Rescue"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-emergency-management",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "County disaster planning, warnings, shelters and evacuation zones. Sign up for Alert Indian River.",
+   "url": "https://indianriver.gov/services/emergency_services/emergency_management/index.php",
+   "sources": [
+    {
+     "url": "https://indianriver.gov/services/emergency_services/emergency_management/index.php",
+     "title": "Indian River County: Emergency Management"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-sheriff",
+   "topic": "police",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "County law enforcement. Call 911 in an emergency; the Sheriff's Office main line is 772-569-6700.",
+   "url": "https://ircsheriff.org",
+   "sources": [
+    {
+     "url": "https://ircsheriff.org/public-records",
+     "title": "Indian River County Sheriff's Office: Public records"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-property-appraiser",
+   "topic": "property_appraisal",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Appraises property in the county; apply for the homestead exemption here.",
+   "url": "https://www.ircpa.org",
+   "sources": [
+    {
+     "url": "https://www.ircpa.org/site-links/about-us-page/",
+     "title": "Indian River County Property Appraiser: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-tax-collector",
+   "topic": "business_license",
+   "audience": [
+    "company"
+   ],
+   "what": "Local business tax receipt for businesses in the unincorporated county. Businesses inside a city check with that city.",
+   "how": "Pay before you start; the tax year runs 1 October to 30 September.",
+   "url": "https://services.irctax.com/hc/en-us/articles/41504484978963-Local-Business-Tax-Receipt-Overview",
+   "fees": "$40.00 a year.",
+   "sources": [
+    {
+     "url": "https://services.irctax.com/hc/en-us/articles/41504484978963-Local-Business-Tax-Receipt-Overview",
+     "title": "Indian River County Tax Collector: Local business tax receipt overview"
+    },
+    {
+     "url": "https://irctax.com/forms/local-business-tax/LocBusTaxAppNewBusChklist.pdf",
+     "title": "Indian River County Tax Collector: Local business tax application checklist"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-tax-collector",
+   "topic": "boat_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Vessel registration and titling applications are made at a county tax collector's office; the FWC does not register boats.",
+   "url": "https://www.irctax.com",
+   "sources": [
+    {
+     "url": "https://myfwc.com/license/boating-navigation/",
+     "title": "FWC: Boating and navigation"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-clerk",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Keeps county court records: felony, misdemeanour, civil, family, probate, small claims, juvenile and traffic.",
+   "url": "https://indianriverclerk.com/court-records/online-case-view/",
+   "sources": [
+    {
+     "url": "https://indianriverclerk.com/about-us/",
+     "title": "Indian River County Clerk of the Circuit Court and Comptroller: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-circuit-19",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The circuit court for Indian River County is the Nineteenth Judicial Circuit, which also covers Martin, Okeechobee and St. Lucie counties.",
+   "url": "https://www.circuit19.org",
+   "sources": [
+    {
+     "url": "https://www.circuit19.org/",
+     "title": "Nineteenth Judicial Circuit of Florida: home"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-clerk",
+   "topic": "land_records",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Records and keeps deeds, mortgages and other official records.",
+   "url": "https://ori.indian-river.org/",
+   "sources": [
+    {
+     "url": "https://indianriverclerk.com/about-us/",
+     "title": "Indian River County Clerk of the Circuit Court and Comptroller: About us"
+    },
+    {
+     "url": "https://indianriver.gov/services/county_attorney/public_records_request/index.php",
+     "title": "Indian River County: Public records request"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-clerk",
+   "topic": "marriage",
+   "audience": [
+    "person"
+   ],
+   "what": "Issues marriage licences.",
+   "url": "https://indianriverclerk.com",
+   "sources": [
+    {
+     "url": "https://indianriverclerk.com/about-us/",
+     "title": "Indian River County Clerk of the Circuit Court and Comptroller: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-clerk",
+   "topic": "passport",
+   "audience": [
+    "person"
+   ],
+   "what": "The county's passport application acceptance facility.",
+   "url": "https://indianriverclerk.com",
+   "sources": [
+    {
+     "url": "https://indianriverclerk.com/about-us/",
+     "title": "Indian River County Clerk of the Circuit Court and Comptroller: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-clerk",
+   "topic": "tourist_tax",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Anyone renting accommodation for six months or less registers with the Clerk and remits a 5% tourist development tax, on top of state sales tax, by the 20th of the next month.",
+   "url": "https://indianriverclerk.com/tourist-development-tax/",
+   "sources": [
+    {
+     "url": "https://indianriverclerk.com/tourist-development-tax/",
+     "title": "Indian River County Clerk: Tourist development tax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-supervisor-of-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register to vote or update your record online at RegisterToVoteFlorida.gov, or on paper with the Elections Office.",
+   "url": "https://voteindianriver.gov/voter_registration/register_to_vote_update_your_voter_record.php",
+   "sources": [
+    {
+     "url": "https://voteindianriver.gov/voter_registration/register_to_vote_update_your_voter_record.php",
+     "title": "Indian River County Supervisor of Elections: Register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-schools",
+   "topic": "schools",
+   "audience": [
+    "person"
+   ],
+   "what": "Public schools across the county.",
+   "url": "https://www.indianriverschools.org",
+   "sources": [
+    {
+     "url": "https://indianriverschools.org/district",
+     "title": "School District of Indian River County: Welcome"
+    },
+    {
+     "url": "https://www.indianriverschools.org/page/contact-us/",
+     "title": "School District of Indian River County: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-parks",
+   "topic": "parks",
+   "audience": [
+    "person"
+   ],
+   "what": "County parks and beach parks, such as Golden Sands Beach Park (open daily 7 a.m. to sunset).",
+   "url": "https://indianriver.gov/services/parks_and_recreation/index.php",
+   "sources": [
+    {
+     "url": "https://indianriver.gov/contact_us/index.php",
+     "title": "Indian River County: Contact information"
+    },
+    {
+     "url": "https://indianriver.gov/business_detail_T21_R12.php",
+     "title": "Indian River County: Golden Sands Beach Park"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-goline",
+   "topic": "public_transit",
+   "audience": [
+    "person"
+   ],
+   "what": "Free buses on 14 fixed routes across the county, accessible and bike-friendly.",
+   "url": "https://www.seniorresourceassociation.org/services/goline/",
+   "sources": [
+    {
+     "url": "https://www.seniorresourceassociation.org/services/transportation/",
+     "title": "Senior Resource Association: Transportation (GoLine)"
+    }
+   ],
+   "checked": "2026-12-03"
+  }
+ ],
+ "rates": [
+  {
+   "authority": "us-fl-indian-river-clerk",
+   "topic": "tourist_tax",
+   "name": "Tourist development tax",
+   "value": 5,
+   "unit": "percent",
+   "applies_to": "Rents for accommodation of six months or less, in addition to state sales tax",
+   "url": "https://indianriverclerk.com/tourist-development-tax/",
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-tax-collector",
+   "topic": "business_license",
+   "name": "Local business tax receipt (unincorporated county)",
+   "value": 40,
+   "unit": "usd_per_year",
+   "applies_to": "All businesses in the unincorporated county",
+   "url": "https://services.irctax.com/hc/en-us/articles/41504484978963-Local-Business-Tax-Receipt-Overview",
+   "checked": "2026-12-03"
+  }
+ ]
+}

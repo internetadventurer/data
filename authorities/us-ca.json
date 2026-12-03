@@ -7,7 +7,7 @@
   "parent": "us",
   "place": "US-CA",
   "admin_name": "State",
-  "summary": "California: who handles what. Started with driver licensing; add more authorities with their sources."
+  "summary": "California: who handles what at state level: driver and vehicle services, utility regulation, broadband, emergency management, environment, taxes, business registration, licensing, boating, hunting and fishing."
  },
  "authorities": [
   {
@@ -25,6 +25,295 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "id": "us-ca-cpuc",
+   "name": "California Public Utilities Commission",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ca",
+   "website": "https://www.cpuc.ca.gov",
+   "summary": "State utility regulator. Takes questions and complaints about utility bills and service, licenses passenger carriers and funds last-mile broadband.",
+   "contact": {
+    "phone": "+1 800 649 7570",
+    "address": "505 Van Ness Avenue, San Francisco, CA 94102",
+    "contact_url": "https://www.cpuc.ca.gov/about-cpuc/contacting-the-puc"
+   },
+   "digital": [
+    {
+     "name": "File a complaint",
+     "kind": "form",
+     "url": "https://www.cpuc.ca.gov/consumer-support/file-a-complaint"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.cpuc.ca.gov/about-cpuc/contacting-the-puc",
+     "title": "CPUC: Contact the CPUC"
+    },
+    {
+     "url": "https://broadbandforall.cdt.ca.gov/",
+     "title": "California Broadband for All: home"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-broadband",
+   "name": "California Department of Technology, Broadband for All",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ca",
+   "website": "https://broadbandforall.cdt.ca.gov",
+   "summary": "The state's broadband programme. The Department of Technology builds the open-access middle-mile network under SB 156; the CPUC runs last-mile funding and affordability programmes.",
+   "contact": {
+    "contact_url": "https://broadbandforall.cdt.ca.gov/contact-us/"
+   },
+   "digital": [
+    {
+     "name": "Affordable service programs",
+     "kind": "lookup",
+     "url": "https://broadbandforall.cdt.ca.gov/affordable-service-programs/",
+     "notes": "Low-cost internet, devices and digital skills."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://broadbandforall.cdt.ca.gov/",
+     "title": "California Broadband for All: home"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-caloes",
+   "name": "California Governor's Office of Emergency Services",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ca",
+   "local_name": "Cal OES",
+   "website": "https://www.caloes.ca.gov",
+   "summary": "State emergency management: prepares for and responds to earthquakes, floods, wildfires and other disasters.",
+   "contact": {
+    "phone": "+1 916 845 8510",
+    "address": "3650 Schriever Ave, Mather, CA 95655"
+   },
+   "sources": [
+    {
+     "url": "https://www.caloes.ca.gov/office-of-the-director/",
+     "title": "Cal OES: Office of the Director"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-calepa",
+   "name": "California Environmental Protection Agency",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ca",
+   "local_name": "CalEPA",
+   "website": "https://calepa.ca.gov",
+   "summary": "Oversees the state's environmental boards and departments: the Air Resources Board, CalRecycle, Pesticide Regulation, Toxic Substances Control, Environmental Health Hazard Assessment and the State Water Resources Control Board.",
+   "contact": {
+    "phone": "+1 916 323 2514",
+    "email": "cepacomm@calepa.ca.gov",
+    "contact_url": "https://calepa.ca.gov/contact-us/"
+   },
+   "digital": [
+    {
+     "name": "Report an environmental concern",
+     "kind": "form",
+     "url": "https://calepa.ca.gov/enforcement/complaints/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://calepa.ca.gov/contact-us/",
+     "title": "CalEPA: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-cdtfa",
+   "name": "California Department of Tax and Fee Administration",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-ca",
+   "local_name": "CDTFA",
+   "website": "https://www.cdtfa.ca.gov",
+   "summary": "Issues seller's permits and administers sales and use tax.",
+   "contact": {
+    "phone": "+1 800 400 7115",
+    "hours": "Weekdays 7:30 a.m. to 5:00 p.m. Pacific, except state holidays"
+   },
+   "digital": [
+    {
+     "name": "Register online",
+     "kind": "portal",
+     "url": "https://onlineservices.cdtfa.ca.gov/?Link=RegLanding"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://cdtfa.ca.gov/formspubs/pub107/applying-for-a-sellers-permit.htm",
+     "title": "CDTFA Publication 107: Applying for a seller's permit"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-ftb",
+   "name": "Franchise Tax Board",
+   "kind": "tax_authority",
+   "level": "state",
+   "jurisdiction": "us-ca",
+   "website": "https://www.ftb.ca.gov",
+   "summary": "California's income tax agency for individuals and businesses.",
+   "contact": {
+    "phone": "+1 800 852 5711",
+    "hours": "Monday to Friday, 8 AM to 5 PM",
+    "contact_url": "https://www.ftb.ca.gov/help/contact/index.html"
+   },
+   "digital": [
+    {
+     "name": "MyFTB",
+     "kind": "portal",
+     "url": "https://www.ftb.ca.gov/myftb/index.asp"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ftb.ca.gov/help/contact/phone-fax.html",
+     "title": "Franchise Tax Board: Phone and fax"
+    },
+    {
+     "url": "https://www.ftb.ca.gov/help/contact/index.html",
+     "title": "Franchise Tax Board: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-sos",
+   "name": "California Secretary of State, Business Programs Division",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-ca",
+   "website": "https://www.sos.ca.gov/business-programs/business-entities",
+   "summary": "Business registry: processes filings and keeps records for corporations, LLCs, limited and general partnerships and LLPs.",
+   "contact": {
+    "phone": "+1 916 653 6814",
+    "address": "1500 11th Street, Sacramento, California 95814"
+   },
+   "digital": [
+    {
+     "name": "bizfile Online",
+     "kind": "portal",
+     "url": "https://bizfileonline.sos.ca.gov/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sos.ca.gov/business-programs/business-entities",
+     "title": "California Secretary of State: Business Entities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-dca",
+   "name": "California Department of Consumer Affairs",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ca",
+   "website": "https://www.dca.ca.gov",
+   "summary": "Licenses and regulates professionals through 36 boards, bureaus, a committee, a commission and a program: more than 3.4 million licensees in more than 280 licence types.",
+   "contact": {
+    "phone": "+1 800 952 5210"
+   },
+   "sources": [
+    {
+     "url": "https://www.dca.ca.gov/about_us/index.shtml",
+     "title": "California Department of Consumer Affairs: About DCA"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-dbw",
+   "name": "California Division of Boating and Waterways",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ca",
+   "website": "https://dbw.parks.ca.gov",
+   "summary": "Promotes safe, convenient public access to California waterways and runs the California Boater Card.",
+   "contact": {
+    "contact_url": "https://dbw.parks.ca.gov/?page_id=28837"
+   },
+   "digital": [
+    {
+     "name": "California Boater Card",
+     "kind": "portal",
+     "url": "https://californiaboatercard.com/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://dbw.parks.ca.gov/",
+     "title": "California Division of Boating and Waterways: home"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-cdfw",
+   "name": "California Department of Fish and Wildlife",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ca",
+   "local_name": "CDFW",
+   "website": "https://wildlife.ca.gov",
+   "summary": "Sells hunting and sport fishing licences and sets hunter education rules.",
+   "contact": {
+    "phone": "+1 916 928 5805"
+   },
+   "digital": [
+    {
+     "name": "Online licence sales",
+     "kind": "portal",
+     "url": "https://www.licenses.wildlife.ca.gov/internetsales"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://wildlife.ca.gov/Licensing/Hunting",
+     "title": "CDFW: Hunting licenses and tags"
+    },
+    {
+     "url": "https://wildlife.ca.gov/Licensing/Fishing",
+     "title": "CDFW: Sport fishing licenses and report cards"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-pge",
+   "name": "Pacific Gas and Electric Company",
+   "kind": "provider",
+   "level": "state",
+   "jurisdiction": "us-ca",
+   "local_name": "PG&E",
+   "website": "https://www.pge.com",
+   "summary": "Investor-owned utility. In San Francisco it delivers electricity, maintains power lines, responds to outages, bills customers and provides natural gas.",
+   "sources": [
+    {
+     "url": "https://cleanpowersf.org/faq",
+     "title": "CleanPowerSF: Frequently asked questions"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -44,6 +333,273 @@
     }
    ],
    "checked": "2026-11-21"
+  },
+  {
+   "authority": "us-ca-cpuc",
+   "topic": "electricity",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Takes questions and complaints about utility bills and service.",
+   "how": "Call 1-800-649-7570.",
+   "url": "https://www.cpuc.ca.gov/consumer-support/file-a-complaint",
+   "sources": [
+    {
+     "url": "https://www.cpuc.ca.gov/about-cpuc/contacting-the-puc",
+     "title": "CPUC: Contact the CPUC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-cpuc",
+   "topic": "gas",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Takes questions and complaints about utility bills and service.",
+   "url": "https://www.cpuc.ca.gov/consumer-support/file-a-complaint",
+   "sources": [
+    {
+     "url": "https://www.cpuc.ca.gov/about-cpuc/contacting-the-puc",
+     "title": "CPUC: Contact the CPUC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-cpuc",
+   "topic": "internet",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Administers last-mile broadband funding and deployment, affordability and adoption programmes.",
+   "url": "https://broadbandforall.cdt.ca.gov/",
+   "sources": [
+    {
+     "url": "https://broadbandforall.cdt.ca.gov/",
+     "title": "California Broadband for All: home"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-broadband",
+   "topic": "internet",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "California's state broadband programme (Broadband for All); the Department of Technology is directed by SB 156 to develop the open-access middle-mile network.",
+   "url": "https://broadbandforall.cdt.ca.gov/",
+   "sources": [
+    {
+     "url": "https://broadbandforall.cdt.ca.gov/",
+     "title": "California Broadband for All: home"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-caloes",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide preparation for and response to disasters; links to state alert sign-up and earthquake early warning.",
+   "url": "https://www.caloes.ca.gov",
+   "sources": [
+    {
+     "url": "https://www.caloes.ca.gov/office-of-the-director/",
+     "title": "Cal OES: Office of the Director"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-calepa",
+   "topic": "environmental_permits",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state environmental agency over air, water, waste, pesticide and toxic substances regulators; report an environmental concern online.",
+   "url": "https://calepa.ca.gov",
+   "sources": [
+    {
+     "url": "https://calepa.ca.gov/contact-us/",
+     "title": "CalEPA: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-driver-licensing",
+   "topic": "vehicle_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "New residents must register a vehicle within 20 days of becoming a resident or bringing it into California.",
+   "url": "https://www.dmv.ca.gov/portal/driver-education-and-safety/special-interest-driver-guides/new-to-california/",
+   "sources": [
+    {
+     "url": "https://www.dmv.ca.gov/portal/driver-education-and-safety/special-interest-driver-guides/new-to-california/",
+     "title": "California DMV: New California resident portal"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-driver-licensing",
+   "topic": "boat_registration",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Sailboats over eight feet and any boat with a motor must be registered with the DMV to use California waterways.",
+   "url": "https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/register-your-boat-vessel/",
+   "sources": [
+    {
+     "url": "https://dbw.parks.ca.gov/",
+     "title": "California Division of Boating and Waterways: home"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-cdtfa",
+   "topic": "sales_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "A seller's permit is generally needed to sell or lease tangible goods in California, even temporarily. The permit is free.",
+   "url": "https://cdtfa.ca.gov/formspubs/pub107/applying-for-a-sellers-permit.htm",
+   "fees": "No charge; a security deposit may be required.",
+   "sources": [
+    {
+     "url": "https://cdtfa.ca.gov/formspubs/pub107/applying-for-a-sellers-permit.htm",
+     "title": "CDTFA Publication 107: Applying for a seller's permit"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-ftb",
+   "topic": "income_tax",
+   "audience": [
+    "person"
+   ],
+   "what": "State personal income tax: live help 800-852-5711, weekdays 8 AM to 5 PM.",
+   "url": "https://www.ftb.ca.gov",
+   "sources": [
+    {
+     "url": "https://www.ftb.ca.gov/help/contact/phone-fax.html",
+     "title": "Franchise Tax Board: Phone and fax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-ftb",
+   "topic": "corporate_tax",
+   "audience": [
+    "company"
+   ],
+   "what": "Business income tax for corporations, LLCs and partnerships.",
+   "url": "https://www.ftb.ca.gov",
+   "sources": [
+    {
+     "url": "https://www.ftb.ca.gov/help/contact/phone-fax.html",
+     "title": "Franchise Tax Board: Phone and fax"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-sos",
+   "topic": "company_registration",
+   "audience": [
+    "company"
+   ],
+   "what": "Files and keeps records for corporations, LLCs, partnerships and LLPs; file online in bizfile Online.",
+   "url": "https://bizfileonline.sos.ca.gov/",
+   "sources": [
+    {
+     "url": "https://www.sos.ca.gov/business-programs/business-entities",
+     "title": "California Secretary of State: Business Entities"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-dca",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses professionals through its boards and bureaus and investigates complaints.",
+   "url": "https://www.dca.ca.gov",
+   "sources": [
+    {
+     "url": "https://www.dca.ca.gov/about_us/index.shtml",
+     "title": "California Department of Consumer Affairs: About DCA"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-dbw",
+   "topic": "boater_license",
+   "audience": [
+    "person"
+   ],
+   "what": "From 1 January 2025 all boaters, regardless of age, must carry a California Boater Card when operating a motorised vessel on state waterways.",
+   "url": "https://californiaboatercard.com/",
+   "sources": [
+    {
+     "url": "https://dbw.parks.ca.gov/",
+     "title": "California Division of Boating and Waterways: home"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-cdfw",
+   "topic": "hunting_license",
+   "audience": [
+    "person"
+   ],
+   "what": "A hunting licence is required to take birds or mammals. Anyone who has not held a California hunting licence before needs hunter education.",
+   "url": "https://wildlife.ca.gov/Licensing/Hunting",
+   "sources": [
+    {
+     "url": "https://wildlife.ca.gov/Licensing/Hunting",
+     "title": "CDFW: Hunting licenses and tags"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-cdfw",
+   "topic": "fishing_license",
+   "audience": [
+    "person"
+   ],
+   "what": "Anyone 16 or older must have a sport fishing licence. Buy online, from licence agents or at CDFW offices.",
+   "url": "https://wildlife.ca.gov/Licensing/Fishing",
+   "sources": [
+    {
+     "url": "https://wildlife.ca.gov/Licensing/Fishing",
+     "title": "CDFW: Sport fishing licenses and report cards"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ]
 }
