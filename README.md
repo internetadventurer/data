@@ -14,7 +14,7 @@ Everything here is a file you can read, check and change. A pull request is how 
 | [`runs/`](runs) | Research batches. Each value names its source, says whether the page was opened and showed it (`read`) or the evidence is weaker (`found`), and when it was checked |
 | [`profiles/`](profiles) | Named sets of weights that rank places ("a fresh start", "working remotely", "retiring"); computed, never picked by hand |
 | [`relations/`](relations) | Facts about a pair of places: what a passport needs to visit each country |
-| [`authorities/`](authorities) | Who governs what, one file per jurisdiction, in the format of [`docs/authorities.md`](docs/authorities.md) |
+| [`authorities/`](authorities) | Who governs what, one file per jurisdiction, in the format of [`docs/authorities.md`](docs/authorities.md): the US and every state and DC, Spain and Catalonia, and the seed places (Vero Beach, Indian River County, San Francisco, Barcelona) |
 | [`sources.yaml`](sources.yaml) | Every publisher a value may cite, with its licence and what that lets us do (store, aggregate or link only) |
 | [`research/PROMPT.md`](research/PROMPT.md) | The research instructions every agent run follows, so anyone can repeat one |
 | [`dist/`](dist) | The built release the app imports, and the coverage report. Built, never edited |
@@ -28,13 +28,16 @@ uv run ia-data check    # every file, every rule
 uv run ia-data report   # coverage, and what is due for a check today
 ```
 
+GitHub Actions is paused for billing, so the pull request check (`.github/workflows/check.yml`) doesn't run for now. Run the
+same commands yourself before you commit (see [CONTRIBUTING.md](CONTRIBUTING.md#before-you-open-a-pull-request)).
+
 Then pick a way to help, in [CONTRIBUTING.md](CONTRIBUTING.md): fix a value, research a batch, add a criterion, a place or
 an authority.
 
 ## How it reaches the site
 
-`uv run ia-data build` checks everything and writes `dist/ia-research.json`. The app's `mise run research:pull` copies
-that file in, and the next deploy loads it: each value becomes a sourced claim on its place page, the rankings
+`uv run ia-data build` checks everything and writes `dist/ia-research.json`. The app's `mise run opendata:pull` (in
+[internetadventurer/internetadventurer](https://github.com/internetadventurer/internetadventurer)) copies that file in, and the next deploy loads it: each value becomes a sourced claim on its place page, the rankings
 recompute, and the authorities appear under "Who does what". Facts the app gathers itself (Wikidata, the World Bank,
 UNESCO lists, published rankings) are defined here with `from:` and read from the app, so a ranking uses every source
 we have.

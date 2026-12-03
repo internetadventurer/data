@@ -63,8 +63,9 @@ from it; never place a place by hand.
 
 ```sh
 uv run ia-data check     # 0 errors
-uv run pytest -q         # the tool's own tests
 uv run ia-data build     # updates dist/; commit it with your change
+uv run pytest -q         # the tool's own tests (one checks dist/ matches, so build first)
+uv run ruff check        # the tool's code style
 ```
 
 The pull request template asks what you covered, your sources and what you couldn't find.

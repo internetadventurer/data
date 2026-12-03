@@ -7,7 +7,7 @@ uv = "latest"
 [tasks.check]
 run = "uv run ia-data check"
 [tasks.test]
-run = "uv run pytest -q && uv run ruff check"
+run = "uv run ia-data build && uv run pytest -q && uv run ruff check"   # build first: a test checks dist/ is current
 [tasks.build]
 run = "uv run ia-data build"
 [tasks.report]
