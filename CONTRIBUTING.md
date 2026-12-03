@@ -38,6 +38,22 @@ the level and every identifier you can find (Wikidata, CBSA, FIPS, GeoNames).
 One file per jurisdiction in `authorities/`, in the format of [docs/authorities.md](docs/authorities.md). Use only
 official pages, put in only what a page shows, and set `checked` to the day you read it.
 
+## From the site
+
+Members suggest who handles a topic in a place on internetadventurer.com, with the official page that shows it. An
+editor opens the page before accepting. Administrators download the accepted ones from Admin
+(`/api/v1/admin/opendata/guide-export`, format `ia-guide-contributions/1`). For each item:
+
+1. Open the source again. If it no longer shows the fact, skip the item.
+2. Add the authority (or reuse one that exists) and a responsibility for the topic to the place's jurisdiction file.
+3. Cite the item's source, set `checked` to the day you read it, and credit `contributed_by` in the run notes.
+
+## From other projects
+
+Our own research runs and Alyrova's research send values the same way as any run: read on an official page, each with
+its source, `status` set as this repository's rules say. Only public facts about places and authorities. Never
+anything about a customer, a family, an advisor, a member or any other person. Name the project in the run's `by`.
+
 ## Add a profile
 
 A profile in `profiles/` is weights from 0 to 5 per group. Describe who it is for in a sentence. Rankings are computed
