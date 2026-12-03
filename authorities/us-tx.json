@@ -16,15 +16,19 @@
    "kind": "agency",
    "level": "state",
    "jurisdiction": "us-tx",
-   "website": "http://www.dps.texas.gov/DriverLicense/",
+   "website": "https://www.dps.texas.gov/DriverLicense/cdl.html",
    "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
    "sources": [
     {
      "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
      "title": "FMCSA: Commercial Driver's License state resources and programs"
+    },
+    {
+     "url": "https://www.dps.texas.gov/DriverLicense/cdl.html",
+     "title": "Driver License | Department of Public Safety"
     }
    ],
-   "checked": "2026-11-21"
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -36,14 +40,18 @@
     "company"
    ],
    "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
-   "url": "http://www.dps.texas.gov/DriverLicense/",
+   "url": "https://www.dps.texas.gov/DriverLicense/cdl.html",
    "sources": [
     {
      "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
      "title": "FMCSA: Commercial Driver's License state resources and programs"
+    },
+    {
+     "url": "https://www.dps.texas.gov/DriverLicense/cdl.html",
+     "title": "Driver License | Department of Public Safety"
     }
    ],
-   "checked": "2026-11-21"
+   "checked": "2026-12-03"
   }
  ]
 }

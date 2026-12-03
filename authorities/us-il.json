@@ -16,15 +16,19 @@
    "kind": "agency",
    "level": "state",
    "jurisdiction": "us-il",
-   "website": "http://www.cyberdriveillinois.com/departments/drivers/home.html",
+   "website": "https://www.illinois.gov/services/service.renew-driver.html",
    "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
    "sources": [
     {
      "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
      "title": "FMCSA: Commercial Driver's License state resources and programs"
+    },
+    {
+     "url": "https://www.illinois.gov/services/service.renew-driver.html",
+     "title": "Illinois.gov: Renew a Driver's License (provided by the Office of the Secretary of State)"
     }
    ],
-   "checked": "2026-11-21"
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -36,14 +40,18 @@
     "company"
    ],
    "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
-   "url": "http://www.cyberdriveillinois.com/departments/drivers/home.html",
+   "url": "https://www.illinois.gov/services/service.renew-driver.html",
    "sources": [
     {
      "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
      "title": "FMCSA: Commercial Driver's License state resources and programs"
+    },
+    {
+     "url": "https://www.illinois.gov/services/service.renew-driver.html",
+     "title": "Illinois.gov: Renew a Driver's License (provided by the Office of the Secretary of State)"
     }
    ],
-   "checked": "2026-11-21"
+   "checked": "2026-12-03"
   }
  ]
 }

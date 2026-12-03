@@ -16,15 +16,19 @@
    "kind": "agency",
    "level": "state",
    "jurisdiction": "us-ak",
-   "website": "http://doa.alaska.gov/dmv/dmvhome.htm",
+   "website": "https://dmv.alaska.gov/credential-services/driver-license-permit-and-state-id",
    "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
    "sources": [
     {
      "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
      "title": "FMCSA: Commercial Driver's License state resources and programs"
+    },
+    {
+     "url": "https://dmv.alaska.gov/credential-services/driver-license-permit-and-state-id",
+     "title": "Alaska DMV: Driver License, Permit, and State ID"
     }
    ],
-   "checked": "2026-11-21"
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -36,14 +40,18 @@
     "company"
    ],
    "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
-   "url": "http://doa.alaska.gov/dmv/dmvhome.htm",
+   "url": "https://dmv.alaska.gov/credential-services/driver-license-permit-and-state-id",
    "sources": [
     {
      "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
      "title": "FMCSA: Commercial Driver's License state resources and programs"
+    },
+    {
+     "url": "https://dmv.alaska.gov/credential-services/driver-license-permit-and-state-id",
+     "title": "Alaska DMV: Driver License, Permit, and State ID"
     }
    ],
-   "checked": "2026-11-21"
+   "checked": "2026-12-03"
   }
  ]
 }

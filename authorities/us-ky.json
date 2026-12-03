@@ -12,19 +12,23 @@
  "authorities": [
   {
    "id": "us-ky-driver-licensing",
-   "name": "Kentucky State Police",
+   "name": "Kentucky Transportation Cabinet, Division of Driver Licensing",
    "kind": "agency",
    "level": "state",
    "jurisdiction": "us-ky",
-   "website": "http://www.kentuckystatepolice.org/",
-   "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
+   "website": "https://drive.ky.gov/Drivers",
+   "summary": "Issues Kentucky driver licences, including commercial driver's licences (CDL), at its Driver Licensing Regional Offices; the Kentucky State Police run the written and road tests. FMCSA's list still names the State Police.",
    "sources": [
     {
      "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
      "title": "FMCSA: Commercial Driver's License state resources and programs"
+    },
+    {
+     "url": "https://drive.ky.gov/Drivers",
+     "title": "Drivers Services - DRIVE (Kentucky Transportation Cabinet)"
     }
    ],
-   "checked": "2026-11-21"
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -36,14 +40,18 @@
     "company"
    ],
    "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
-   "url": "http://www.kentuckystatepolice.org/",
+   "url": "https://drive.ky.gov/Drivers",
    "sources": [
     {
      "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
      "title": "FMCSA: Commercial Driver's License state resources and programs"
+    },
+    {
+     "url": "https://drive.ky.gov/Drivers",
+     "title": "Drivers Services - DRIVE (Kentucky Transportation Cabinet)"
     }
    ],
-   "checked": "2026-11-21"
+   "checked": "2026-12-03"
   }
  ]
 }

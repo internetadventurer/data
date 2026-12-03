@@ -16,15 +16,19 @@
    "kind": "agency",
    "level": "state",
    "jurisdiction": "us-md",
-   "website": "http://www.mva.maryland.gov/",
+   "website": "https://mva.maryland.gov/licenses-ids/get-new-license-permit-or-id",
    "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
    "sources": [
     {
      "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
      "title": "FMCSA: Commercial Driver's License state resources and programs"
+    },
+    {
+     "url": "https://mva.maryland.gov/licenses-ids/get-new-license-permit-or-id",
+     "title": "Get a New License, Permit or ID | MDOT Motor Vehicle Administration"
     }
    ],
-   "checked": "2026-11-21"
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -36,14 +40,18 @@
     "company"
    ],
    "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
-   "url": "http://www.mva.maryland.gov/",
+   "url": "https://mva.maryland.gov/licenses-ids/get-new-license-permit-or-id",
    "sources": [
     {
      "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
      "title": "FMCSA: Commercial Driver's License state resources and programs"
+    },
+    {
+     "url": "https://mva.maryland.gov/licenses-ids/get-new-license-permit-or-id",
+     "title": "Get a New License, Permit or ID | MDOT Motor Vehicle Administration"
     }
    ],
-   "checked": "2026-11-21"
+   "checked": "2026-12-03"
   }
  ]
 }

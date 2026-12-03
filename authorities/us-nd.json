@@ -16,15 +16,19 @@
    "kind": "agency",
    "level": "state",
    "jurisdiction": "us-nd",
-   "website": "http://www.dot.nd.gov/divisions/driverslicense/driver.htm",
+   "website": "https://www.dot.nd.gov/driver",
    "summary": "The agency FMCSA lists for this state's driver licensing, including commercial driver's licences (CDL).",
    "sources": [
     {
      "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
      "title": "FMCSA: Commercial Driver's License state resources and programs"
+    },
+    {
+     "url": "https://www.dot.nd.gov/driver",
+     "title": "Driver | NDDOT"
     }
    ],
-   "checked": "2026-11-21"
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -36,14 +40,18 @@
     "company"
    ],
    "what": "Issues driver licences, including commercial driver's licences (CDL) under the federal CDL standards.",
-   "url": "http://www.dot.nd.gov/divisions/driverslicense/driver.htm",
+   "url": "https://www.dot.nd.gov/driver",
    "sources": [
     {
      "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs",
      "title": "FMCSA: Commercial Driver's License state resources and programs"
+    },
+    {
+     "url": "https://www.dot.nd.gov/driver",
+     "title": "Driver | NDDOT"
     }
    ],
-   "checked": "2026-11-21"
+   "checked": "2026-12-03"
   }
  ]
 }
