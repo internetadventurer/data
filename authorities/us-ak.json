@@ -85,6 +85,90 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ak-elections",
+   "name": "Alaska Division of Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ak",
+   "website": "https://www.elections.alaska.gov/",
+   "summary": "Runs state elections and voter registration. It is part of the Office of the Lieutenant Governor.",
+   "digital": [
+    {
+     "name": "Online voter registration",
+     "kind": "portal",
+     "url": "https://voterregistration.alaska.gov/",
+     "notes": "Needs an Alaska driver's license or state ID card."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.elections.alaska.gov/voter-information/",
+     "title": "Alaska Division of Elections: Voter information"
+    },
+    {
+     "url": "https://www.fec.gov/introduction-campaign-finance/how-to-research-public-records/state-election-offices",
+     "title": "FEC: State election offices"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ak-ag",
+   "name": "Alaska Attorney General's Office (Department of Law)",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ak",
+   "website": "https://law.alaska.gov/",
+   "summary": "The state's attorney general and Department of Law. Its Consumer Protection Unit enforces Alaska's consumer protection laws.",
+   "contact": {
+    "phone": "+1 907 269 5100",
+    "address": "1031 West 4th Avenue, Suite 200, Anchorage, AK 99501-1994"
+   },
+   "sources": [
+    {
+     "url": "https://law.alaska.gov/department/civil/consumer/cp_complaint.html",
+     "title": "Alaska Department of Law: File a consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ak-dhsem",
+   "name": "Alaska Division of Homeland Security and Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ak",
+   "local_name": "DHS&EM",
+   "website": "https://ready.alaska.gov/",
+   "summary": "Part of the Department of Military and Veterans Affairs. Plans for disasters and works on hazard mitigation with local emergency managers.",
+   "contact": {
+    "address": "Building 49000, Army Guard Road, JBER, AK 99505"
+   },
+   "sources": [
+    {
+     "url": "https://ready.alaska.gov/Plans/",
+     "title": "Alaska DHS&EM: Plans"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ak-courts",
+   "name": "Alaska Court System",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-ak",
+   "website": "https://courts.alaska.gov/",
+   "summary": "The state courts: Supreme Court, Court of Appeals, Superior Court and District Court. The Supreme Court also runs the court system.",
+   "sources": [
+    {
+     "url": "https://courts.alaska.gov/main/ctinfo.htm",
+     "title": "Alaska Court System: Court system information"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -176,6 +260,92 @@
     {
      "url": "https://dmv.alaska.gov/vehicle-services/general-vehicle-registration/",
      "title": "Alaska DMV: General vehicle registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ak-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Registers voters. Register online, by mail, or in person at a Division of Elections office or a voter registration agency such as a DMV office or a city or borough clerk.",
+   "how": "Online at voterregistration.alaska.gov with an Alaska driver's license or state ID. Paper forms go to a regional elections office with a copy of your ID.",
+   "url": "https://www.elections.alaska.gov/voter-information/",
+   "sources": [
+    {
+     "url": "https://www.elections.alaska.gov/voter-information/",
+     "title": "Alaska Division of Elections: Voter information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ak-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "The Consumer Protection Unit takes complaints about unfair or deceptive trade practices. It usually tries informal mediation and does not act as your lawyer.",
+   "how": "File online or email consumerprotection@alaska.gov. Phone: 907-269-5200, toll free outside Anchorage 1-888-576-2529.",
+   "url": "https://law.alaska.gov/department/civil/consumer/cp_complaint.html",
+   "sources": [
+    {
+     "url": "https://law.alaska.gov/department/civil/consumer/cp_complaint.html",
+     "title": "Alaska Department of Law: File a consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ak-dhsem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Plans for emergencies and works on hazard mitigation and resilience with state agencies, the federal government and local emergency coordinators.",
+   "url": "https://ready.alaska.gov/",
+   "sources": [
+    {
+     "url": "https://ready.alaska.gov/Plans/",
+     "title": "Alaska DHS&EM: Plans"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ak-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The Superior Court tries civil and criminal cases, family, probate and juvenile matters. The District Court hears misdemeanors, small claims and civil claims up to $100,000. The Court of Appeals hears criminal appeals; the Supreme Court is the highest court.",
+   "url": "https://courts.alaska.gov/main/ctinfo.htm",
+   "sources": [
+    {
+     "url": "https://courts.alaska.gov/main/ctinfo.htm",
+     "title": "Alaska Court System: Court system information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ak-cbpl",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses 46 professions and programs, from acupuncturists to veterinarians, many through their boards.",
+   "how": "Apply online. Check a licence with the Professional License Search. Anchorage office: (907) 269-8160.",
+   "url": "https://www.commerce.alaska.gov/web/cbpl/professionallicensing.aspx",
+   "sources": [
+    {
+     "url": "https://www.commerce.alaska.gov/web/cbpl/professionallicensing.aspx",
+     "title": "Alaska CBPL: Professional licensing"
     }
    ],
    "checked": "2026-12-03"

@@ -105,6 +105,42 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-il-sbe",
+   "name": "Illinois State Board of Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-il",
+   "website": "https://www.elections.il.gov/",
+   "summary": "Oversees elections in Illinois and runs online voter registration. Local election authorities keep voter records.",
+   "sources": [
+    {
+     "url": "https://www.elections.il.gov/votingandregistrationsystems/register.aspx",
+     "title": "Illinois State Board of Elections: Online voter registration"
+    },
+    {
+     "url": "https://www.fec.gov/introduction-campaign-finance/how-to-research-public-records/state-election-offices",
+     "title": "FEC: State election offices"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-il-courts",
+   "name": "Illinois Courts (Supreme Court of Illinois)",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-il",
+   "website": "https://www.illinoiscourts.gov/",
+   "summary": "The Supreme Court is the highest court and supervises the whole court system. There is one Appellate Court with five districts, and circuit courts for trials.",
+   "sources": [
+    {
+     "url": "https://www.illinoiscourts.gov/courts/supreme-court/",
+     "title": "Illinois Courts: The Supreme Court of Illinois"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -229,6 +265,40 @@
     {
      "url": "https://illinoisattorneygeneral.gov/Consumer-Protection",
      "title": "Illinois Attorney General: Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-il-sbe",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Runs online voter registration. You can also register at your election authority's office, at a driver's license facility, with a deputy registrar, or by mail.",
+   "how": "Registration closes 27 days before an election. After that, use grace period registration at the election authority's office.",
+   "url": "https://www.elections.il.gov/votingandregistrationsystems/register.aspx",
+   "sources": [
+    {
+     "url": "https://www.elections.il.gov/votingandregistrationsystems/register.aspx",
+     "title": "Illinois State Board of Elections: Online voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-il-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Circuit courts are the trial courts. The Appellate Court (five districts) and the Supreme Court hear appeals. The Supreme Court runs the court system.",
+   "url": "https://www.illinoiscourts.gov/",
+   "sources": [
+    {
+     "url": "https://www.illinoiscourts.gov/courts/supreme-court/",
+     "title": "Illinois Courts: The Supreme Court of Illinois"
     }
    ],
    "checked": "2026-12-03"

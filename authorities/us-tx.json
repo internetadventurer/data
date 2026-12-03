@@ -108,6 +108,98 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tx-sos-elections",
+   "name": "Texas Secretary of State, Elections Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-tx",
+   "website": "https://www.sos.texas.gov/elections/index.shtml",
+   "summary": "Oversees state elections. Each county has a voter registrar.",
+   "sources": [
+    {
+     "url": "https://www.sos.texas.gov/elections/vr/index.shtml",
+     "title": "Texas Secretary of State: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tx-ag-consumer",
+   "name": "Texas Attorney General, Consumer Protection Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-tx",
+   "website": "https://www.texasattorneygeneral.gov/consumer-protection",
+   "summary": "Takes consumer complaints. It cannot act as your lawyer.",
+   "contact": {
+    "address": "PO Box 12548, Austin, TX 78711-2548"
+   },
+   "sources": [
+    {
+     "url": "https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint",
+     "title": "Texas AG: File a consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tx-tdem",
+   "name": "Texas Division of Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-tx",
+   "website": "https://tdem.texas.gov",
+   "summary": "State emergency management. Runs the Texas State Operations Center.",
+   "contact": {
+    "phone": "+1 512 424 2208",
+    "email": "media@tdem.texas.gov",
+    "address": "2883 Highway 71 E, PO Box 285, Del Valle, TX 78617"
+   },
+   "sources": [
+    {
+     "url": "https://www.tdem.texas.gov/about/contact",
+     "title": "TDEM: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tx-judicial-branch",
+   "name": "Texas Judicial Branch",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-tx",
+   "website": "https://www.txcourts.gov",
+   "summary": "Two high courts, the Supreme Court and the Court of Criminal Appeals, 15 courts of appeals and the trial courts. The Office of Court Administration supports them.",
+   "sources": [
+    {
+     "url": "https://www.txcourts.gov/courts/overview/",
+     "title": "Texas Judicial Branch: Courts overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tx-tdlr",
+   "name": "Texas Department of Licensing and Regulation",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-tx",
+   "website": "https://www.tdlr.texas.gov",
+   "summary": "Oversees a broad range of occupations, businesses, facilities and equipment, in 39 programs.",
+   "contact": {
+    "phone": "+1 512 463 6599",
+    "address": "P.O. Box 12157, Austin, TX 78711"
+   },
+   "sources": [
+    {
+     "url": "https://www.tdlr.texas.gov/about.htm",
+     "title": "TDLR: About"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -222,6 +314,90 @@
     {
      "url": "https://www.txdmv.gov/motorists/new-to-texas",
      "title": "TxDMV: New to Texas"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tx-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Apply in person or by mail to the voter registrar of your county. Registration takes effect 30 days after you apply, or on your 18th birthday if later.",
+   "url": "https://www.sos.texas.gov/elections/vr/index.shtml",
+   "sources": [
+    {
+     "url": "https://www.sos.texas.gov/elections/vr/index.shtml",
+     "title": "Texas Secretary of State: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tx-ag-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a consumer complaint online, or print the form and mail it.",
+   "url": "https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint",
+   "sources": [
+    {
+     "url": "https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint",
+     "title": "Texas AG: File a consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tx-tdem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management and disaster response.",
+   "url": "https://www.tdem.texas.gov/about/contact",
+   "sources": [
+    {
+     "url": "https://www.tdem.texas.gov/about/contact",
+     "title": "TDEM: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tx-judicial-branch",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system.",
+   "url": "https://www.txcourts.gov/courts/overview/",
+   "sources": [
+    {
+     "url": "https://www.txcourts.gov/courts/overview/",
+     "title": "Texas Judicial Branch: Courts overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tx-tdlr",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses and regulates many occupations and businesses in 39 programs.",
+   "how": "Toll-free: (800) 803-9202.",
+   "url": "https://www.tdlr.texas.gov/about.htm",
+   "sources": [
+    {
+     "url": "https://www.tdlr.texas.gov/about.htm",
+     "title": "TDLR: About"
     }
    ],
    "checked": "2026-12-03"

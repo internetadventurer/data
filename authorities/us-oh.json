@@ -85,6 +85,87 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-oh-ag-consumer",
+   "name": "Ohio Attorney General, Consumer Protection Section",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-oh",
+   "website": "https://ohioattorneygeneral.gov",
+   "summary": "Enforces laws against unfair and deceptive business practices, and offers a free informal dispute process for consumer complaints.",
+   "contact": {
+    "phone": "+1 800 282 0515"
+   },
+   "sources": [
+    {
+     "url": "https://ohioattorneygeneral.gov/About-AG/Service-Divisions/Consumer-Protection",
+     "title": "Ohio AG: Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-oh-ema",
+   "name": "Ohio Emergency Management Agency",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-oh",
+   "summary": "State emergency management agency.",
+   "contact": {
+    "address": "2855 W. Dublin-Granville Rd., Columbus, OH 43235"
+   },
+   "sources": [
+    {
+     "url": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/PIO/All-HazardsHerald_2026-1.pdf",
+     "title": "Ohio EMA: All-Hazards Herald, Winter 2026"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-oh-supreme-court",
+   "name": "Supreme Court of Ohio",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-oh",
+   "website": "https://www.supremecourt.ohio.gov",
+   "summary": "The court of last resort. It supervises all state courts through its rules, and the Chief Justice runs the judicial branch. Below it: 12 courts of appeals districts, the Court of Claims, a court of common pleas in each county, and municipal and county courts. Mayor's courts are not part of the judicial branch.",
+   "contact": {
+    "phone": "+1 614 387 9000",
+    "address": "65 S. Front Street, Columbus, OH 43215-3431"
+   },
+   "sources": [
+    {
+     "url": "https://supremecourt.ohio.gov/courts/judicial-system-structure",
+     "title": "Supreme Court of Ohio: Judicial system structure"
+    },
+    {
+     "url": "https://www.supremecourt.ohio.gov/about/judicial-system/",
+     "title": "Supreme Court of Ohio: About the Ohio judicial system"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-oh-elicense",
+   "name": "eLicense Ohio Professional Licensure",
+   "kind": "registry",
+   "level": "state",
+   "jurisdiction": "us-oh",
+   "website": "https://elicense.ohio.gov/OH_VerifyLicense",
+   "summary": "The state's online licensing system. 24 state boards and commissions use it, such as the medical, nursing, pharmacy, dental and accountancy boards.",
+   "contact": {
+    "phone": "+1 855 405 5514",
+    "hours": "Help desk Monday to Friday, 8:00 a.m. to 5:00 p.m. ET"
+   },
+   "sources": [
+    {
+     "url": "https://elicense.ohio.gov/OH_SupportPage",
+     "title": "eLicense Ohio: Support"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -195,6 +276,95 @@
     {
      "url": "https://bmv.ohio.gov/new-to-ohio.aspx",
      "title": "Ohio BMV: New to Ohio"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-oh-sos",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register at least 30 days before the election.",
+   "how": "The national mail form goes to the Office of the Ohio Secretary of State, 180 S Civic Center Dr., Columbus, Ohio 43215.",
+   "url": "https://www.eac.gov/nvra-instructions-ohio-english",
+   "sources": [
+    {
+     "url": "https://www.eac.gov/nvra-instructions-ohio-english",
+     "title": "EAC: National Mail Voter Registration Form, Ohio instructions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-oh-ag-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a consumer complaint for free informal dispute resolution.",
+   "how": "AGO Help Center: 800-282-0515.",
+   "url": "https://ohioattorneygeneral.gov/About-AG/Service-Divisions/Consumer-Protection",
+   "sources": [
+    {
+     "url": "https://ohioattorneygeneral.gov/About-AG/Service-Divisions/Consumer-Protection",
+     "title": "Ohio AG: Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-oh-ema",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management, with county emergency management agencies.",
+   "url": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/PIO/All-HazardsHerald_2026-1.pdf",
+   "sources": [
+    {
+     "url": "https://dam.assets.ohio.gov/image/upload/ema.ohio.gov/Documents/PIO/All-HazardsHerald_2026-1.pdf",
+     "title": "Ohio EMA: All-Hazards Herald, Winter 2026"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-oh-supreme-court",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Oversees the state courts. Civil actions against the state go to the Court of Claims.",
+   "url": "https://supremecourt.ohio.gov/courts/judicial-system-structure",
+   "sources": [
+    {
+     "url": "https://supremecourt.ohio.gov/courts/judicial-system-structure",
+     "title": "Supreme Court of Ohio: Judicial system structure"
+    },
+    {
+     "url": "https://www.supremecourt.ohio.gov/about/judicial-system/",
+     "title": "Supreme Court of Ohio: About the Ohio judicial system"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-oh-elicense",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Apply, renew or look up a licence with the boards that use eLicense Ohio. Licensing questions go to your board.",
+   "url": "https://elicense.ohio.gov/OH_VerifyLicense",
+   "sources": [
+    {
+     "url": "https://elicense.ohio.gov/OH_SupportPage",
+     "title": "eLicense Ohio: Support"
     }
    ],
    "checked": "2026-12-03"

@@ -153,6 +153,22 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mo-judiciary",
+   "name": "Missouri Judiciary",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-mo",
+   "website": "https://www.courts.mo.gov/",
+   "summary": "The state courts: circuit courts, the Court of Appeals in three districts, and the Supreme Court of Missouri.",
+   "sources": [
+    {
+     "url": "https://www.courts.mo.gov/page.jsp?id=103114",
+     "title": "Missouri Courts: Court system"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -310,6 +326,23 @@
     {
      "url": "https://sema.dps.mo.gov/about/branches.php",
      "title": "SEMA: Divisions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mo-judiciary",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Cases start in circuit courts, which have associate circuit, civil and criminal, family, juvenile, municipal and probate divisions. The Court of Appeals hears most appeals; the Supreme Court is the final word on state law.",
+   "url": "https://www.courts.mo.gov/page.jsp?id=103114",
+   "sources": [
+    {
+     "url": "https://www.courts.mo.gov/page.jsp?id=103114",
+     "title": "Missouri Courts: Court system"
     }
    ],
    "checked": "2026-12-03"

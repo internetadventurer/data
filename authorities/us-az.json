@@ -70,6 +70,69 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-az-sos",
+   "name": "Arizona Secretary of State",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-az",
+   "website": "https://azsos.gov/",
+   "summary": "Its Elections Division oversees state elections. County recorders register voters.",
+   "sources": [
+    {
+     "url": "https://azsos.gov/elections/vote",
+     "title": "Arizona Secretary of State: Register to vote and find election resources"
+    },
+    {
+     "url": "https://www.fec.gov/introduction-campaign-finance/how-to-research-public-records/state-election-offices",
+     "title": "FEC: State election offices"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-az-ag",
+   "name": "Arizona Attorney General's Office",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-az",
+   "website": "https://www.azag.gov/",
+   "summary": "The state's attorney general. Its Consumer Information and Complaints Unit reviews all consumer complaints.",
+   "contact": {
+    "phone": "+1 602 542 5025",
+    "address": "2005 N Central Ave, Phoenix, AZ 85004"
+   },
+   "digital": [
+    {
+     "name": "Consumer complaint",
+     "kind": "portal",
+     "url": "https://consumer-complaint.azag.gov/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.azag.gov/complaints/consumer",
+     "title": "Arizona Attorney General: File a consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-az-courts",
+   "name": "Arizona Judicial Branch",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-az",
+   "website": "https://www.azcourts.gov/",
+   "summary": "The state courts, led by the Arizona Supreme Court: Supreme Court, Court of Appeals, Superior Court, and justice of the peace and municipal courts.",
+   "sources": [
+    {
+     "url": "https://www.azcourts.gov/guidetoazcourts/Todays-Court-System-Has-Three-Levels",
+     "title": "Arizona courts: Today's court system has three levels"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -170,6 +233,57 @@
     {
      "url": "https://azdot.gov/motor-vehicles/vehicle-services/vehicle-registration",
      "title": "ADOT MVD: Vehicle registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-az-sos",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "County recorders register voters. Register online through Service Arizona with an Arizona driver license or non-operating ID, or by mail or in person with your county recorder.",
+   "how": "Register by midnight on the 29th day before the election. Voter line: 1-877-843-8683.",
+   "url": "https://azsos.gov/elections/vote",
+   "sources": [
+    {
+     "url": "https://azsos.gov/elections/vote",
+     "title": "Arizona Secretary of State: Register to vote and find election resources"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-az-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Reviews complaints about deceptive or unfair practices in selling or advertising goods or services.",
+   "how": "File online, or mail the form to the Phoenix or Tucson office. Phone: Phoenix (602) 542-5763, Tucson (520) 628-6648.",
+   "url": "https://www.azag.gov/complaints/consumer",
+   "sources": [
+    {
+     "url": "https://www.azag.gov/complaints/consumer",
+     "title": "Arizona Attorney General: File a consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-az-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Three levels. Justice of the peace and municipal courts hear limited cases. The Superior Court is the statewide trial court, with at least one site in each county. The Court of Appeals and the Supreme Court hear appeals.",
+   "url": "https://www.azcourts.gov/guidetoazcourts/Todays-Court-System-Has-Three-Levels",
+   "sources": [
+    {
+     "url": "https://www.azcourts.gov/guidetoazcourts/Todays-Court-System-Has-Three-Levels",
+     "title": "Arizona courts: Today's court system has three levels"
     }
    ],
    "checked": "2026-12-03"

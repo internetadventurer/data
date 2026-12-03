@@ -85,6 +85,55 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-al-ag",
+   "name": "Alabama Attorney General's Office",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-al",
+   "website": "https://www.alabamaag.gov/",
+   "summary": "The state's attorney general. Its Consumer Interest Division takes consumer complaints.",
+   "contact": {
+    "phone": "+1 334 242 7300",
+    "address": "501 Washington Avenue, Montgomery, AL 36104"
+   },
+   "digital": [
+    {
+     "name": "Consumer complaint form",
+     "kind": "portal",
+     "url": "https://www.alabamaag.gov/consumer-complaint/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.alabamaag.gov/consumer-complaint/",
+     "title": "Alabama Attorney General: Consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-al-ema",
+   "name": "Alabama Emergency Management Agency",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-al",
+   "local_name": "AEMA",
+   "website": "https://ema.alabama.gov/",
+   "summary": "The state's emergency management agency. Lists statewide and county emergency contacts.",
+   "contact": {
+    "phone": "+1 205 280 2200",
+    "address": "P.O. Box 2160, Clanton, AL 35046",
+    "contact_url": "https://ema.alabama.gov/contact/"
+   },
+   "sources": [
+    {
+     "url": "https://ema.alabama.gov/contact/",
+     "title": "Alabama EMA: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -189,6 +238,58 @@
     {
      "url": "https://www.revenue.alabama.gov/faqs/where-do-i-go-to-register-my-motor-vehicle-in-alabama/",
      "title": "Alabama DOR: Where do I go to register my motor vehicle in Alabama?"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-al-sos",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "County boards of registrars take voter registrations, decide eligibility and mail the voter card. The Secretary of State's Elections Division runs online registration.",
+   "how": "Register online at alabamainteractive.org/sos/voter_registration, or mail the form to your county board of registrars. Elections Division: 1-800-274-8683.",
+   "url": "https://www.sos.alabama.gov/alabama-votes/voter/register-to-vote",
+   "sources": [
+    {
+     "url": "https://www.sos.alabama.gov/alabama-votes/voter/register-to-vote",
+     "title": "Alabama Secretary of State: Register to vote / update your information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-al-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Takes consumer complaints and assigns them to a consumer specialist. Filing a complaint is not a legal action, and the office gives no legal advice.",
+   "how": "File online. Consumer hotline: 1-800-392-5658 or 334-242-7335.",
+   "url": "https://www.alabamaag.gov/consumer-complaint/",
+   "sources": [
+    {
+     "url": "https://www.alabamaag.gov/consumer-complaint/",
+     "title": "Alabama Attorney General: Consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-al-ema",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "State emergency management. Its contact page lists county emergency management contacts.",
+   "how": "Toll free: 1-800-843-0699.",
+   "url": "https://ema.alabama.gov/contact/",
+   "sources": [
+    {
+     "url": "https://ema.alabama.gov/contact/",
+     "title": "Alabama EMA: Contact"
     }
    ],
    "checked": "2026-12-03"

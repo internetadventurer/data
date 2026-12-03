@@ -88,6 +88,83 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-me-sos-elections",
+   "name": "Maine Division of Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-me",
+   "website": "https://www.maine.gov/sos/cec/elec/index.html",
+   "summary": "The elections office of the Department of the Secretary of State. Runs online voter registration.",
+   "contact": {
+    "phone": "+1 207 624 7650",
+    "email": "cec.elections@maine.gov"
+   },
+   "sources": [
+    {
+     "url": "https://registertovote.sos.maine.gov/",
+     "title": "State of Maine Online Voter Registration Service"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-me-ag",
+   "name": "Office of the Maine Attorney General",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-me",
+   "website": "https://www.maine.gov/ag/consumer/complaints/",
+   "summary": "The state's attorney general. Runs a free consumer mediation service.",
+   "sources": [
+    {
+     "url": "https://www.maine.gov/ag/consumer/complaints/",
+     "title": "Maine Attorney General: File a consumer complaint and request mediation"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-me-mema",
+   "name": "Maine Emergency Management Agency",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-me",
+   "local_name": "MEMA",
+   "website": "https://www.maine.gov/mema/about/contact",
+   "summary": "The state's emergency management agency.",
+   "contact": {
+    "phone": "+1 207 624 4400",
+    "contact_url": "https://www.maine.gov/mema/about/contact"
+   },
+   "sources": [
+    {
+     "url": "https://www.maine.gov/mema/about/contact",
+     "title": "MEMA: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-me-judicial-branch",
+   "name": "State of Maine Judicial Branch",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-me",
+   "website": "https://www.courts.maine.gov/",
+   "summary": "The state courts: Supreme Judicial Court, Superior Court and District Court, with an Administrative Office of the Courts.",
+   "contact": {
+    "phone": "+1 207 822 0792",
+    "address": "P.O. Box 4820, Portland, ME 04112-0792"
+   },
+   "sources": [
+    {
+     "url": "https://www.courts.maine.gov/about/index.html",
+     "title": "Maine Judicial Branch: About"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -241,6 +318,75 @@
     {
      "url": "https://www.maine.gov/sos/bmv/vehicles/registering-a-car",
      "title": "Maine BMV: Registering a car"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-me-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register for the first time, update your registration or change party online.",
+   "how": "You need a Maine driver's license or state ID, or the last four digits of your Social Security number and an image of your handwritten signature.",
+   "url": "https://registertovote.sos.maine.gov/",
+   "sources": [
+    {
+     "url": "https://registertovote.sos.maine.gov/",
+     "title": "State of Maine Online Voter Registration Service"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-me-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "The Consumer Information and Mediation Service may mediate your complaint. It is free, voluntary and non-binding. The office gives no legal advice.",
+   "how": "File online and upload your contract or other papers.",
+   "url": "https://www.maine.gov/ag/consumer/complaints/",
+   "sources": [
+    {
+     "url": "https://www.maine.gov/ag/consumer/complaints/",
+     "title": "Maine Attorney General: File a consumer complaint and request mediation"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-me-mema",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "State emergency management. Offers email and text subscriptions for its news.",
+   "how": "Toll free in Maine: 800-452-8735.",
+   "url": "https://www.maine.gov/mema/about/contact",
+   "sources": [
+    {
+     "url": "https://www.maine.gov/mema/about/contact",
+     "title": "MEMA: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-me-judicial-branch",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Runs the state courts: the Supreme Judicial Court, the Superior Court and the District Court.",
+   "url": "https://www.courts.maine.gov/about/index.html",
+   "sources": [
+    {
+     "url": "https://www.courts.maine.gov/about/index.html",
+     "title": "Maine Judicial Branch: About"
     }
    ],
    "checked": "2026-12-03"

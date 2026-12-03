@@ -100,6 +100,84 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wv-sos-elections",
+   "name": "West Virginia Secretary of State, Elections Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wv",
+   "website": "https://sos.wv.gov",
+   "summary": "Oversees state elections. County clerks register voters.",
+   "contact": {
+    "phone": "+1 304 558 6000",
+    "email": "elections@wvsos.gov",
+    "address": "State Capitol Building, Charleston, WV 25305"
+   },
+   "sources": [
+    {
+     "url": "https://sos.wv.gov/elections/voter-information/elections-frequently-asked-questions-faqs",
+     "title": "WV Secretary of State: Elections FAQs"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wv-ag-consumer",
+   "name": "West Virginia Attorney General, Consumer Protection and Anti-Trust Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wv",
+   "website": "https://ago.wv.gov/consumer-protection-antitrust-division",
+   "summary": "Takes general and broadband consumer complaints.",
+   "contact": {
+    "phone": "+1 304 558 8986",
+    "email": "consumer.complaint@wvago.gov",
+    "address": "PO Box 1789, Charleston, WV 25326-1789"
+   },
+   "sources": [
+    {
+     "url": "https://ago.wv.gov/file-complaint-consumer-protection-division",
+     "title": "WV AG: File a complaint with the Consumer Protection Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wv-emd",
+   "name": "West Virginia Emergency Management Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wv",
+   "website": "https://emd.wv.gov",
+   "summary": "State emergency management agency.",
+   "contact": {
+    "phone": "+1 304 558 5380",
+    "address": "Building 2000, Box 1P, 2001 Union Carbide Drive, South Charleston, WV 25303"
+   },
+   "sources": [
+    {
+     "url": "https://emd.wv.gov/contact-us",
+     "title": "WV Emergency Management: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wv-judiciary",
+   "name": "West Virginia Judiciary",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-wv",
+   "website": "https://www.courtswv.gov",
+   "summary": "Supreme Court of Appeals, Intermediate Court of Appeals, circuit, family and magistrate courts.",
+   "sources": [
+    {
+     "url": "https://www.courtswv.gov/info-for/public",
+     "title": "WV Judiciary: Information for the public"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -203,6 +281,73 @@
     {
      "url": "https://sos.wv.gov/business",
      "title": "WV Secretary of State: Business"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wv-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online, by mail to your county clerk, or in person at the county clerk's office or the DMV. Register at least 21 days before the election.",
+   "url": "https://sos.wv.gov/elections/voter-information/elections-frequently-asked-questions-faqs",
+   "sources": [
+    {
+     "url": "https://sos.wv.gov/elections/voter-information/elections-frequently-asked-questions-faqs",
+     "title": "WV Secretary of State: Elections FAQs"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wv-ag-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a general or broadband complaint online, or by mail.",
+   "how": "Consumer Protection Hotline: 1-800-368-8808.",
+   "url": "https://ago.wv.gov/file-complaint-consumer-protection-division",
+   "sources": [
+    {
+     "url": "https://ago.wv.gov/file-complaint-consumer-protection-division",
+     "title": "WV AG: File a complaint with the Consumer Protection Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wv-emd",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management and disaster response.",
+   "url": "https://emd.wv.gov/contact-us",
+   "sources": [
+    {
+     "url": "https://emd.wv.gov/contact-us",
+     "title": "WV Emergency Management: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wv-judiciary",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "State courts. Find court information by county, court records, forms and jury information.",
+   "url": "https://www.courtswv.gov/info-for/public",
+   "sources": [
+    {
+     "url": "https://www.courtswv.gov/info-for/public",
+     "title": "WV Judiciary: Information for the public"
     }
    ],
    "checked": "2026-12-03"

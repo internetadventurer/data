@@ -69,6 +69,99 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-va-elections",
+   "name": "Virginia Department of Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-va",
+   "website": "https://www.elections.virginia.gov",
+   "summary": "The state elections agency. Local general registrars register voters.",
+   "contact": {
+    "phone": "+1 800 552 9745",
+    "email": "info@elections.virginia.gov"
+   },
+   "sources": [
+    {
+     "url": "https://www.elections.virginia.gov/registration/how-to-register/",
+     "title": "Virginia Department of Elections: How to register"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-va-ag-consumer",
+   "name": "Virginia Attorney General, Consumer Protection Section",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-va",
+   "website": "https://www.oag.state.va.us/consumer-protection/",
+   "summary": "Enforces consumer protection laws against fraud and deception. Virginia's central clearinghouse for consumer complaints; it refers some to other agencies.",
+   "contact": {
+    "phone": "+1 804 786 2042"
+   },
+   "sources": [
+    {
+     "url": "https://www.oag.state.va.us/consumer-protection/about-us",
+     "title": "Virginia AG: Consumer Protection, about us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-va-vdem",
+   "name": "Virginia Department of Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-va",
+   "website": "https://vdem.virginia.gov",
+   "summary": "State emergency management agency.",
+   "contact": {
+    "address": "9711 Farrar Court, North Chesterfield, VA 23236"
+   },
+   "sources": [
+    {
+     "url": "https://vdem.virginia.gov/contact/",
+     "title": "VDEM: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-va-judicial-system",
+   "name": "Virginia's Judicial System",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-va",
+   "website": "https://www.vacourts.gov",
+   "summary": "Supreme Court of Virginia, Court of Appeals, circuit courts, general district courts, juvenile and domestic relations district courts, and magistrates.",
+   "contact": {
+    "address": "Office of the Executive Secretary, Supreme Court of Virginia, 100 North Ninth Street, Richmond, VA 23219"
+   },
+   "sources": [
+    {
+     "url": "https://vacourts.gov/courts/home.html",
+     "title": "Virginia's Judicial System: Courts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-va-dpor",
+   "name": "Virginia Department of Professional and Occupational Regulation",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-va",
+   "website": "https://www.dpor.virginia.gov",
+   "summary": "Licenses qualified people and businesses and enforces standards of conduct, through 18 regulatory boards and programs.",
+   "sources": [
+    {
+     "url": "https://www.dpor.virginia.gov/About",
+     "title": "DPOR: About"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -173,6 +266,91 @@
     {
      "url": "https://www.dmv.virginia.gov/moving/new-virginia",
      "title": "Virginia DMV: New to Virginia"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-va-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online, by mail, or at your local voter registration office, a DMV office or a public library. Register at least 11 days before a general or primary election.",
+   "how": "After the deadline, you can still register at your local office and vote a provisional ballot.",
+   "url": "https://www.elections.virginia.gov/registration/how-to-register/",
+   "sources": [
+    {
+     "url": "https://www.elections.virginia.gov/registration/how-to-register/",
+     "title": "Virginia Department of Elections: How to register"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-va-ag-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a consumer complaint online. An agency search shows which office handles your issue.",
+   "how": "Consumer Protection Hotline: 804-786-2042.",
+   "url": "https://www.oag.state.va.us/consumer-protection/index.php/file-a-complaint",
+   "sources": [
+    {
+     "url": "https://www.oag.state.va.us/consumer-protection/about-us",
+     "title": "Virginia AG: Consumer Protection, about us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-va-vdem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management and disaster response.",
+   "url": "https://vdem.virginia.gov/contact/",
+   "sources": [
+    {
+     "url": "https://vdem.virginia.gov/contact/",
+     "title": "VDEM: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-va-judicial-system",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system.",
+   "url": "https://vacourts.gov/courts/home.html",
+   "sources": [
+    {
+     "url": "https://vacourts.gov/courts/home.html",
+     "title": "Virginia's Judicial System: Courts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-va-dpor",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses many professions and businesses through 18 boards and programs.",
+   "url": "https://www.dpor.virginia.gov/About",
+   "sources": [
+    {
+     "url": "https://www.dpor.virginia.gov/About",
+     "title": "DPOR: About"
     }
    ],
    "checked": "2026-12-03"

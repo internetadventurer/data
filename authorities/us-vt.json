@@ -81,6 +81,105 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-vt-sos-elections",
+   "name": "Vermont Secretary of State, Elections Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-vt",
+   "website": "https://sos.vermont.gov/elections",
+   "summary": "Oversees state elections. Town and city clerks register voters.",
+   "contact": {
+    "address": "128 State Street, Montpelier, VT 05633",
+    "hours": "Monday to Friday, 7:45 to 4:30, except holidays"
+   },
+   "sources": [
+    {
+     "url": "https://sos.vermont.gov/elections/voters/registration",
+     "title": "Vermont Secretary of State: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-vt-ago-cap",
+   "name": "Vermont Attorney General's Office, Consumer Assistance Program",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-vt",
+   "website": "https://ago.vermont.gov/cap",
+   "summary": "Takes consumer complaints and sends them to the business for a response.",
+   "contact": {
+    "phone": "+1 800 649 2424",
+    "address": "109 State Street, Montpelier, VT 05609-1001"
+   },
+   "sources": [
+    {
+     "url": "https://ago.vermont.gov/cap/get-help-consumer-complaint",
+     "title": "Vermont AGO: Get help with a consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-vt-vem",
+   "name": "Vermont Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-vt",
+   "website": "https://vem.vermont.gov",
+   "summary": "State emergency management, on the Department of Public Safety's site.",
+   "digital": [
+    {
+     "name": "Vermont Alert",
+     "kind": "alerts",
+     "url": "https://www.vtalert.gov"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://vem.vermont.gov/alerts",
+     "title": "Vermont Emergency Management: Alerts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-vt-judiciary",
+   "name": "Vermont Judiciary",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-vt",
+   "website": "https://www.vtcourts.gov",
+   "summary": "The Supreme Court, the Superior Court (civil, criminal, environmental, family and probate divisions) and the statewide Judicial Bureau. The justices run the system with the court administrator.",
+   "sources": [
+    {
+     "url": "https://www.vtcourts.gov/about-vermont-judiciary",
+     "title": "Vermont Judiciary: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-vt-opr",
+   "name": "Vermont Office of Professional Regulation",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-vt",
+   "website": "https://sos.vermont.gov/opr",
+   "summary": "A division of the Secretary of State's office. Licenses 50 professions.",
+   "contact": {
+    "phone": "+1 802 828 1505",
+    "address": "89 Main Street, Montpelier, VT 05602"
+   },
+   "sources": [
+    {
+     "url": "https://sos.vermont.gov/opr/about-opr",
+     "title": "Vermont OPR: About"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -231,6 +330,89 @@
     {
      "url": "https://dmv.vermont.gov/registrations/new/moving-to-vermont",
      "title": "Vermont DMV: Moving to Vermont"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-vt-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online through My Voter Page or with your town or city clerk, on any day up to and including Election Day.",
+   "url": "https://sos.vermont.gov/elections/voters/registration",
+   "sources": [
+    {
+     "url": "https://sos.vermont.gov/elections/voters/registration",
+     "title": "Vermont Secretary of State: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-vt-ago-cap",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a complaint with a short description; it goes to the business for a response.",
+   "url": "https://ago.vermont.gov/cap/get-help-consumer-complaint",
+   "sources": [
+    {
+     "url": "https://ago.vermont.gov/cap/get-help-consumer-complaint",
+     "title": "Vermont AGO: Get help with a consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-vt-vem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management. Sign up for emergency alerts at Vermont Alert.",
+   "url": "https://vem.vermont.gov/alerts",
+   "sources": [
+    {
+     "url": "https://vem.vermont.gov/alerts",
+     "title": "Vermont Emergency Management: Alerts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-vt-judiciary",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system. The Superior Court has civil, criminal, environmental, family and probate divisions.",
+   "url": "https://www.vtcourts.gov/about-vermont-judiciary",
+   "sources": [
+    {
+     "url": "https://www.vtcourts.gov/about-vermont-judiciary",
+     "title": "Vermont Judiciary: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-vt-opr",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses 50 professions to protect the public from incompetent or unethical practitioners.",
+   "url": "https://sos.vermont.gov/opr/about-opr",
+   "sources": [
+    {
+     "url": "https://sos.vermont.gov/opr/about-opr",
+     "title": "Vermont OPR: About"
     }
    ],
    "checked": "2026-12-03"

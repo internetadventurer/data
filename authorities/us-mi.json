@@ -98,6 +98,88 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mi-sos-elections",
+   "name": "Michigan Department of State, Bureau of Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-mi",
+   "website": "https://www.michigan.gov/sos/elections/voting/register-to-vote",
+   "summary": "Oversees elections in Michigan. Local clerks register voters.",
+   "sources": [
+    {
+     "url": "https://www.michigan.gov/sos/elections/voting/register-to-vote",
+     "title": "Michigan Department of State: Register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mi-msp-emhsd",
+   "name": "Michigan State Police, Emergency Management and Homeland Security Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-mi",
+   "local_name": "MSP/EMHSD",
+   "website": "https://www.michigan.gov/msp/divisions/emhsd",
+   "summary": "Plans for, reduces, responds to and recovers from natural and human-made disasters under the Michigan Emergency Management Act.",
+   "sources": [
+    {
+     "url": "https://www.michigan.gov/msp/divisions/emhsd/about-us",
+     "title": "MSP/EMHSD: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mi-courts",
+   "name": "Michigan Courts",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-mi",
+   "website": "https://courts.michigan.gov/",
+   "summary": "Michigan's three-level court system: trial courts, the Court of Appeals and the Supreme Court. It also has a Court of Claims.",
+   "sources": [
+    {
+     "url": "https://courts.michigan.gov/education/learning-center/educator-resources/curriculum/pages/michigan-court-system.aspx",
+     "title": "Michigan Supreme Court Learning Center: Michigan court system"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mi-lara-bpl",
+   "name": "Michigan LARA, Bureau of Professional Licensing",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-mi",
+   "website": "https://www.michigan.gov/lara/bureau-list/bpl/resources/contact-the-bureau-of-professional-licensing",
+   "summary": "Part of the Department of Licensing and Regulatory Affairs. Licenses health professions and many occupations.",
+   "contact": {
+    "phone": "+1 517 241 0199",
+    "email": "BPLHelp@michigan.gov",
+    "address": "PO Box 30670, Lansing, MI 48909"
+   },
+   "digital": [
+    {
+     "name": "MiPLUS",
+     "kind": "portal",
+     "url": "https://www.michigan.gov/miplus"
+    },
+    {
+     "name": "Verify a license",
+     "kind": "lookup",
+     "url": "https://aca-prod.accela.com/MILARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.michigan.gov/lara/bureau-list/bpl/resources/contact-the-bureau-of-professional-licensing",
+     "title": "LARA: Contact the Bureau of Professional Licensing"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -214,6 +296,75 @@
     {
      "url": "https://www.michigan.gov/ag/consumer-protection",
      "title": "Michigan Attorney General: Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mi-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Local clerks register voters. Register online, by mail to your clerk, or in person at your clerk's office.",
+   "how": "Within 14 days of an election and on Election Day, register in person at your clerk's office with proof of residency.",
+   "url": "https://www.michigan.gov/sos/elections/voting/register-to-vote",
+   "sources": [
+    {
+     "url": "https://www.michigan.gov/sos/elections/voting/register-to-vote",
+     "title": "Michigan Department of State: Register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mi-msp-emhsd",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Coordinates state and federal resources to help local governments in emergencies, and runs homeland security programs and federal grants.",
+   "url": "https://www.michigan.gov/msp/divisions/emhsd",
+   "sources": [
+    {
+     "url": "https://www.michigan.gov/msp/divisions/emhsd/about-us",
+     "title": "MSP/EMHSD: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mi-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Almost every case starts and ends in a local trial court. Appeals go to the Court of Appeals and the Supreme Court.",
+   "url": "https://courts.michigan.gov/",
+   "sources": [
+    {
+     "url": "https://courts.michigan.gov/education/learning-center/educator-resources/curriculum/pages/michigan-court-system.aspx",
+     "title": "Michigan Supreme Court Learning Center: Michigan court system"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mi-lara-bpl",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses health professionals (nursing, pharmacy, dentistry, physicians, psychology) and occupations such as barbers, cosmetology, real estate, engineers, architects and social workers.",
+   "how": "Complaints: 517-241-0205. Licensing questions: BPLHelp@michigan.gov.",
+   "url": "https://www.michigan.gov/lara/bureau-list/bpl/resources/contact-the-bureau-of-professional-licensing",
+   "sources": [
+    {
+     "url": "https://www.michigan.gov/lara/bureau-list/bpl/resources/contact-the-bureau-of-professional-licensing",
+     "title": "LARA: Contact the Bureau of Professional Licensing"
     }
    ],
    "checked": "2026-12-03"

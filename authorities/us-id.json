@@ -95,6 +95,76 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-id-ag",
+   "name": "Idaho Office of the Attorney General",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-id",
+   "website": "https://www.ag.idaho.gov/",
+   "summary": "The state's attorney general. Its Consumer Protection Division enforces the Consumer Protection Act and related laws.",
+   "contact": {
+    "phone": "+1 208 334 2400",
+    "address": "700 W. Jefferson Street, Suite 210, P.O. Box 83720, Boise, ID 83720-0010"
+   },
+   "sources": [
+    {
+     "url": "https://www.ag.idaho.gov/consumer-protection/",
+     "title": "Idaho Attorney General: Consumer protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-id-ioem",
+   "name": "Idaho Office of Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-id",
+   "website": "https://ioem.idaho.gov/",
+   "summary": "Guides Idaho in preparing for, protecting against, reducing, responding to and recovering from all hazards.",
+   "contact": {
+    "phone": "+1 208 258 6500",
+    "address": "4040 Guard St., Bldg. 600, Boise, ID 83705-5004"
+   },
+   "sources": [
+    {
+     "url": "https://ioem.idaho.gov/about/contact/",
+     "title": "Idaho Office of Emergency Management: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-id-dopl",
+   "name": "Idaho Division of Occupational and Professional Licenses",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-id",
+   "local_name": "DOPL",
+   "website": "https://dopl.idaho.gov/",
+   "summary": "Licenses building trades, real estate, health professions and other occupations through its boards.",
+   "contact": {
+    "phone": "+1 208 334 3233",
+    "email": "dopl@dopl.idaho.gov",
+    "address": "11341 W. Chinden Blvd., Building 4, Boise, ID 83714",
+    "hours": "Monday to Friday, 8:00 a.m. to 5:00 p.m., except state holidays"
+   },
+   "digital": [
+    {
+     "name": "Online Services",
+     "kind": "portal",
+     "url": "https://edopl.idaho.gov/OnlineServices/_/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://dopl.idaho.gov/chi/chi-licensure-verification/",
+     "title": "Idaho DOPL: Verification of licensure"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -217,6 +287,75 @@
     {
      "url": "https://itd.idaho.gov/dmv/vehicle-registration/",
      "title": "Idaho DMV: Vehicle registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-id-sos",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "County clerks take voter registrations. Register online with a driver's license or ID card, by mail to your county clerk, or in person at the clerk's office, during early voting or on Election Day.",
+   "how": "Online registration closes 11 days before an election. Secretary of State: (208) 334-2852.",
+   "url": "https://voteidaho.gov/voter-registration/",
+   "sources": [
+    {
+     "url": "https://voteidaho.gov/voter-registration/",
+     "title": "VoteIdaho (Idaho Secretary of State): Registering to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-id-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Enforces the Consumer Protection Act, Competition Act, Telephone Solicitation Act and Charitable Solicitation Act, through education, voluntary dispute resolution and enforcement.",
+   "how": "File a complaint online or by mail. Phone: 208-334-2424, toll free 1-800-432-3545.",
+   "url": "https://www.ag.idaho.gov/consumer-protection/",
+   "sources": [
+    {
+     "url": "https://www.ag.idaho.gov/consumer-protection/",
+     "title": "Idaho Attorney General: Consumer protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-id-ioem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management for all hazards.",
+   "url": "https://ioem.idaho.gov/",
+   "sources": [
+    {
+     "url": "https://ioem.idaho.gov/about/contact/",
+     "title": "Idaho Office of Emergency Management: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-id-dopl",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses contractors, electricians, plumbers, real estate, medicine, nursing, pharmacy, accountancy and other occupations.",
+   "how": "Request a free letter of good standing in Online Services.",
+   "url": "https://dopl.idaho.gov/",
+   "sources": [
+    {
+     "url": "https://dopl.idaho.gov/chi/chi-licensure-verification/",
+     "title": "Idaho DOPL: Verification of licensure"
     }
    ],
    "checked": "2026-12-03"

@@ -61,6 +61,81 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nm-doj-consumer",
+   "name": "New Mexico Department of Justice, Consumer Affairs Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nm",
+   "website": "https://nmag.gov",
+   "summary": "Its Consumer Protection Bureau enforces the Unfair Practices Act, investigates consumer complaints and issues public alerts.",
+   "sources": [
+    {
+     "url": "https://nmag.gov/about-the-office/consumer-affairs/",
+     "title": "NM Department of Justice: Consumer Affairs"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nm-dhsem",
+   "name": "New Mexico Department of Homeland Security and Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nm",
+   "website": "https://www.dhsem.nm.gov",
+   "summary": "Coordinates the state's homeland security and emergency management with local, tribal and federal partners. Includes the State Fire Marshal.",
+   "contact": {
+    "phone": "+1 505 476 9600",
+    "address": "PO Box 27111, Santa Fe, NM 87502"
+   },
+   "sources": [
+    {
+     "url": "https://www.nm.gov/departments-and-agencies/department-of-homeland-security-and-emergency-management/",
+     "title": "NM.gov: Department of Homeland Security and Emergency Management"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nm-judicial-branch",
+   "name": "New Mexico Judicial Branch",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-nm",
+   "website": "https://nmcourts.gov",
+   "summary": "Supreme Court, Court of Appeals, district, magistrate, Bernalillo County Metropolitan, municipal and probate courts.",
+   "contact": {
+    "phone": "+1 855 268 7804"
+   },
+   "sources": [
+    {
+     "url": "https://nmcourts.gov/courts-by-county/",
+     "title": "NM Courts: Courts by county"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nm-rld",
+   "name": "New Mexico Regulation and Licensing Department",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-nm",
+   "website": "https://www.rld.nm.gov",
+   "summary": "Its Boards and Commissions Division licenses and regulates more than two dozen professions and specialized trades.",
+   "contact": {
+    "phone": "+1 505 476 4622",
+    "address": "2550 Cerrillos Road, Santa Fe, NM 87505"
+   },
+   "sources": [
+    {
+     "url": "https://www.rld.nm.gov/boards/",
+     "title": "NM RLD: Boards and Commissions"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -162,6 +237,89 @@
     {
      "url": "https://www.mvd.newmexico.gov/?p=6011",
      "title": "NM MVD: Who must title and register a vehicle in New Mexico"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nm-sos",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online with a New Mexico driver's licence or state ID, or mail the paper form to your county clerk. Registration closes 28 days before an election. Same-day registration is also offered.",
+   "url": "https://www.sos.nm.gov/voting-and-elections/voting-faqs/voter-registration/",
+   "sources": [
+    {
+     "url": "https://www.sos.nm.gov/voting-and-elections/voting-faqs/voter-registration/",
+     "title": "NM Secretary of State: Voter registration FAQ"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nm-doj-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Takes consumer complaints and brings cases under the Unfair Practices Act.",
+   "url": "https://nmag.gov/about-the-office/consumer-affairs/",
+   "sources": [
+    {
+     "url": "https://nmag.gov/about-the-office/consumer-affairs/",
+     "title": "NM Department of Justice: Consumer Affairs"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nm-dhsem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Severe weather, wildfire and flood preparedness, state disaster response and disaster grants.",
+   "url": "https://www.nm.gov/departments-and-agencies/department-of-homeland-security-and-emergency-management/",
+   "sources": [
+    {
+     "url": "https://www.nm.gov/departments-and-agencies/department-of-homeland-security-and-emergency-management/",
+     "title": "NM.gov: Department of Homeland Security and Emergency Management"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nm-judicial-branch",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system. The website lists courts by county.",
+   "url": "https://nmcourts.gov/courts-by-county/",
+   "sources": [
+    {
+     "url": "https://nmcourts.gov/courts-by-county/",
+     "title": "NM Courts: Courts by county"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nm-rld",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses and regulates more than two dozen professions and trades through its boards and commissions.",
+   "url": "https://www.rld.nm.gov/boards/",
+   "sources": [
+    {
+     "url": "https://www.rld.nm.gov/boards/",
+     "title": "NM RLD: Boards and Commissions"
     }
    ],
    "checked": "2026-12-03"

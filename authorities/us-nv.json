@@ -69,6 +69,96 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nv-sos-elections",
+   "name": "Nevada Secretary of State, Elections Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nv",
+   "summary": "Runs state elections.",
+   "contact": {
+    "address": "101 North Carson Street, Suite 3, Carson City, NV 89701-4786"
+   },
+   "sources": [
+    {
+     "url": "https://www.eac.gov/nvra-instructions-nevada-english",
+     "title": "EAC: National Mail Voter Registration Form, Nevada instructions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nv-ag-consumer",
+   "name": "Nevada Attorney General, Bureau of Consumer Protection",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nv",
+   "website": "https://ag.nv.gov",
+   "summary": "Led by Nevada's Consumer Advocate. Enforces laws on deceptive trade practices and antitrust, and speaks for consumers on utilities and energy.",
+   "contact": {
+    "phone": "+1 702 486 3132"
+   },
+   "sources": [
+    {
+     "url": "https://ag.nv.gov/About/Consumer_Protection/Bureau_of_Consumer_Protection/",
+     "title": "Nevada AG: Bureau of Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nv-oem",
+   "name": "Nevada Office of Emergency Management / Homeland Security",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nv",
+   "website": "https://www.oem.nv.gov",
+   "summary": "Renamed from the Division of Emergency Management in 2025 and now under the Governor's Office. Runs the Nevada Emergency Operations Center.",
+   "contact": {
+    "phone": "+1 775 687 0300",
+    "address": "2478 Fairview Drive, Carson City, NV 89701",
+    "hours": "Main line Monday to Friday, 8:00 a.m. to 5:00 p.m.; duty officer 24/7 at 775-687-0498"
+   },
+   "sources": [
+    {
+     "url": "https://www.oem.nv.gov/overview/agency-overview",
+     "title": "Nevada OEM: Agency overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nv-judiciary",
+   "name": "Nevada Judiciary",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-nv",
+   "website": "https://nvcourts.gov",
+   "summary": "Supreme Court, Court of Appeals, district courts, justice courts and municipal courts. Counties fund justice courts; cities fund municipal courts.",
+   "sources": [
+    {
+     "url": "https://nvcourts.gov/supreme/court_information/about_the_nevada_judiciary",
+     "title": "Nevada Judiciary: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nv-bi-boards-office",
+   "name": "Nevada Department of Business and Industry, Office of Boards, Commissions and Councils Standards",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nv",
+   "website": "https://www.business.nv.gov",
+   "summary": "Has purview over Nevada's 34 occupational licensing boards under Title 54. Each board licenses its own profession.",
+   "sources": [
+    {
+     "url": "https://www.business.nv.gov/About/Business_and_Industry_Divisions/",
+     "title": "Nevada B&I: Divisions and boards"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -160,6 +250,90 @@
     {
      "url": "https://dmv.nv.gov/nvregreq.htm",
      "title": "Nevada DMV: Nevada registration requirements"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nv-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Mail-in or in-person registration closes the fourth Tuesday before a primary or general election.",
+   "url": "https://www.eac.gov/nvra-instructions-nevada-english",
+   "sources": [
+    {
+     "url": "https://www.eac.gov/nvra-instructions-nevada-english",
+     "title": "EAC: National Mail Voter Registration Form, Nevada instructions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nv-ag-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a complaint online, or call the hotline.",
+   "how": "Toll-free: (888) 434-9989.",
+   "url": "https://ag.nv.gov/Complaints/CSU_Complaints___FAQ/",
+   "sources": [
+    {
+     "url": "https://ag.nv.gov/About/Consumer_Protection/Bureau_of_Consumer_Protection/",
+     "title": "Nevada AG: Bureau of Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nv-oem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Coordinates state resources in emergencies with local, state, federal and tribal partners.",
+   "url": "https://www.oem.nv.gov/overview/agency-overview",
+   "sources": [
+    {
+     "url": "https://www.oem.nv.gov/overview/agency-overview",
+     "title": "Nevada OEM: Agency overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nv-judiciary",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "District courts hear general cases. Justice courts handle misdemeanors, traffic, small claims and civil matters under $15,000. Municipal courts handle city traffic and misdemeanor cases.",
+   "url": "https://nvcourts.gov/supreme/court_information/about_the_nevada_judiciary",
+   "sources": [
+    {
+     "url": "https://nvcourts.gov/supreme/court_information/about_the_nevada_judiciary",
+     "title": "Nevada Judiciary: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nv-bi-boards-office",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Nevada's occupational licensing boards (Title 54) each license their own profession. This office oversees them.",
+   "url": "https://www.business.nv.gov/About/Business_and_Industry_Divisions/",
+   "sources": [
+    {
+     "url": "https://www.business.nv.gov/About/Business_and_Industry_Divisions/",
+     "title": "Nevada B&I: Divisions and boards"
     }
    ],
    "checked": "2026-12-03"

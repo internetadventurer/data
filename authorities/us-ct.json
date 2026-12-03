@@ -85,6 +85,66 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ct-dcp",
+   "name": "Connecticut Department of Consumer Protection",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ct",
+   "website": "https://portal.ct.gov/dcp",
+   "summary": "Takes consumer complaints and licenses many occupations and professions, home improvement contractors, liquor and gaming.",
+   "contact": {
+    "phone": "+1 860 713 6100",
+    "address": "450 Columbus Blvd., Suite 901, Hartford, CT 06103-1840",
+    "hours": "Monday to Friday, 8:30 a.m. to 4:30 p.m.",
+    "contact_url": "https://portal.ct.gov/dcp/contact"
+   },
+   "digital": [
+    {
+     "name": "eLicense",
+     "kind": "portal",
+     "url": "https://www.elicense.ct.gov/",
+     "notes": "File a complaint online after you register or log in."
+    },
+    {
+     "name": "Verify a license",
+     "kind": "lookup",
+     "url": "https://portal.ct.gov/dcp/verify-a-license"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/dcp/contact",
+     "title": "CT DCP: Contact us"
+    },
+    {
+     "url": "https://portal.ct.gov/dcp/knowledge-base/articles/faqs/filing-a-complaint-with-dcp",
+     "title": "CT DCP: Filing a complaint with DCP"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ct-demhs",
+   "name": "Connecticut Division of Emergency Management and Homeland Security",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ct",
+   "local_name": "DEMHS",
+   "website": "https://portal.ct.gov/despp/services/emergency-management-and-homeland-security",
+   "summary": "Part of the Department of Emergency Services and Public Protection. Coordinates the state's emergency response, planning, training and grants.",
+   "contact": {
+    "phone": "+1 860 685 8531",
+    "address": "1111 Country Club Road, Middletown, CT 06457"
+   },
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/despp/services/emergency-management-and-homeland-security",
+     "title": "CT DESPP: Division of Emergency Management and Homeland Security"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -221,6 +281,84 @@
     {
      "url": "https://portal.ct.gov/dmv/vehicle-services/register-a-new-vehicle-or-boat-in-ct",
      "title": "Connecticut DMV: Register a new vehicle or boat"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ct-sots",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "The Secretary of the State runs online voter registration. Local registrars of voters answer questions about your registration.",
+   "how": "Register online at voterregistration.ct.gov with a Connecticut driver's license or DMV non-driver ID.",
+   "url": "https://voterregistration.ct.gov/OLVR/welcome.do",
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/dmv/resources/dmv-news/register-to-vote",
+     "title": "CT DMV: Register to vote"
+    },
+    {
+     "url": "https://portal.ct.gov/dss/common-elements/register-online-to-vote",
+     "title": "CT DSS: Register online to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ct-dcp",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Takes consumer complaints against people and businesses in Connecticut.",
+   "how": "File through eLicense, by email to dcp.complaints@ct.gov, or by mail. Complaint center: 860-713-6300 or 800-842-2649.",
+   "url": "https://portal.ct.gov/dcp/knowledge-base/articles/faqs/filing-a-complaint-with-dcp",
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/dcp/knowledge-base/articles/faqs/filing-a-complaint-with-dcp",
+     "title": "CT DCP: Filing a complaint with DCP"
+    },
+    {
+     "url": "https://portal.ct.gov/dcp/contact",
+     "title": "CT DCP: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ct-demhs",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Protects residents before, during and after emergencies and coordinates the state's response.",
+   "how": "Sign up for alerts through CT Alert.",
+   "url": "https://portal.ct.gov/despp/services/emergency-management-and-homeland-security",
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/despp/services/emergency-management-and-homeland-security",
+     "title": "CT DESPP: Division of Emergency Management and Homeland Security"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ct-dcp",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Its License Services Division covers occupational and professional licensing, accountancy and home improvement contractors.",
+   "how": "Check a licence at portal.ct.gov/dcp/verify-a-license. License Services: (860) 713-6000, dcp.licenseservices@ct.gov.",
+   "url": "https://portal.ct.gov/dcp/verify-a-license",
+   "sources": [
+    {
+     "url": "https://portal.ct.gov/dcp/contact",
+     "title": "CT DCP: Contact us"
     }
    ],
    "checked": "2026-12-03"

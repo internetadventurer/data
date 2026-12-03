@@ -86,6 +86,86 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-la-sos-elections",
+   "name": "Louisiana Secretary of State, Elections Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-la",
+   "website": "https://www.sos.la.gov/ElectionsAndVoting/Pages/default.aspx",
+   "summary": "Oversees elections and runs online voter registration. Parish registrars of voters take registrations.",
+   "contact": {
+    "address": "P.O. Box 94125, Baton Rouge, LA 70804-9125"
+   },
+   "sources": [
+    {
+     "url": "https://voterportal.sos.la.gov/VoterRegistration/Eligibility",
+     "title": "Louisiana Secretary of State: Online voter registration"
+    },
+    {
+     "url": "https://www.eac.gov/nvra-instructions-louisiana-english",
+     "title": "U.S. EAC: National Voter Registration Form, Louisiana instructions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-la-ag",
+   "name": "Louisiana Office of the Attorney General",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-la",
+   "website": "https://www.ag.state.la.us/",
+   "summary": "The state's attorney general. Its Consumer Protection Section handles civil unfair trade practices.",
+   "contact": {
+    "phone": "+1 877 297 0995",
+    "address": "1885 North Third Street, Baton Rouge, LA 70802"
+   },
+   "sources": [
+    {
+     "url": "https://www.ag.state.la.us/Page/ConsumerDispute",
+     "title": "Louisiana Attorney General: File a consumer dispute"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-la-gohsep",
+   "name": "Governor's Office of Homeland Security and Emergency Preparedness",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-la",
+   "local_name": "GOHSEP",
+   "website": "https://gohsep.la.gov/",
+   "summary": "Responsible for homeland security and emergency preparedness in Louisiana. Runs the State Emergency Operations Center.",
+   "contact": {
+    "phone": "+1 225 925 7500",
+    "address": "7667 Independence Blvd., Baton Rouge, LA 70806"
+   },
+   "sources": [
+    {
+     "url": "https://gohsep.la.gov/about/administration",
+     "title": "GOHSEP: Administration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-la-supreme-court",
+   "name": "Louisiana Supreme Court",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-la",
+   "website": "https://www.lasc.org/",
+   "summary": "The state's highest court, in New Orleans. It supervises all courts and disciplines lawyers and judges.",
+   "sources": [
+    {
+     "url": "https://www.lasc.org/community_outreach/documents/Activity_Book.pdf",
+     "title": "Louisiana Supreme Court: A visit to the Louisiana Supreme Court (activity book)"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -188,6 +268,78 @@
     {
      "url": "https://expresslane.la.gov/omv/vehicles/title-and-registration/new-title-registration",
      "title": "Louisiana OMV: New title and registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-la-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register or change your registration online with a Louisiana driver's license or special ID card. Without one, print the form and mail it to the registrar of voters in your parish.",
+   "how": "Register 30 days before the election.",
+   "url": "https://voterportal.sos.la.gov/VoterRegistration/Eligibility",
+   "sources": [
+    {
+     "url": "https://voterportal.sos.la.gov/VoterRegistration/Eligibility",
+     "title": "Louisiana Secretary of State: Online voter registration"
+    },
+    {
+     "url": "https://www.eac.gov/nvra-instructions-louisiana-english",
+     "title": "U.S. EAC: National Voter Registration Form, Louisiana instructions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-la-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Handles civil unfair trade practices and consumer protection disputes. It does not handle airlines, utilities, insurance claims, public agencies or licensed professionals.",
+   "how": "File online, or mail the form to Consumer Protection Section, P.O. Box 94005, Baton Rouge, LA 70804-9005. Hotline: 1-800-351-4889.",
+   "url": "https://www.ag.state.la.us/Page/ConsumerDispute",
+   "sources": [
+    {
+     "url": "https://www.ag.state.la.us/Page/ConsumerDispute",
+     "title": "Louisiana Attorney General: File a consumer dispute"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-la-gohsep",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Coordinates state work to prepare for, respond to and recover from disasters.",
+   "url": "https://gohsep.la.gov/",
+   "sources": [
+    {
+     "url": "https://gohsep.la.gov/about/administration",
+     "title": "GOHSEP: Administration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-la-supreme-court",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "District courts are the general trial courts. Five courts of appeal sit between them and the Supreme Court, which supervises all courts.",
+   "url": "https://www.lasc.org/",
+   "sources": [
+    {
+     "url": "https://www.lasc.org/community_outreach/documents/Activity_Book.pdf",
+     "title": "Louisiana Supreme Court: A visit to the Louisiana Supreme Court (activity book)"
     }
    ],
    "checked": "2026-12-03"

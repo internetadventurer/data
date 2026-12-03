@@ -81,6 +81,64 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ms-ago",
+   "name": "Mississippi Attorney General's Office",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ms",
+   "website": "https://attorneygenerallynnfitch.com/",
+   "summary": "The state's attorney general. Its Consumer Protection Division handles unfair and deceptive business practices, robocalls and consumer privacy.",
+   "contact": {
+    "phone": "+1 601 359 3680",
+    "address": "550 High Street, Jackson, MS 39201"
+   },
+   "sources": [
+    {
+     "url": "https://attorneygenerallynnfitch.com/divisions/consumer-protection/",
+     "title": "Mississippi Attorney General: Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ms-mema",
+   "name": "Mississippi Emergency Management Agency",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ms",
+   "local_name": "MEMA",
+   "website": "https://www.msema.org/",
+   "summary": "The state's emergency management agency: preparedness, response, recovery and mitigation.",
+   "contact": {
+    "phone": "+1 601 933 6362",
+    "email": "memainfo@mema.ms.gov",
+    "address": "P.O. Box 5644, Pearl, MS"
+   },
+   "sources": [
+    {
+     "url": "https://www.msema.org/about/contact",
+     "title": "MEMA: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ms-judiciary",
+   "name": "State of Mississippi Judiciary",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-ms",
+   "website": "https://courts.ms.gov/",
+   "summary": "The state courts: Supreme Court, Court of Appeals, and chancery, circuit, county, justice, municipal and youth courts.",
+   "sources": [
+    {
+     "url": "https://courts.ms.gov/aboutcourts/aboutthecourts.php",
+     "title": "Mississippi Judiciary: About the courts"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -179,6 +237,75 @@
     {
      "url": "https://www.dor.ms.gov/motor-vehicle/motor-vehicle-frequently-asked-questions",
      "title": "Mississippi DOR: Motor vehicle FAQ"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ms-sos",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Circuit clerks and municipal clerks register voters. Register in person, by mail to your circuit clerk, or at the Department of Public Safety when you get a driver's license.",
+   "how": "Register at least 30 days before the election.",
+   "url": "https://www.sos.ms.gov/yall-vote/voter-id/how-do-i-register-vote",
+   "sources": [
+    {
+     "url": "https://www.sos.ms.gov/yall-vote/voter-id/how-do-i-register-vote",
+     "title": "Mississippi Secretary of State: How do I register to vote?"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ms-ago",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Handles unfair, anticompetitive and deceptive business practices, consumer privacy, illegal robocalls and mortgage problems.",
+   "how": "Use the consumer complaint form at portal.ago.ms.gov. The portal was temporarily unavailable when checked; you can email a consumer mediator through the website.",
+   "url": "https://attorneygenerallynnfitch.com/divisions/consumer-protection/",
+   "sources": [
+    {
+     "url": "https://attorneygenerallynnfitch.com/divisions/consumer-protection/",
+     "title": "Mississippi Attorney General: Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ms-mema",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide preparedness, response, recovery and mitigation.",
+   "how": "24-hour emergency line: 1-800-222-6362.",
+   "url": "https://www.msema.org/",
+   "sources": [
+    {
+     "url": "https://www.msema.org/about/contact",
+     "title": "MEMA: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ms-judiciary",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Circuit courts hear felonies and civil suits. Chancery courts hear family cases, wills, guardianships and land matters. Justice courts hear small claims up to $3,500, misdemeanors and traffic outside cities.",
+   "url": "https://courts.ms.gov/aboutcourts/aboutthecourts.php",
+   "sources": [
+    {
+     "url": "https://courts.ms.gov/aboutcourts/aboutthecourts.php",
+     "title": "Mississippi Judiciary: About the courts"
     }
    ],
    "checked": "2026-12-03"

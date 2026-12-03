@@ -89,6 +89,102 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ut-ltgov",
+   "name": "Utah Office of the Lieutenant Governor",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ut",
+   "website": "https://vote.utah.gov",
+   "summary": "State contact for elections help. County clerks register voters.",
+   "contact": {
+    "phone": "+1 801 538 1041"
+   },
+   "sources": [
+    {
+     "url": "https://vote.utah.gov/learn-about-registering-to-vote/",
+     "title": "Utah: Learn how to register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ut-dcp",
+   "name": "Utah Division of Consumer Protection",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ut",
+   "website": "https://commerce.utah.gov/dcp/",
+   "summary": "Administers Utah's consumer laws, such as consumer sales practices, telephone solicitation, automatic renewals and consumer privacy.",
+   "contact": {
+    "phone": "+1 801 530 6601",
+    "address": "Heber M. Wells Building, 2nd Floor, 160 East 300 South, Salt Lake City, UT 84111"
+   },
+   "sources": [
+    {
+     "url": "https://commerce.utah.gov/dcp/about/",
+     "title": "Utah Division of Consumer Protection: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ut-dem",
+   "name": "Utah Division of Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ut",
+   "website": "https://dem.utah.gov",
+   "summary": "Part of the Utah Department of Public Safety.",
+   "contact": {
+    "phone": "+1 801 538 3400",
+    "address": "4315 S 2700 W., Suite 2200, Taylorsville, UT 84129-2128"
+   },
+   "sources": [
+    {
+     "url": "https://dem.utah.gov/contact/",
+     "title": "Utah DEM: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ut-courts",
+   "name": "Utah State Court System",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-ut",
+   "website": "https://utcourts.gov",
+   "summary": "Supreme Court and Court of Appeals; district, juvenile and justice courts. The Utah Judicial Council sets policy.",
+   "sources": [
+    {
+     "url": "https://utcourts.gov/courts/",
+     "title": "Utah Courts: Court organization"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ut-dopl",
+   "name": "Utah Division of Professional Licensing",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ut",
+   "website": "https://commerce.utah.gov/dopl/",
+   "summary": "Issues licences in about 60 categories.",
+   "contact": {
+    "phone": "+1 801 530 6628",
+    "address": "Heber M. Wells Building, 4th Floor, 160 East 300 South, Salt Lake City, UT 84111",
+    "hours": "Weekdays, 8:00 a.m. to 5:00 p.m., except holidays"
+   },
+   "sources": [
+    {
+     "url": "https://commerce.utah.gov/dopl/about/",
+     "title": "Utah DOPL: About"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -209,6 +305,90 @@
     {
      "url": "https://commerce.utah.gov/corporations/about",
      "title": "Utah Division of Corporations: About the Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ut-ltgov",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online at vote.utah.gov, by mail or email, or at your county clerk's office. After the deadline, register in person at early voting or on Election Day with two forms of ID.",
+   "how": "For the November 3, 2026 election, the clerk needed the form by 5 p.m. on October 23, 2026.",
+   "url": "https://vote.utah.gov/learn-about-registering-to-vote/",
+   "sources": [
+    {
+     "url": "https://vote.utah.gov/learn-about-registering-to-vote/",
+     "title": "Utah: Learn how to register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ut-dcp",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a consumer complaint online.",
+   "url": "https://services.commerce.utah.gov/dcp-complaint/",
+   "sources": [
+    {
+     "url": "https://commerce.utah.gov/dcp/about/",
+     "title": "Utah Division of Consumer Protection: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ut-dem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management and disaster response.",
+   "url": "https://dem.utah.gov/contact/",
+   "sources": [
+    {
+     "url": "https://dem.utah.gov/contact/",
+     "title": "Utah DEM: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ut-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system.",
+   "url": "https://utcourts.gov/courts/",
+   "sources": [
+    {
+     "url": "https://utcourts.gov/courts/",
+     "title": "Utah Courts: Court organization"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ut-dopl",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses and regulates about 60 categories of professions.",
+   "url": "https://commerce.utah.gov/dopl/about/",
+   "sources": [
+    {
+     "url": "https://commerce.utah.gov/dopl/about/",
+     "title": "Utah DOPL: About"
     }
    ],
    "checked": "2026-12-03"

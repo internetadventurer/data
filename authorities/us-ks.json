@@ -84,6 +84,42 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ks-sos-elections",
+   "name": "Kansas Secretary of State, Elections Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ks",
+   "website": "https://sos.ks.gov/elections/voter-registration.html",
+   "summary": "Oversees elections and voter registration in Kansas.",
+   "contact": {
+    "phone": "+1 800 262 8683",
+    "address": "Docking State Office Building, 915 SW Harrison Street, Topeka, KS 66612"
+   },
+   "sources": [
+    {
+     "url": "https://sos.ks.gov/elections/voter-registration.html",
+     "title": "Kansas Secretary of State: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ks-courts",
+   "name": "Kansas Judicial Branch",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-ks",
+   "website": "https://kscourts.gov/",
+   "summary": "The state courts: Supreme Court, Court of Appeals and district courts. Municipal courts hear city ordinance cases.",
+   "sources": [
+    {
+     "url": "https://kscourts.gov/About-the-Courts",
+     "title": "Kansas Courts: About the courts"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -225,6 +261,40 @@
     {
      "url": "https://www.ag.ks.gov/file-a-complaint",
      "title": "Kansas Attorney General: File a complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ks-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online through the Kansas Department of Revenue site, or on the paper form.",
+   "how": "Registration books close 21 days before an election.",
+   "url": "https://sos.ks.gov/elections/voter-registration.html",
+   "sources": [
+    {
+     "url": "https://sos.ks.gov/elections/voter-registration.html",
+     "title": "Kansas Secretary of State: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ks-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "District courts are the trial courts for civil and criminal cases, divorce, probate, juvenile matters and small claims. The Court of Appeals and Supreme Court hear appeals. Municipal courts handle city ordinance cases, mostly traffic.",
+   "url": "https://kscourts.gov/About-the-Courts",
+   "sources": [
+    {
+     "url": "https://kscourts.gov/About-the-Courts",
+     "title": "Kansas Courts: About the courts"
     }
    ],
    "checked": "2026-12-03"

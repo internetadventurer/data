@@ -93,6 +93,64 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nd-ag-consumer",
+   "name": "North Dakota Attorney General, Consumer Protection Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nd",
+   "website": "https://attorneygeneral.nd.gov/consumer-resources",
+   "summary": "Takes consumer complaints. It does not act on anonymous complaints.",
+   "contact": {
+    "phone": "+1 701 328 3404",
+    "address": "600 E. Boulevard Ave Dept. 125, Bismarck, ND 58505"
+   },
+   "sources": [
+    {
+     "url": "https://attorneygeneral.nd.gov/consumer-resources/consumer-complaints/",
+     "title": "ND Attorney General: Consumer complaints"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nd-des",
+   "name": "North Dakota Department of Emergency Services",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nd",
+   "website": "https://www.des.nd.gov",
+   "summary": "Runs 24/7 emergency communications and coordinates state help for local disaster response. Its divisions are Homeland Security and Emergency Management.",
+   "contact": {
+    "address": "Fraine Barracks Lane, Building 35, PO Box 5511, Bismarck, ND 58504"
+   },
+   "sources": [
+    {
+     "url": "https://www.des.nd.gov/about-nddes",
+     "title": "NDDES: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nd-courts",
+   "name": "North Dakota Court System",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-nd",
+   "website": "https://www.ndcourts.gov",
+   "summary": "Three levels of court: the Supreme Court, the District Court and Municipal Courts.",
+   "contact": {
+    "address": "600 E Boulevard Ave, Bismarck, ND 58505-0530"
+   },
+   "sources": [
+    {
+     "url": "https://www.ndcourts.gov/about-us",
+     "title": "ND Courts: About us"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -199,6 +257,73 @@
     {
      "url": "https://dot.nd.gov/motor-vehicle",
      "title": "NDDOT: Motor vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nd-sos",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "North Dakota does not require voter registration. Anyone who has lived in the state for 30 days before Election Day can vote with a valid ID.",
+   "url": "https://www.sos.nd.gov/elections/voter/voting-north-dakota",
+   "sources": [
+    {
+     "url": "https://www.sos.nd.gov/elections/voter/voting-north-dakota",
+     "title": "ND Secretary of State: Voting in North Dakota"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nd-ag-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a consumer complaint online, or print the form and mail it.",
+   "how": "In North Dakota only: 1-800-472-2600.",
+   "url": "https://attorneygeneral.nd.gov/consumer-resources/consumer-complaints/",
+   "sources": [
+    {
+     "url": "https://attorneygeneral.nd.gov/consumer-resources/consumer-complaints/",
+     "title": "ND Attorney General: Consumer complaints"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nd-des",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Coordinates resources for local disaster response and runs federal disaster recovery programs.",
+   "url": "https://www.des.nd.gov/about-nddes",
+   "sources": [
+    {
+     "url": "https://www.des.nd.gov/about-nddes",
+     "title": "NDDES: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nd-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system.",
+   "url": "https://www.ndcourts.gov/about-us",
+   "sources": [
+    {
+     "url": "https://www.ndcourts.gov/about-us",
+     "title": "ND Courts: About us"
     }
    ],
    "checked": "2026-12-03"

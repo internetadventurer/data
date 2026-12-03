@@ -92,6 +92,101 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wi-wec",
+   "name": "Wisconsin Elections Commission",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wi",
+   "website": "https://elections.wi.gov",
+   "summary": "The state elections agency. Municipal clerks register voters.",
+   "sources": [
+    {
+     "url": "https://elections.wi.gov/Register",
+     "title": "Wisconsin: Register to vote"
+    },
+    {
+     "url": "https://elections.wi.gov/node/12361",
+     "title": "Wisconsin Elections Commission: Extended hours, April 2025"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wi-datcp-consumer",
+   "name": "Wisconsin Department of Agriculture, Trade and Consumer Protection, Bureau of Consumer Protection",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wi",
+   "website": "https://datcp.wi.gov/Pages/Programs_Services/ConsumerProtection.aspx",
+   "summary": "Wisconsin's main consumer protection office. Runs the Consumer Protection Hotline and takes complaints.",
+   "contact": {
+    "phone": "+1 800 422 7128",
+    "email": "DATCPHotline@wisconsin.gov",
+    "address": "PO Box 8911, Madison, WI 53708-8911",
+    "hours": "Monday to Friday, 7:45 a.m. to 4:30 p.m., except state holidays"
+   },
+   "sources": [
+    {
+     "url": "https://datcp.wi.gov/Pages/Programs_Services/ContactBCP.aspx",
+     "title": "Wisconsin DATCP: Contact the Bureau of Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wi-wem",
+   "name": "Wisconsin Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wi",
+   "website": "https://wem.wi.gov",
+   "summary": "A division of the Wisconsin Department of Military Affairs.",
+   "contact": {
+    "phone": "+1 608 242 3000",
+    "email": "dmawempio@widma.gov",
+    "address": "2400 Wright St., Madison, WI 53704"
+   },
+   "sources": [
+    {
+     "url": "https://wem.wi.gov/contact-us/",
+     "title": "WEM: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wi-court-system",
+   "name": "Wisconsin Court System",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-wi",
+   "website": "https://www.wicourts.gov",
+   "summary": "Supreme Court, Court of Appeals, circuit courts and municipal courts. The chief justice is the administrative head; the Director of State Courts is chief operating officer.",
+   "sources": [
+    {
+     "url": "https://www.wicourts.gov/courts/overview/moves.htm",
+     "title": "Wisconsin Court System: Overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wi-dsps",
+   "name": "Wisconsin Department of Safety and Professional Services",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-wi",
+   "website": "https://dsps.wi.gov",
+   "summary": "Processes credential applications and renewals for health, business and trade credentials, and supports the professional boards.",
+   "sources": [
+    {
+     "url": "https://dsps.wi.gov/Pages/AboutDSPS/Divisions.aspx",
+     "title": "Wisconsin DSPS: Divisions"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -193,6 +288,90 @@
     {
      "url": "https://wisconsindot.gov/pages/dmv/vehicles/title-plates/new-res-default.aspx",
      "title": "WisDOT: New residents"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wi-wec",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online at MyVote with a Wisconsin driver licence or state ID, or by mail, until 20 days before the election. After that, register at your municipal clerk's office until the Friday before, or at the polls.",
+   "how": "You always need a proof of residence document.",
+   "url": "https://elections.wi.gov/Register",
+   "sources": [
+    {
+     "url": "https://elections.wi.gov/Register",
+     "title": "Wisconsin: Register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wi-datcp-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a consumer complaint online, or call or email the hotline.",
+   "url": "https://datcp.wi.gov/Pages/Programs_Services/FileConsumerComplaint.aspx",
+   "sources": [
+    {
+     "url": "https://datcp.wi.gov/Pages/Programs_Services/ContactBCP.aspx",
+     "title": "Wisconsin DATCP: Contact the Bureau of Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wi-wem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management and disaster response.",
+   "url": "https://wem.wi.gov/contact-us/",
+   "sources": [
+    {
+     "url": "https://wem.wi.gov/contact-us/",
+     "title": "WEM: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wi-court-system",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system.",
+   "url": "https://www.wicourts.gov/courts/overview/moves.htm",
+   "sources": [
+    {
+     "url": "https://www.wicourts.gov/courts/overview/moves.htm",
+     "title": "Wisconsin Court System: Overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wi-dsps",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Applies, renews and verifies professional credentials, and disciplines credential holders who break the rules.",
+   "url": "https://dsps.wi.gov/Pages/AboutDSPS/Divisions.aspx",
+   "sources": [
+    {
+     "url": "https://dsps.wi.gov/Pages/AboutDSPS/Divisions.aspx",
+     "title": "Wisconsin DSPS: Divisions"
     }
    ],
    "checked": "2026-12-03"

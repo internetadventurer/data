@@ -85,6 +85,46 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ar-ag",
+   "name": "Arkansas Attorney General",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ar",
+   "website": "https://arkansasag.gov/",
+   "summary": "The state's attorney general. Its Consumer Protection Division mediates consumer problems and enforces the Deceptive Trade Practices Act and antitrust laws.",
+   "contact": {
+    "phone": "+1 501 682 2007",
+    "address": "101 West Capitol Avenue, Little Rock, AR 72201"
+   },
+   "sources": [
+    {
+     "url": "https://arkansasag.gov/divisions/public-protection/consumer-protection/",
+     "title": "Arkansas Attorney General: Consumer protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ar-courts",
+   "name": "Arkansas Judiciary",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-ar",
+   "website": "https://arcourts.gov/",
+   "summary": "The state courts: Supreme Court, Court of Appeals, circuit courts in 28 judicial circuits and district courts. The Administrative Office of the Courts supports them.",
+   "contact": {
+    "phone": "+1 501 682 9400",
+    "address": "625 Marshall Street, Little Rock, AR 72201"
+   },
+   "sources": [
+    {
+     "url": "https://arcourts.gov/sites/default/files/AOC_Annual_Report_2025.pdf",
+     "title": "Arkansas Judiciary: Administrative Office of the Courts 2025 annual report"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -186,6 +226,58 @@
     {
      "url": "https://www.dfa.arkansas.gov/office/motor-vehicle/",
      "title": "Arkansas DFA: Office of Motor Vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ar-sos",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "County clerks process voter registration applications. You register on a paper application, by mail or in person with your county clerk.",
+   "how": "Register at least 30 days before an election. A postmark counts as the date you applied. Elections Division: 1-800-482-1127.",
+   "url": "https://www.sos.arkansas.gov/elections/voter-information/voter-registration-information",
+   "sources": [
+    {
+     "url": "https://www.sos.arkansas.gov/elections/voter-information/voter-registration-information",
+     "title": "Arkansas Secretary of State: Voter registration information"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ar-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Helps consumers when problems come up in a purchase. Staff may contact the business to mediate, and attorneys may sue businesses that break the Deceptive Trade Practices Act.",
+   "how": "File a complaint online or call 800-482-8982.",
+   "url": "https://arkansasag.gov/divisions/public-protection/consumer-protection/",
+   "sources": [
+    {
+     "url": "https://arkansasag.gov/divisions/public-protection/consumer-protection/",
+     "title": "Arkansas Attorney General: Consumer protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ar-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Circuit courts hear civil, criminal, domestic relations, juvenile and probate cases. District courts hear traffic, misdemeanors, civil cases up to $25,000 and small claims up to $5,000.",
+   "how": "Phone and address are for the Administrative Office of the Courts.",
+   "url": "https://arcourts.gov/",
+   "sources": [
+    {
+     "url": "https://arcourts.gov/sites/default/files/AOC_Annual_Report_2025.pdf",
+     "title": "Arkansas Judiciary: Administrative Office of the Courts 2025 annual report"
     }
    ],
    "checked": "2026-12-03"

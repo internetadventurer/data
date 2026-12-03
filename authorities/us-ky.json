@@ -101,6 +101,86 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ky-sbe",
+   "name": "Kentucky State Board of Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ky",
+   "website": "https://elect.ky.gov/",
+   "summary": "Oversees elections and voter registration in Kentucky.",
+   "sources": [
+    {
+     "url": "https://elect.ky.gov/Frequently-Asked-Questions/Pages/Voter-Registration.aspx",
+     "title": "Kentucky State Board of Elections: Voter registration FAQ"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ky-ag",
+   "name": "Kentucky Office of the Attorney General",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ky",
+   "website": "https://www.ag.ky.gov/",
+   "summary": "The state's attorney general. Takes consumer complaints and mediates some of them.",
+   "contact": {
+    "phone": "+1 502 696 5300",
+    "address": "1024 Capital Center Drive, Suite 200, Frankfort, KY 40601"
+   },
+   "sources": [
+    {
+     "url": "https://www.ag.ky.gov/Resources/Consumer-Resources/Consumers/Pages/Consumer-Complaints.aspx",
+     "title": "Kentucky Attorney General: Consumer complaints"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ky-em",
+   "name": "Kentucky Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ky",
+   "local_name": "KYEM",
+   "website": "https://www.kyem.ky.gov/",
+   "summary": "The state's emergency management division, with 10 area offices.",
+   "contact": {
+    "email": "kyemswp@ky-em.org"
+   },
+   "sources": [
+    {
+     "url": "https://www.kyem.ky.gov/",
+     "title": "Kentucky Emergency Management Division"
+    },
+    {
+     "url": "https://www.kyem.ky.gov/inside-kyem/area-offices",
+     "title": "KYEM: Area offices"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ky-courts",
+   "name": "Kentucky Court of Justice",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-ky",
+   "website": "https://www.kycourts.gov/",
+   "summary": "The state court system: Supreme Court, Court of Appeals, Circuit Court and District Court. The Administrative Office of the Courts supports it.",
+   "contact": {
+    "phone": "+1 800 928 2350",
+    "address": "1001 Vandalay Drive, Frankfort, KY 40601"
+   },
+   "sources": [
+    {
+     "url": "https://www.kycourts.gov/Legal-Help/Documents/P-2%20KCOJ%20Brochure%2002-25.pdf",
+     "title": "Kentucky Court of Justice brochure (February 2025)"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -204,6 +284,76 @@
     {
      "url": "https://drive.ky.gov/Vehicles/Pages/Vehicle-Registration-Renewals.aspx",
      "title": "DRIVE (Kentucky Transportation Cabinet): Vehicle registration and renewals"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ky-sbe",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online through GoVoteKY, or by mail or in person with a voter registration card.",
+   "how": "After the registration deadline, the rolls are frozen until after the next election.",
+   "url": "https://elect.ky.gov/Frequently-Asked-Questions/Pages/Voter-Registration.aspx",
+   "sources": [
+    {
+     "url": "https://elect.ky.gov/Frequently-Asked-Questions/Pages/Voter-Registration.aspx",
+     "title": "Kentucky State Board of Elections: Voter registration FAQ"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ky-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Takes consumer complaints about businesses and mediates those it finds suitable. Landlord-tenant disputes are not mediated.",
+   "how": "Fill in the online Consumer Complaint and Mediation Request form.",
+   "url": "https://www.ag.ky.gov/Resources/Consumer-Resources/Consumers/Pages/Consumer-Complaints.aspx",
+   "sources": [
+    {
+     "url": "https://www.ag.ky.gov/Resources/Consumer-Resources/Consumers/Pages/Consumer-Complaints.aspx",
+     "title": "Kentucky Attorney General: Consumer complaints"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ky-em",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Coordinates disaster response and helps with recovery grants after disasters.",
+   "how": "Report an incident to the 24-hour warning point: kyemswp@ky-em.org.",
+   "url": "https://www.kyem.ky.gov/",
+   "sources": [
+    {
+     "url": "https://www.kyem.ky.gov/",
+     "title": "Kentucky Emergency Management Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ky-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "District Court hears juvenile cases, misdemeanors, traffic, small claims up to $2,500 and civil cases up to $5,000. Circuit Court hears larger civil cases, felonies, divorces and adoptions.",
+   "how": "Phone and address are for the Administrative Office of the Courts.",
+   "url": "https://www.kycourts.gov/",
+   "sources": [
+    {
+     "url": "https://www.kycourts.gov/Legal-Help/Documents/P-2%20KCOJ%20Brochure%2002-25.pdf",
+     "title": "Kentucky Court of Justice brochure (February 2025)"
     }
    ],
    "checked": "2026-12-03"

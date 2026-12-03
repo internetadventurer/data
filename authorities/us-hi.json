@@ -104,6 +104,91 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-hi-elections",
+   "name": "Hawaii Office of Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-hi",
+   "website": "https://elections.hawaii.gov/",
+   "summary": "Runs state elections. County elections divisions take voter registrations.",
+   "contact": {
+    "phone": "+1 808 453 8683"
+   },
+   "digital": [
+    {
+     "name": "Online voter registration",
+     "kind": "portal",
+     "url": "https://olvr.hawaii.gov",
+     "notes": "Needs a Hawaii driver license or state ID and your Social Security number."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://elections.hawaii.gov/register-to-vote/registration/",
+     "title": "Hawaii Office of Elections: Registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-hi-ocp",
+   "name": "Hawaii Office of Consumer Protection",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-hi",
+   "website": "https://cca.hawaii.gov/ocp/",
+   "summary": "A division of the Department of Commerce and Consumer Affairs (DCCA). The state's consumer counsel: investigates unfair or deceptive trade practices and explains the landlord-tenant code.",
+   "contact": {
+    "phone": "+1 844 808 3222",
+    "address": "Leiopapa A Kamehameha Building, 235 South Beretania Street, Suite 801, Honolulu, HI 96813",
+    "hours": "Monday to Friday, 7:45 a.m. to 4:30 p.m., except state holidays"
+   },
+   "sources": [
+    {
+     "url": "https://cca.hawaii.gov/ocp/",
+     "title": "DCCA: Office of Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-hi-ema",
+   "name": "Hawaiʻi Emergency Management Agency",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-hi",
+   "local_name": "HIEMA",
+   "website": "https://dod.hawaii.gov/hiema/about-the-agency/",
+   "summary": "Part of the State Department of Defense. Helps Hawaiʻi prepare for, mitigate, respond to and recover from disasters.",
+   "contact": {
+    "phone": "+1 808 733 4300",
+    "address": "4204 Diamond Head Road, Honolulu, HI 96816-4420"
+   },
+   "sources": [
+    {
+     "url": "https://dod.hawaii.gov/hiema/about-the-agency/",
+     "title": "HIEMA: About the agency"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-hi-judiciary",
+   "name": "Hawaii State Judiciary",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-hi",
+   "website": "https://www.courts.state.hi.us/",
+   "summary": "The state courts: Supreme Court and Intermediate Court of Appeals, and circuit, district and family courts in four judicial circuits.",
+   "sources": [
+    {
+     "url": "https://www.courts.state.hi.us/courts/court_structure",
+     "title": "Hawaii Judiciary: Court structure"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -225,6 +310,74 @@
     {
      "url": "https://hidot.hawaii.gov/highways/?p=1770",
      "title": "HDOT: Motor vehicle registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-hi-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online at olvr.hawaii.gov, or give a paper application to your county elections division.",
+   "how": "Paper applications are due by 4:30 p.m. on the tenth day before an election. Same-day registration is open at voter service centers from 10 days before an election through election day. Neighbor Islands toll free: 1-800-442-8683.",
+   "url": "https://elections.hawaii.gov/register-to-vote/registration/",
+   "sources": [
+    {
+     "url": "https://elections.hawaii.gov/register-to-vote/registration/",
+     "title": "Hawaii Office of Elections: Registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-hi-ocp",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Investigates unfair or deceptive trade practices and takes legal action against them.",
+   "how": "Call the DCCA Consumer Resource Center at 1-844-808-3222 to complain about a merchant, business or licensed professional.",
+   "url": "https://cca.hawaii.gov/ocp/",
+   "sources": [
+    {
+     "url": "https://cca.hawaii.gov/ocp/",
+     "title": "DCCA: Office of Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-hi-ema",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide disaster preparedness, mitigation, response and recovery.",
+   "url": "https://dod.hawaii.gov/hiema/about-the-agency/",
+   "sources": [
+    {
+     "url": "https://dod.hawaii.gov/hiema/about-the-agency/",
+     "title": "HIEMA: About the agency"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-hi-judiciary",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Trial courts (circuit, district and family) work in four circuits: First (Oahu), Second (Maui County), Third (Hawaii island) and Fifth (Kauai and Niihau). Appeals go to the Intermediate Court of Appeals and the Supreme Court.",
+   "url": "https://www.courts.state.hi.us/courts/court_structure",
+   "sources": [
+    {
+     "url": "https://www.courts.state.hi.us/courts/court_structure",
+     "title": "Hawaii Judiciary: Court structure"
     }
    ],
    "checked": "2026-12-03"

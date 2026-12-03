@@ -86,6 +86,118 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ma-sec-elections",
+   "name": "Secretary of the Commonwealth, Elections Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ma",
+   "website": "https://www.sec.state.ma.us/divisions/elections/voter-resources/registering-to-vote.htm",
+   "summary": "Oversees elections in Massachusetts. Local election offices register voters.",
+   "contact": {
+    "phone": "+1 800 392 6090",
+    "address": "1 Ashburton Place, Boston, MA 02108"
+   },
+   "sources": [
+    {
+     "url": "https://www.sec.state.ma.us/divisions/elections/voter-resources/registering-to-vote.htm",
+     "title": "Secretary of the Commonwealth: Registering to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ma-ago",
+   "name": "Massachusetts Attorney General's Office",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ma",
+   "website": "https://www.mass.gov/how-to/file-a-consumer-complaint",
+   "summary": "The state's attorney general. Its Consumer Advocacy and Response Division helps with most consumer issues.",
+   "contact": {
+    "address": "One Ashburton Place, 18th Floor, Boston, MA 02108"
+   },
+   "sources": [
+    {
+     "url": "https://www.mass.gov/how-to/file-a-consumer-complaint",
+     "title": "Mass.gov: File a consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ma-mema",
+   "name": "Massachusetts Emergency Management Agency",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ma",
+   "local_name": "MEMA",
+   "website": "https://www.mass.gov/orgs/massachusetts-emergency-management-agency",
+   "summary": "Makes sure the state is ready to withstand, respond to and recover from all kinds of emergencies and disasters.",
+   "contact": {
+    "phone": "+1 508 820 2001",
+    "address": "400 Worcester Road (Route 9 East), Framingham, MA 01702-5399",
+    "hours": "Business calls Monday to Friday, 8 a.m. to 4 p.m."
+   },
+   "sources": [
+    {
+     "url": "https://www.mass.gov/orgs/massachusetts-emergency-management-agency",
+     "title": "Mass.gov: Massachusetts Emergency Management Agency"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ma-courts",
+   "name": "Massachusetts Court System",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-ma",
+   "website": "https://www.mass.gov/orgs/massachusetts-court-system",
+   "summary": "The Supreme Judicial Court, the Appeals Court and the Trial Court with its seven departments.",
+   "contact": {
+    "address": "John Adams Courthouse, 1 Pemberton Square, Suite 2500, Boston, MA 02108"
+   },
+   "digital": [
+    {
+     "name": "Courthouse locator",
+     "kind": "lookup",
+     "url": "https://www.mass.gov/courthouse-locator"
+    },
+    {
+     "name": "Court dockets, calendars and case information",
+     "kind": "lookup",
+     "url": "https://www.mass.gov/search-court-dockets-calendars-and-case-information"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mass.gov/orgs/massachusetts-court-system",
+     "title": "Mass.gov: Massachusetts Court System"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ma-dol",
+   "name": "Massachusetts Division of Occupational Licensure",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ma",
+   "website": "https://www.mass.gov/info-details/division-of-occupational-licensure-check-a-license",
+   "summary": "Through its boards and offices, licenses more than 500,000 people, businesses and schools in over 100 trades and professions.",
+   "contact": {
+    "phone": "+1 617 701 8600",
+    "address": "One Federal Street, Suite 600, Boston, MA 02110-2012"
+   },
+   "sources": [
+    {
+     "url": "https://www.mass.gov/info-details/division-of-occupational-licensure-check-a-license",
+     "title": "Mass.gov: Division of Occupational Licensure: check a license"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -220,6 +332,94 @@
     {
      "url": "https://www.mass.gov/how-to/transfer-your-registration-and-title-from-out-of-state",
      "title": "Mass.gov RMV: Transfer your registration and title from out of state"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ma-sec-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Local town clerks, election commissions and boards of registrars register voters. Register online if the Registry of Motor Vehicles has your signature, by mail to your local election office, or in person.",
+   "how": "Register at least 10 days before any election or town meeting.",
+   "url": "https://www.sec.state.ma.us/divisions/elections/voter-resources/registering-to-vote.htm",
+   "sources": [
+    {
+     "url": "https://www.sec.state.ma.us/divisions/elections/voter-resources/registering-to-vote.htm",
+     "title": "Secretary of the Commonwealth: Registering to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ma-ago",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Helps with most consumer issues: defective products, car sales, debt collection, mortgages, home improvement contracts, utility bill disputes and more.",
+   "how": "File online or by mail. Consumer hotline: (617) 727-8400, Monday to Friday, 8 a.m. to 4 p.m.",
+   "url": "https://www.mass.gov/how-to/file-a-consumer-complaint",
+   "sources": [
+    {
+     "url": "https://www.mass.gov/how-to/file-a-consumer-complaint",
+     "title": "Mass.gov: File a consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ma-mema",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide preparedness, response and recovery for emergencies and disasters.",
+   "how": "24x7 Communications Center: 508-820-2000.",
+   "url": "https://www.mass.gov/orgs/massachusetts-emergency-management-agency",
+   "sources": [
+    {
+     "url": "https://www.mass.gov/orgs/massachusetts-emergency-management-agency",
+     "title": "Mass.gov: Massachusetts Emergency Management Agency"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ma-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Trial Court departments: District Court, Boston Municipal Court, Housing Court, Juvenile Court, Land Court, Probate and Family Court and Superior Court. Appeals go to the Appeals Court and the Supreme Judicial Court.",
+   "how": "Find a courthouse at mass.gov/courthouse-locator. Self-help at mass.gov/topics/courts-self-help.",
+   "url": "https://www.mass.gov/orgs/massachusetts-court-system",
+   "sources": [
+    {
+     "url": "https://www.mass.gov/orgs/massachusetts-court-system",
+     "title": "Mass.gov: Massachusetts Court System"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ma-dol",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses trades and professions such as architects, electricians, plumbers, real estate brokers, cosmetology and veterinary medicine. Its Office of Public Safety and Inspections licenses construction supervisors and others.",
+   "how": "Check an occupational board licence at mass.gov/how-to/check-an-occupational-board-license.",
+   "url": "https://www.mass.gov/info-details/division-of-occupational-licensure-check-a-license",
+   "sources": [
+    {
+     "url": "https://www.mass.gov/info-details/division-of-occupational-licensure-check-a-license",
+     "title": "Mass.gov: Division of Occupational Licensure: check a license"
     }
    ],
    "checked": "2026-12-03"

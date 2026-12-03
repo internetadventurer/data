@@ -94,6 +94,85 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-md-sbe",
+   "name": "Maryland State Board of Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-md",
+   "website": "https://elections.maryland.gov/",
+   "summary": "Oversees elections in Maryland. Local boards of elections also take voter registrations.",
+   "contact": {
+    "phone": "+1 410 269 2840",
+    "address": "151 West Street, Suite 200, Annapolis, MD 21401"
+   },
+   "sources": [
+    {
+     "url": "https://elections.maryland.gov/voter_registration/index.html",
+     "title": "Maryland State Board of Elections: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-md-oag",
+   "name": "Office of the Attorney General of Maryland",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-md",
+   "website": "https://oag.maryland.gov/",
+   "summary": "The state's attorney general. Its Consumer Protection Division mediates complaints against businesses and health insurers.",
+   "contact": {
+    "phone": "+1 410 576 6300",
+    "address": "200 St. Paul Place, Baltimore, MD 21202"
+   },
+   "sources": [
+    {
+     "url": "https://oag.maryland.gov/our-office/Pages/consumer-protection-division.aspx",
+     "title": "Maryland OAG: Consumer Protection Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-md-mdem",
+   "name": "Maryland Department of Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-md",
+   "local_name": "MDEM",
+   "website": "https://mdem.maryland.gov/",
+   "summary": "Manages emergencies at state level. It does not dispatch local first responders.",
+   "contact": {
+    "phone": "+1 410 517 3600",
+    "email": "mjoc.mdem@maryland.gov",
+    "address": "7229 Parkway Drive, Suite 200, Hanover, MD 21076",
+    "hours": "Monday to Friday, 8:00 a.m. to 5:00 p.m. Eastern"
+   },
+   "sources": [
+    {
+     "url": "https://mdem.maryland.gov/pages/contact-us.aspx",
+     "title": "MDEM: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-md-judiciary",
+   "name": "Maryland Judiciary",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-md",
+   "website": "https://www.mdcourts.gov/",
+   "summary": "Supreme Court, Appellate Court, a circuit court in each county and Baltimore City, and the District Court. The Administrative Office of the Courts supports them.",
+   "sources": [
+    {
+     "url": "https://www.mdcourts.gov/courts/about",
+     "title": "Maryland Courts: About the Maryland court system"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -230,6 +309,75 @@
     {
      "url": "https://mva.maryland.gov/your-mva-guide/new-maryland-residents/title-register-your-vehicle",
      "title": "Maryland MVA: Title and register your vehicle in Maryland"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-md-sbe",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online, or send an application to your local board of elections or the State Board. You can also register during early voting or on election day.",
+   "how": "Toll free: 1-800-222-8683. Change party three weeks before election day at the latest.",
+   "url": "https://elections.maryland.gov/voter_registration/index.html",
+   "sources": [
+    {
+     "url": "https://elections.maryland.gov/voter_registration/index.html",
+     "title": "Maryland State Board of Elections: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-md-oag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Mediates complaints against businesses and health insurance carriers, and shares complaint records on businesses.",
+   "how": "The online portal was offline when checked. File by email to consumer@oag.state.md.us, by mail or by fax. Consumer hotline: 410-528-8662.",
+   "url": "https://oag.maryland.gov/our-office/Pages/consumer-protection-division.aspx",
+   "sources": [
+    {
+     "url": "https://oag.maryland.gov/our-office/Pages/consumer-protection-division.aspx",
+     "title": "Maryland OAG: Consumer Protection Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-md-mdem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "State emergency management. In an emergency, call 9-1-1 first.",
+   "how": "Toll free: 877-636-2872.",
+   "url": "https://mdem.maryland.gov/",
+   "sources": [
+    {
+     "url": "https://mdem.maryland.gov/pages/contact-us.aspx",
+     "title": "MDEM: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-md-judiciary",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The District Court hears traffic, misdemeanors, landlord-tenant, small claims and smaller civil cases, with no jury. Circuit courts hear serious criminal cases, major civil cases, and family and juvenile cases.",
+   "url": "https://www.mdcourts.gov/courts/about",
+   "sources": [
+    {
+     "url": "https://www.mdcourts.gov/courts/about",
+     "title": "Maryland Courts: About the Maryland court system"
     }
    ],
    "checked": "2026-12-03"

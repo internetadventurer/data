@@ -104,6 +104,103 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-sc-election-commission",
+   "name": "South Carolina Election Commission",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-sc",
+   "website": "https://scvotes.gov",
+   "summary": "The state elections agency. Each county has a board of voter registration.",
+   "contact": {
+    "contact_url": "https://scvotes.gov/contact/"
+   },
+   "sources": [
+    {
+     "url": "https://scvotes.gov/voters/register-to-vote/",
+     "title": "SC Election Commission: Register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-sc-dca",
+   "name": "South Carolina Department of Consumer Affairs",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-sc",
+   "website": "https://consumer.sc.gov",
+   "summary": "The state consumer protection agency. Administers and enforces the Consumer Protection Code and resolves complaints about consumer goods and services.",
+   "contact": {
+    "phone": "+1 803 734 4200",
+    "address": "293 Greystone Boulevard, Ste. 400, Columbia, SC 29210",
+    "hours": "Monday to Friday, 8:30 a.m. to 5 p.m., except state holidays"
+   },
+   "sources": [
+    {
+     "url": "https://consumer.sc.gov/about-us",
+     "title": "SC Department of Consumer Affairs: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-sc-emd",
+   "name": "South Carolina Emergency Management Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-sc",
+   "website": "https://www.scemd.org",
+   "summary": "State emergency management agency.",
+   "contact": {
+    "phone": "+1 803 737 8500",
+    "email": "WebAlert@emd.sc.gov",
+    "address": "2779 Fish Hatchery Road, West Columbia, SC 29172"
+   },
+   "sources": [
+    {
+     "url": "https://www.scemd.org/contact",
+     "title": "SCEMD: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-sc-judicial-branch",
+   "name": "South Carolina Judicial Branch",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-sc",
+   "website": "https://sccourts.org",
+   "summary": "A unified judicial system: Supreme Court, Court of Appeals, circuit, family, magistrate, municipal and probate courts. The Chief Justice is its administrative head, helped by the Office of Court Administration.",
+   "sources": [
+    {
+     "url": "https://sccourts.org/OverviewofSCJudicialSystem.cfm",
+     "title": "SC Judicial Branch: Overview of the judicial system"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-sc-llr",
+   "name": "South Carolina Department of Labor, Licensing and Regulation",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-sc",
+   "website": "https://llr.sc.gov",
+   "summary": "Its Division of Professional and Occupational Licensing Boards runs the state's licensing boards, such as accountancy, dentistry, nursing and pharmacy.",
+   "contact": {
+    "phone": "+1 803 896 4300",
+    "address": "Kingstree Building, 110 Centerview Dr., Columbia, SC 29210"
+   },
+   "sources": [
+    {
+     "url": "https://llr.sc.gov/professions.aspx",
+     "title": "SC LLR: Professional and Occupational Licensing Boards"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -224,6 +321,90 @@
     {
      "url": "https://dmv.sc.gov/Vehicle-Owners/Moving-To-SC",
      "title": "SCDMV: Moving to SC"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sc-election-commission",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online with an S.C. driver's licence or DMV ID, or send the form to your county board of voter registration by mail, email or fax. Register at least 30 days before an election.",
+   "url": "https://scvotes.gov/voters/register-to-vote/",
+   "sources": [
+    {
+     "url": "https://scvotes.gov/voters/register-to-vote/",
+     "title": "SC Election Commission: Register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sc-dca",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a complaint online, or by mail if you can't file online.",
+   "how": "Toll-free in South Carolina: (800) 922-1594.",
+   "url": "https://consumer.sc.gov/about-us",
+   "sources": [
+    {
+     "url": "https://consumer.sc.gov/about-us",
+     "title": "SC Department of Consumer Affairs: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sc-emd",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management and disaster response.",
+   "url": "https://www.scemd.org/contact",
+   "sources": [
+    {
+     "url": "https://www.scemd.org/contact",
+     "title": "SCEMD: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sc-judicial-branch",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system.",
+   "url": "https://sccourts.org/OverviewofSCJudicialSystem.cfm",
+   "sources": [
+    {
+     "url": "https://sccourts.org/OverviewofSCJudicialSystem.cfm",
+     "title": "SC Judicial Branch: Overview of the judicial system"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sc-llr",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Choose your board to apply for or manage a professional licence.",
+   "url": "https://llr.sc.gov/professions.aspx",
+   "sources": [
+    {
+     "url": "https://llr.sc.gov/professions.aspx",
+     "title": "SC LLR: Professional and Occupational Licensing Boards"
     }
    ],
    "checked": "2026-12-03"

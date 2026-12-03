@@ -106,6 +106,70 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ia-sos-elections",
+   "name": "Iowa Secretary of State, Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ia",
+   "website": "https://sos.iowa.gov/",
+   "summary": "Oversees state elections. County auditors register voters.",
+   "sources": [
+    {
+     "url": "https://sos.iowa.gov/voters/voter-registration",
+     "title": "Iowa Secretary of State: Voter registration"
+    },
+    {
+     "url": "https://www.fec.gov/introduction-campaign-finance/how-to-research-public-records/state-election-offices",
+     "title": "FEC: State election offices"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ia-hsemd",
+   "name": "Iowa Homeland Security and Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ia",
+   "website": "https://homelandsecurity.iowa.gov/",
+   "summary": "Prepares the state for emergencies and builds resilient communities.",
+   "contact": {
+    "phone": "+1 515 725 3231",
+    "address": "7900 Hickman Road, Suite 500, Windsor Heights, IA 50324"
+   },
+   "digital": [
+    {
+     "name": "Alert Iowa",
+     "kind": "alerts",
+     "url": "https://homelandsecurity.iowa.gov/",
+     "notes": "Sign-up link on the home page."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://homelandsecurity.iowa.gov/",
+     "title": "Iowa Homeland Security and Emergency Management"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ia-courts",
+   "name": "Iowa Judicial Branch",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-ia",
+   "website": "https://www.iowacourts.gov/",
+   "summary": "The state courts: Supreme Court, Court of Appeals and district court in eight judicial districts. The State Court Administrator helps the Supreme Court run them.",
+   "sources": [
+    {
+     "url": "https://www.iowacourts.gov/static/media/cms/Guide_to_Iowas_Court_System_2025a_34D7BF7A0EE49.pdf",
+     "title": "Iowa Judicial Branch: Guide to Iowa's court system (January 2025)"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -257,6 +321,57 @@
     {
      "url": "https://www.iowaattorneygeneral.gov/for-consumers/file-a-consumer-complaint",
      "title": "Iowa Attorney General: File a consumer complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ia-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "County auditors register voters. Register online through the Iowa Department of Transportation website with a driver's license or non-operator ID, or mail the paper form to your county auditor.",
+   "how": "Print the paper form on 14-inch paper.",
+   "url": "https://sos.iowa.gov/voters/voter-registration",
+   "sources": [
+    {
+     "url": "https://sos.iowa.gov/voters/voter-registration",
+     "title": "Iowa Secretary of State: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ia-hsemd",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Prepares the state for emergencies. Sign up for Alert Iowa for emergency alerts.",
+   "url": "https://homelandsecurity.iowa.gov/",
+   "sources": [
+    {
+     "url": "https://homelandsecurity.iowa.gov/",
+     "title": "Iowa Homeland Security and Emergency Management"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ia-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The district court hears most cases: civil, criminal, juvenile, probate and small claims. The Supreme Court hears appeals, licenses and disciplines lawyers and writes court rules.",
+   "url": "https://www.iowacourts.gov/",
+   "sources": [
+    {
+     "url": "https://www.iowacourts.gov/static/media/cms/Guide_to_Iowas_Court_System_2025a_34D7BF7A0EE49.pdf",
+     "title": "Iowa Judicial Branch: Guide to Iowa's court system (January 2025)"
     }
    ],
    "checked": "2026-12-03"

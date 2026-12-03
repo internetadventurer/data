@@ -110,6 +110,97 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nh-sos-elections",
+   "name": "New Hampshire Secretary of State, Elections Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nh",
+   "website": "https://www.sos.nh.gov",
+   "summary": "Oversees state elections. Voters register with their town or city.",
+   "sources": [
+    {
+     "url": "https://www.sos.nh.gov/elections/information/faqs/how-register-vote",
+     "title": "NH Secretary of State: How to register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nh-doj-consumer",
+   "name": "New Hampshire Department of Justice, Consumer Protection and Antitrust Bureau",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nh",
+   "website": "https://doj.nh.gov/consumer",
+   "summary": "Part of the Office of the Attorney General. Its hotline takes reports of fraud, scams and deceptive business practices.",
+   "contact": {
+    "phone": "+1 603 271 3641",
+    "email": "DOJ-CPB@doj.nh.gov",
+    "address": "1 Granite Place South, Concord, NH 03301",
+    "hours": "Hotline weekdays, 9 a.m. to 3 p.m."
+   },
+   "sources": [
+    {
+     "url": "https://doj.nh.gov/citizens/consumer-protection-antitrust-bureau/consumer-protection-hotline",
+     "title": "NH DOJ: Consumer Protection Hotline"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nh-hsem",
+   "name": "New Hampshire Homeland Security and Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nh",
+   "website": "https://nh.gov/safety/divisions/hsem",
+   "summary": "A division of the NH Department of Safety. Its state and local line is staffed 24 hours a day.",
+   "contact": {
+    "phone": "+1 603 271 2231",
+    "email": "nheoc@dos.nh.gov",
+    "address": "33 Hazen Drive, Concord, NH 03305"
+   },
+   "sources": [
+    {
+     "url": "https://www.nh.gov/safety/divisions/hsem/contactus.html",
+     "title": "NH HSEM: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nh-judicial-branch",
+   "name": "New Hampshire Judicial Branch",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-nh",
+   "website": "https://courts.nh.gov",
+   "summary": "The Supreme Court in Concord, the Superior Court at 11 locations, and the Circuit Court at 32 locations with probate, district and family divisions.",
+   "sources": [
+    {
+     "url": "https://courts.nh.gov/our-courts",
+     "title": "NH Judicial Branch: Our courts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nh-oplc",
+   "name": "New Hampshire Office of Professional Licensure and Certification",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-nh",
+   "website": "https://oplc.nh.gov",
+   "summary": "Supports 47 occupational licensing boards, councils and commissions with back-office work. It also regulates a few professions directly.",
+   "sources": [
+    {
+     "url": "https://oplc.nh.gov/about-us",
+     "title": "NH OPLC: About us"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -208,6 +299,91 @@
     {
      "url": "https://sos.nh.gov/corporation-division",
      "title": "NH Secretary of State: Corporation Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nh-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register with your town or city clerk, with the supervisors of the checklist, or at your polling place on Election Day.",
+   "how": "Bring proof of citizenship, age, domicile and identity. Without it, you can sign an affidavit.",
+   "url": "https://www.sos.nh.gov/elections/information/faqs/how-register-vote",
+   "sources": [
+    {
+     "url": "https://www.sos.nh.gov/elections/information/faqs/how-register-vote",
+     "title": "NH Secretary of State: How to register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nh-doj-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Report fraud, scams or deceptive business practices to the Consumer Protection Hotline.",
+   "how": "Hotline: 1-888-468-4454 or (603) 271-3641.",
+   "url": "https://doj.nh.gov/citizens/consumer-protection-antitrust-bureau/consumer-protection-hotline",
+   "sources": [
+    {
+     "url": "https://doj.nh.gov/citizens/consumer-protection-antitrust-bureau/consumer-protection-hotline",
+     "title": "NH DOJ: Consumer Protection Hotline"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nh-hsem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management and disaster response.",
+   "url": "https://www.nh.gov/safety/divisions/hsem/contactus.html",
+   "sources": [
+    {
+     "url": "https://www.nh.gov/safety/divisions/hsem/contactus.html",
+     "title": "NH HSEM: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nh-judicial-branch",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system. The Circuit Court has probate, district and family divisions.",
+   "url": "https://courts.nh.gov/our-courts",
+   "sources": [
+    {
+     "url": "https://courts.nh.gov/our-courts",
+     "title": "NH Judicial Branch: Our courts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nh-oplc",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Health care and technical professions are licensed through this office and its boards. Look up a licence or apply online.",
+   "url": "https://www.oplc.nh.gov/online-licensing",
+   "sources": [
+    {
+     "url": "https://oplc.nh.gov/about-us",
+     "title": "NH OPLC: About us"
     }
    ],
    "checked": "2026-12-03"

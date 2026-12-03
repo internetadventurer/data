@@ -82,6 +82,86 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wy-sos-elections",
+   "name": "Wyoming Secretary of State, Elections Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wy",
+   "website": "https://sos.wyo.gov",
+   "summary": "Oversees state elections. County clerks register voters.",
+   "contact": {
+    "address": "Herschler Building East, 122 W 25th St, Suites 100 and 101, Cheyenne, WY 82002-0020",
+    "hours": "Monday to Friday, 8:00 a.m. to 5:00 p.m. MST, except state holidays"
+   },
+   "sources": [
+    {
+     "url": "https://sos.wyo.gov/Elections/RegisteringToVote.aspx",
+     "title": "Wyoming Secretary of State: Registering to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wy-ag-consumer",
+   "name": "Wyoming Attorney General, Consumer Protection and Antitrust Unit",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wy",
+   "website": "https://ag.wyo.gov/law-office-division/consumer-protection-and-antitrust-unit",
+   "summary": "Reviews and answers in writing every properly filed consumer complaint. It may ask the business to respond. It uses complaints to set enforcement priorities.",
+   "contact": {
+    "email": "ag.consumer@wyo.gov",
+    "address": "109 State Capitol, Cheyenne, WY 82002"
+   },
+   "sources": [
+    {
+     "url": "https://ag.wyo.gov/law-office-division/consumer-protection-and-antitrust-unit/consumer-complaints",
+     "title": "Wyoming AG: Consumer complaints"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wy-hls",
+   "name": "Wyoming Department of Homeland Security",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wy",
+   "website": "https://hls.wyo.gov",
+   "summary": "State homeland security and emergency management. Programs include mitigation, recovery, search and rescue and emergency communications.",
+   "contact": {
+    "phone": "+1 307 777 4900",
+    "address": "5500 Bishop Blvd, East Door, Cheyenne, WY 82002"
+   },
+   "sources": [
+    {
+     "url": "https://hls.wyo.gov/contacts",
+     "title": "Wyoming Homeland Security: Contacts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wy-judicial-branch",
+   "name": "Wyoming Judicial Branch",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-wy",
+   "website": "https://www.wyocourts.gov",
+   "summary": "Supreme Court, district courts and circuit courts.",
+   "contact": {
+    "phone": "+1 307 777 7316",
+    "address": "2301 Capitol Avenue, Cheyenne, WY 82002"
+   },
+   "sources": [
+    {
+     "url": "https://www.wyocourts.gov/",
+     "title": "Wyoming Judicial Branch: Home"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -187,6 +267,72 @@
     {
      "url": "https://dot.state.wy.us/home/titles_plates_registration.html",
      "title": "WYDOT: License plates and vehicle registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wy-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register in person at a location your county clerk lists. If you can't, register by mail with a notarized form and copies of your ID and proof of citizenship and residency.",
+   "url": "https://sos.wyo.gov/Elections/RegisteringToVote.aspx",
+   "sources": [
+    {
+     "url": "https://sos.wyo.gov/Elections/RegisteringToVote.aspx",
+     "title": "Wyoming Secretary of State: Registering to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wy-ag-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a complaint online, or mail the PDF form with copies of your documents.",
+   "url": "https://ag.wyo.gov/law-office-division/consumer-protection-and-antitrust-unit/consumer-complaints",
+   "sources": [
+    {
+     "url": "https://ag.wyo.gov/law-office-division/consumer-protection-and-antitrust-unit/consumer-complaints",
+     "title": "Wyoming AG: Consumer complaints"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wy-hls",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management, mitigation and disaster recovery.",
+   "url": "https://hls.wyo.gov/contacts",
+   "sources": [
+    {
+     "url": "https://hls.wyo.gov/contacts",
+     "title": "Wyoming Homeland Security: Contacts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wy-judicial-branch",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system.",
+   "url": "https://www.wyocourts.gov/",
+   "sources": [
+    {
+     "url": "https://www.wyocourts.gov/",
+     "title": "Wyoming Judicial Branch: Home"
     }
    ],
    "checked": "2026-12-03"

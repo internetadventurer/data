@@ -91,6 +91,109 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-de-elections",
+   "name": "Delaware Department of Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-de",
+   "website": "https://elections.delaware.gov/",
+   "summary": "Runs elections and registers voters, with an office in each county.",
+   "digital": [
+    {
+     "name": "Voter Portal",
+     "kind": "portal",
+     "url": "https://ivote.de.gov"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://elections.delaware.gov/voter/votereg.html",
+     "title": "Delaware Department of Elections: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-de-doj",
+   "name": "Delaware Department of Justice",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-de",
+   "website": "https://attorneygeneral.delaware.gov/",
+   "summary": "The attorney general's office. Its Fraud and Consumer Protection Division includes a Consumer Mediation Unit.",
+   "sources": [
+    {
+     "url": "https://attorneygeneral.delaware.gov/fraud/cmu/",
+     "title": "Delaware DOJ: Consumer Mediation Unit"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-de-dema",
+   "name": "Delaware Emergency Management Agency",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-de",
+   "local_name": "DEMA",
+   "website": "https://dema.delaware.gov/",
+   "summary": "A division of the Department of Safety and Homeland Security. Works on preparedness, response and recovery.",
+   "contact": {
+    "phone": "+1 302 659 3362",
+    "email": "DEMAPIO@delaware.gov",
+    "address": "165 Brick Store Landing Road, Smyrna, DE 19977"
+   },
+   "sources": [
+    {
+     "url": "https://dema.delaware.gov/about/index.shtml?dc=contact-us",
+     "title": "DEMA: About / contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-de-courts",
+   "name": "Delaware Courts",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-de",
+   "website": "https://courts.delaware.gov/",
+   "summary": "The state courts: Supreme Court, Court of Chancery, Superior Court, Family Court, Court of Common Pleas and Justice of the Peace Court. The Administrative Office of the Courts supports them.",
+   "sources": [
+    {
+     "url": "https://courts.delaware.gov/AOC/?jic.htm=",
+     "title": "Delaware Courts: Administrative Office of the Courts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-de-dpr",
+   "name": "Delaware Division of Professional Regulation",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-de",
+   "website": "https://dpr.delaware.gov/",
+   "summary": "Part of the Department of State. Credentials qualified professionals to protect the public's health, safety and welfare.",
+   "contact": {
+    "email": "customerservice.dpr@delaware.gov"
+   },
+   "digital": [
+    {
+     "name": "DELPROS: search and verify a license",
+     "kind": "lookup",
+     "url": "https://delpros.delaware.gov/oh_verifylicense"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://dpr.delaware.gov/",
+     "title": "Delaware Division of Professional Regulation"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -241,6 +344,93 @@
     {
      "url": "https://dmv.de.gov/forms/veh_serv_forms/pdfs/ve_frm_newresid.pdf",
      "title": "Delaware DMV: Guidelines for new residents"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Registers voters. Register online at ivote.de.gov, by mail to the Department's office for your county, or in person at a Department office, a DMV office or a State Service Center.",
+   "how": "2026 deadlines: August 22 for the primary and October 10 for the general election.",
+   "url": "https://elections.delaware.gov/voter/votereg.html",
+   "sources": [
+    {
+     "url": "https://elections.delaware.gov/voter/votereg.html",
+     "title": "Delaware Department of Elections: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-doj",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "The Consumer Mediation Unit helps consumers settle problems with businesses. It also runs foreclosure mediation and ombudsperson programs for HOAs and manufactured housing.",
+   "how": "Use the online complaint form or the PDF form.",
+   "url": "https://attorneygeneral.delaware.gov/fraud/cmu/",
+   "sources": [
+    {
+     "url": "https://attorneygeneral.delaware.gov/fraud/cmu/",
+     "title": "Delaware DOJ: Consumer Mediation Unit"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-dema",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "State disaster preparedness, response and recovery, and emergency grants.",
+   "how": "Toll free: (877) 729-3362.",
+   "url": "https://dema.delaware.gov/",
+   "sources": [
+    {
+     "url": "https://dema.delaware.gov/about/index.shtml?dc=contact-us",
+     "title": "DEMA: About / contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Runs the state courts: Supreme Court, Court of Chancery, Superior Court, Family Court, Court of Common Pleas and Justice of the Peace Court.",
+   "url": "https://courts.delaware.gov/",
+   "sources": [
+    {
+     "url": "https://courts.delaware.gov/AOC/?jic.htm=",
+     "title": "Delaware Courts: Administrative Office of the Courts"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-de-dpr",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses professionals through its boards.",
+   "how": "Apply at dpr.delaware.gov/applyingforlicense. Verify a licence in DELPROS.",
+   "url": "https://dpr.delaware.gov/",
+   "sources": [
+    {
+     "url": "https://dpr.delaware.gov/",
+     "title": "Delaware Division of Professional Regulation"
     }
    ],
    "checked": "2026-12-03"

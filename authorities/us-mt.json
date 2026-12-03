@@ -81,6 +81,64 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mt-ocp",
+   "name": "Montana Office of Consumer Protection",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-mt",
+   "website": "https://dojmt.gov/office-of-consumer-protection",
+   "summary": "Protects Montana consumers from unfair practices by retail businesses. Investigates deceptive trade practices and enforces telemarketing laws.",
+   "contact": {
+    "phone": "+1 406 444 4500",
+    "address": "302 N. Roberts Street, Helena, MT 59620"
+   },
+   "sources": [
+    {
+     "url": "https://dojmt.gov/office-of-consumer-protection",
+     "title": "Montana DOJ: Office of Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mt-des",
+   "name": "Montana Disaster and Emergency Services",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-mt",
+   "local_name": "MT DES",
+   "website": "https://des.mt.gov/",
+   "summary": "The lead agency for emergency management in Montana, within the Department of Military Affairs.",
+   "contact": {
+    "phone": "+1 406 324 4777",
+    "email": "mtdes@mt.gov",
+    "address": "1956 Mt. Majo Street, PO Box 4789, Fort Harrison, MT 59636-4789"
+   },
+   "sources": [
+    {
+     "url": "https://des.mt.gov/",
+     "title": "Montana Disaster and Emergency Services"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mt-courts",
+   "name": "Montana Judicial Branch",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-mt",
+   "website": "https://courts.mt.gov/",
+   "summary": "Supreme Court, district courts in 22 judicial districts, courts of limited jurisdiction, the Water Court and the Workers' Compensation Court. The Court Administrator's Office runs the system.",
+   "sources": [
+    {
+     "url": "https://courts.mt.gov/external/library/guides/guidetomtcourt.pdf",
+     "title": "Montana Judicial Branch: Guide to Montana courts"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -182,6 +240,76 @@
     {
      "url": "https://mvdmt.gov/vehicle-registration",
      "title": "Montana MVD: Vehicle registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mt-sos",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Its Election and Voter Services Division oversees elections. Update your voter registration with your county election administrator. VoteMT.gov has the details on registering.",
+   "how": "Elections help line: (406) 444-9608.",
+   "url": "https://sosmt.gov/elections/",
+   "sources": [
+    {
+     "url": "https://sosmt.gov/elections/",
+     "title": "Montana Secretary of State: Election and voter services"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mt-ocp",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Investigates deceptive trade practices by retail businesses and enforces telemarketing laws.",
+   "how": "Toll free: 800-481-6896. Mail: P.O. Box 200151, Helena, MT 59620-0151.",
+   "url": "https://dojmt.gov/office-of-consumer-protection",
+   "sources": [
+    {
+     "url": "https://dojmt.gov/office-of-consumer-protection",
+     "title": "Montana DOJ: Office of Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mt-des",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Coordinates emergency management with local and tribal governments: preparing for, responding to and recovering from hazards, and reducing them.",
+   "how": "24/7 duty officer: (406) 431-0411.",
+   "url": "https://des.mt.gov/",
+   "sources": [
+    {
+     "url": "https://des.mt.gov/",
+     "title": "Montana Disaster and Emergency Services"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mt-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "District courts hear felonies, most civil cases, probate and divorce. Justice, city and municipal courts hear misdemeanors, traffic and small claims. The Water Court decides water rights.",
+   "how": "Find a court at courts.mt.gov or ask your county Clerk of Court.",
+   "url": "https://courts.mt.gov/",
+   "sources": [
+    {
+     "url": "https://courts.mt.gov/external/library/guides/guidetomtcourt.pdf",
+     "title": "Montana Judicial Branch: Guide to Montana courts"
     }
    ],
    "checked": "2026-12-03"

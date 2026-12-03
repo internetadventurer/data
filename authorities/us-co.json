@@ -61,6 +61,54 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-co-ag",
+   "name": "Colorado Attorney General's Office",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-co",
+   "website": "https://coag.gov/",
+   "summary": "The state's attorney general. Protects consumers from deceptive trade practices and antitrust violations.",
+   "sources": [
+    {
+     "url": "https://coag.gov/file-a-complaint",
+     "title": "Colorado Attorney General: File a complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-co-dhsem",
+   "name": "Colorado Office of Emergency Management (DHSEM)",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-co",
+   "website": "https://dhsem.colorado.gov/emergency-management-office",
+   "summary": "Runs the state's emergency management program for all hazards, such as floods, tornadoes, wildfire and hazardous materials.",
+   "sources": [
+    {
+     "url": "https://dhsem.colorado.gov/emergency-management-office",
+     "title": "Colorado DHSEM: Emergency Management Office"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-co-courts",
+   "name": "Colorado Judicial Branch",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-co",
+   "website": "https://www.coloradojudicial.gov/",
+   "summary": "The state courts: Supreme Court, Court of Appeals, district courts in 23 judicial districts, county courts and seven water courts.",
+   "sources": [
+    {
+     "url": "https://www.coloradojudicial.gov/sites/default/files/2026-03/How_Colorado_Courts_Work_Court_of_Appeals_version_March_2026.pdf",
+     "title": "Colorado Judicial Branch: How Colorado courts work (March 2026)"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -168,6 +216,74 @@
     {
      "url": "https://dmv.colorado.gov/registration-requirements",
      "title": "Colorado DMV: Registration requirements"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-co-sos",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "County clerks keep voter records. Register online at GoVoteColorado.gov, by mail to your county clerk, or in person at a DMV office or a voter service and polling center.",
+   "how": "To get a mail ballot, register by the 8th day before Election Day. After that, register in person at a voter service and polling center through Election Day.",
+   "url": "https://www.sos.state.co.us/pubs/elections/FAQs/VoterRegistrationFAQ.html",
+   "sources": [
+    {
+     "url": "https://www.sos.state.co.us/pubs/elections/FAQs/VoterRegistrationFAQ.html",
+     "title": "Colorado Secretary of State: Voter registration FAQs"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-co-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Investigates consumer complaints against businesses, creditors and collection agencies in Colorado.",
+   "how": "Choose the business type on the online complaint form. Some complaints go to StopFraudColorado.gov.",
+   "url": "https://coag.gov/file-a-complaint",
+   "sources": [
+    {
+     "url": "https://coag.gov/file-a-complaint",
+     "title": "Colorado Attorney General: File a complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-co-dhsem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Supports local and state agencies in prevention, protection, mitigation, response and recovery. Gives local governments planning, training and financial and technical help.",
+   "url": "https://dhsem.colorado.gov/emergency-management-office",
+   "sources": [
+    {
+     "url": "https://dhsem.colorado.gov/emergency-management-office",
+     "title": "Colorado DHSEM: Emergency Management Office"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-co-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "County courts hear misdemeanors, traffic, small claims and civil cases under $25,000. District courts hear felonies, civil cases of any amount, family, juvenile and probate. Water courts decide water rights.",
+   "url": "https://www.coloradojudicial.gov/",
+   "sources": [
+    {
+     "url": "https://www.coloradojudicial.gov/sites/default/files/2026-03/How_Colorado_Courts_Work_Court_of_Appeals_version_March_2026.pdf",
+     "title": "Colorado Judicial Branch: How Colorado courts work (March 2026)"
     }
    ],
    "checked": "2026-12-03"

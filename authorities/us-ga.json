@@ -77,6 +77,102 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ga-sos-elections",
+   "name": "Georgia Secretary of State, Elections Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ga",
+   "website": "https://sos.ga.gov/",
+   "summary": "Oversees state elections and runs online voter registration. County registration offices handle registrations.",
+   "contact": {
+    "address": "2 MLK Jr. Drive, Suite 802, Floyd West Tower, Atlanta, GA 30334"
+   },
+   "sources": [
+    {
+     "url": "https://sos.ga.gov/how-to-guide/how-guide-register-vote",
+     "title": "Georgia Secretary of State: How-to guide: register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ga-ag-consumer",
+   "name": "Georgia Attorney General's Consumer Protection Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ga",
+   "website": "https://consumer.georgia.gov/",
+   "summary": "Takes complaints about unfair or deceptive business practices.",
+   "contact": {
+    "phone": "+1 404 651 8600",
+    "address": "40 Capitol Square SW, Atlanta, GA 30334"
+   },
+   "sources": [
+    {
+     "url": "https://consumer.georgia.gov/resolve-your-dispute/how-do-i-file-complaint",
+     "title": "Georgia Consumer Protection Division: File a complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ga-gema",
+   "name": "Georgia Emergency Management and Homeland Security Agency",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ga",
+   "local_name": "GEMA/HS",
+   "website": "https://gema.georgia.gov/",
+   "summary": "Coordinates the state's preparedness, response and recovery for disasters with local, state and federal governments and private and faith-based partners.",
+   "contact": {
+    "phone": "+1 404 635 7200",
+    "address": "935 United Ave. SE, Atlanta, GA 30316-0055"
+   },
+   "sources": [
+    {
+     "url": "https://gema.georgia.gov/about-us",
+     "title": "GEMA/HS: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ga-jcaoc",
+   "name": "Judicial Council of Georgia, Administrative Office of the Courts",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-ga",
+   "website": "https://jcaoc.georgiacourts.gov/",
+   "summary": "Gives support services to Georgia's courts. Set up in 1973.",
+   "contact": {
+    "phone": "+1 404 656 5171",
+    "address": "244 Washington Street SW, Suite 300, Atlanta, GA 30334"
+   },
+   "sources": [
+    {
+     "url": "https://jcaoc.georgiacourts.gov/wp-content/uploads/2026/07/Your-Guide-2025-flipped-for-pdf-view.pdf",
+     "title": "Judicial Council/AOC: Your guide to Georgia's courts (April 2025)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ga-sos-licensing",
+   "name": "Georgia Secretary of State, Professional Licensing Boards Division",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ga",
+   "website": "https://sos.ga.gov/",
+   "summary": "The Secretary of State licenses many professions through its boards. Applications go through the GOALS portal.",
+   "sources": [
+    {
+     "url": "https://sos.ga.gov/how-to-guide/how-guide-occupational-therapist",
+     "title": "Georgia Secretary of State: How-to guide: occupational therapist"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -175,6 +271,93 @@
     {
      "url": "https://dor.georgia.gov/motor-vehicles/motor-vehicle-titles-and-registration/when-where-register-your-vehicle",
      "title": "Georgia DOR: When and where to register your vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ga-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Runs GA Online Voter Registration. County registration offices answer questions about your registration.",
+   "how": "Register online, or print the form and mail it as the form says.",
+   "url": "https://sos.ga.gov/how-to-guide/how-guide-register-vote",
+   "sources": [
+    {
+     "url": "https://sos.ga.gov/how-to-guide/how-guide-register-vote",
+     "title": "Georgia Secretary of State: How-to guide: register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ga-ag-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Takes written complaints that allege an unfair or deceptive business practice.",
+   "how": "Use the online form, or mail or fax the complaint form to 404-651-9018. It does not take complaints by email. Toll free in Georgia: (800) 869-1123.",
+   "url": "https://consumer.georgia.gov/resolve-your-dispute/how-do-i-file-complaint",
+   "sources": [
+    {
+     "url": "https://consumer.georgia.gov/resolve-your-dispute/how-do-i-file-complaint",
+     "title": "Georgia Consumer Protection Division: File a complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ga-gema",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Coordinates the state's preparedness, response and recovery for natural and man-made emergencies.",
+   "how": "Toll free: 1-800-879-4362.",
+   "url": "https://gema.georgia.gov/",
+   "sources": [
+    {
+     "url": "https://gema.georgia.gov/about-us",
+     "title": "GEMA/HS: About us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ga-jcaoc",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Georgia has seven kinds of trial court: superior, statewide business, state, juvenile, probate, magistrate and municipal. Superior courts try felonies and divorces. Magistrate courts decide civil claims of $15,000 or less.",
+   "url": "https://jcaoc.georgiacourts.gov/wp-content/uploads/2026/07/Your-Guide-2025-flipped-for-pdf-view.pdf",
+   "sources": [
+    {
+     "url": "https://jcaoc.georgiacourts.gov/wp-content/uploads/2026/07/Your-Guide-2025-flipped-for-pdf-view.pdf",
+     "title": "Judicial Council/AOC: Your guide to Georgia's courts (April 2025)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ga-sos-licensing",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses professions such as occupational therapists. You file with the Secretary of State and renew every two years.",
+   "how": "Apply through GOALS, the licence portal.",
+   "url": "https://sos.ga.gov/how-to-guide/how-guide-occupational-therapist",
+   "sources": [
+    {
+     "url": "https://sos.ga.gov/how-to-guide/how-guide-occupational-therapist",
+     "title": "Georgia Secretary of State: How-to guide: occupational therapist"
     }
    ],
    "checked": "2026-12-03"

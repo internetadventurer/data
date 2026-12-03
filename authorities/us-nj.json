@@ -83,6 +83,87 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nj-elections",
+   "name": "New Jersey Division of Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nj",
+   "website": "https://www.nj.gov/state/elections/",
+   "summary": "Part of the Department of State. Runs state elections with each county's commissioner of registration.",
+   "contact": {
+    "phone": "+1 609 292 3760",
+    "email": "nj.elections@sos.nj.gov",
+    "address": "225 West State Street, 1st Floor, Trenton, NJ 08608"
+   },
+   "sources": [
+    {
+     "url": "https://www.nj.gov/state/elections/voter-registration.shtml",
+     "title": "NJ Division of Elections: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nj-consumer-affairs",
+   "name": "New Jersey Division of Consumer Affairs",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nj",
+   "website": "https://njconsumeraffairs.gov",
+   "summary": "Takes consumer complaints. Its Office of Consumer Protection enforces the Consumer Fraud Act. Its boards and committees regulate licensed professions.",
+   "contact": {
+    "phone": "+1 973 504 6200",
+    "address": "124 Halsey Street, Newark, NJ 07101"
+   },
+   "sources": [
+    {
+     "url": "https://njconsumeraffairs.gov/Pages/Consumer-Complaints.aspx",
+     "title": "NJ Division of Consumer Affairs: Consumer complaints"
+    },
+    {
+     "url": "https://njconsumeraffairs.gov:443/ocp",
+     "title": "NJ Division of Consumer Affairs: Office of Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nj-oem",
+   "name": "New Jersey Office of Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nj",
+   "website": "https://ready.nj.gov/index.shtml",
+   "summary": "Run by the New Jersey State Police Emergency Management Section, in its Homeland Security Branch. Plans, directs and coordinates emergency operations in the state.",
+   "sources": [
+    {
+     "url": "https://nj.gov/njsp/division/homeland-security/emergency-management.shtml",
+     "title": "NJ State Police: Emergency Management Section"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nj-judiciary",
+   "name": "New Jersey Judiciary",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-nj",
+   "website": "https://www.njcourts.gov",
+   "summary": "The state courts: the Supreme Court, the Superior Court with its Appellate Division, and the Tax Court.",
+   "sources": [
+    {
+     "url": "https://NJCourts.gov/public",
+     "title": "NJ Courts: Public"
+    },
+    {
+     "url": "https://www.njcourts.gov/sites/default/files/overview.pdf",
+     "title": "NJ Courts: Overview"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -234,6 +315,99 @@
     {
      "url": "https://www.nj.gov/mvc/drivertopics/movetonj.htm",
      "title": "NJ MVC: Moving to New Jersey"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nj-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online, or mail or deliver the form to your county commissioner of registration. Register at least 21 days before Election Day.",
+   "how": "Voter hotline: 1-877-NJ-VOTER (1-877-658-6837).",
+   "url": "https://www.nj.gov/state/elections/voter-registration.shtml",
+   "sources": [
+    {
+     "url": "https://www.nj.gov/state/elections/voter-registration.shtml",
+     "title": "NJ Division of Elections: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nj-consumer-affairs",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a consumer complaint online, or call the Consumer Service Center.",
+   "how": "Consumer Service Center: (973) 504-6200. The office asks for email over phone messages.",
+   "url": "https://njconsumeraffairs.gov/Pages/Consumer-Complaints.aspx",
+   "sources": [
+    {
+     "url": "https://njconsumeraffairs.gov/Pages/Consumer-Complaints.aspx",
+     "title": "NJ Division of Consumer Affairs: Consumer complaints"
+    },
+    {
+     "url": "https://njconsumeraffairs.gov:443/ocp",
+     "title": "NJ Division of Consumer Affairs: Office of Consumer Protection"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nj-oem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Plans, directs and coordinates emergency operations within the state, including emergencies beyond local control.",
+   "url": "https://nj.gov/njsp/division/homeland-security/emergency-management.shtml",
+   "sources": [
+    {
+     "url": "https://nj.gov/njsp/division/homeland-security/emergency-management.shtml",
+     "title": "NJ State Police: Emergency Management Section"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nj-judiciary",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "State courts. Ask for help with a court matter, a court interpreter or an ADA accommodation.",
+   "url": "https://NJCourts.gov/public",
+   "sources": [
+    {
+     "url": "https://NJCourts.gov/public",
+     "title": "NJ Courts: Public"
+    },
+    {
+     "url": "https://www.njcourts.gov/sites/default/files/overview.pdf",
+     "title": "NJ Courts: Overview"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nj-consumer-affairs",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The Division's boards and committees regulate licensed professionals. File a complaint about a licensed professional online.",
+   "url": "https://njconsumeraffairs.gov/Pages/Consumer-Complaints.aspx",
+   "sources": [
+    {
+     "url": "https://njconsumeraffairs.gov/Pages/Consumer-Complaints.aspx",
+     "title": "NJ Division of Consumer Affairs: Consumer complaints"
     }
    ],
    "checked": "2026-12-03"

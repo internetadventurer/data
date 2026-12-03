@@ -81,6 +81,86 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tn-sos-elections",
+   "name": "Tennessee Secretary of State, Division of Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-tn",
+   "website": "https://sos.tn.gov/elections",
+   "summary": "Oversees state elections with each county election commission.",
+   "sources": [
+    {
+     "url": "https://sos.tn.gov/elections/guides/how-to-register-to-vote",
+     "title": "TN Secretary of State: How to register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tn-consumer-affairs",
+   "name": "Tennessee Division of Consumer Affairs",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-tn",
+   "website": "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer.html",
+   "summary": "Part of the Tennessee Attorney General's Office. Takes consumer complaints.",
+   "contact": {
+    "phone": "+1 615 741 4737",
+    "address": "P.O. Box 20207, Nashville, TN 37202-0207"
+   },
+   "sources": [
+    {
+     "url": "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/contact.html",
+     "title": "Tennessee AG: Consumer Affairs contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tn-tema",
+   "name": "Tennessee Emergency Management Authority",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-tn",
+   "website": "https://www.tn.gov/tema.html",
+   "summary": "Coordinates the state's work to prepare for, respond to, recover from and reduce the impact of emergencies.",
+   "contact": {
+    "phone": "+1 615 741 0001",
+    "address": "3041 Sidco Dr., Nashville, TN 37204"
+   },
+   "sources": [
+    {
+     "url": "https://www.tn.gov/tema/about-team.html",
+     "title": "TEMA: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-tn-tdci-regboards",
+   "name": "Tennessee Department of Commerce and Insurance, Division of Regulatory Boards",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-tn",
+   "website": "https://www.tn.gov/commerce/rb.html",
+   "summary": "Licenses more than 350,000 businesses and professionals. Its boards and commissions can discipline licence holders.",
+   "contact": {
+    "phone": "+1 615 741 2241",
+    "address": "500 James Robertson Pkwy, Nashville, TN 37243-0565"
+   },
+   "sources": [
+    {
+     "url": "https://www.tn.gov/commerce/rb.html",
+     "title": "TN Commerce and Insurance: Regulatory Boards"
+    },
+    {
+     "url": "https://www.tn.gov/commerce/news/2024/3/6/tdci-division-of-regulatory-boards-licensed-over-47000-new-professionals-and-processed-over-107000-renewals-in-2023.html",
+     "title": "TDCI: Division of Regulatory Boards 2023 figures"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -191,6 +271,77 @@
     {
      "url": "https://www.tn.gov/revenue/title-and-registration/vehicle-titling/titling-a-vehicle-new.html",
      "title": "Tennessee DOR: Titling a vehicle (new residents)"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tn-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online, or mail the paper form to your county election commission. Forms are also at county election commission and clerk offices, public libraries and register of deeds offices.",
+   "url": "https://sos.tn.gov/elections/guides/how-to-register-to-vote",
+   "sources": [
+    {
+     "url": "https://sos.tn.gov/elections/guides/how-to-register-to-vote",
+     "title": "TN Secretary of State: How to register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tn-consumer-affairs",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a consumer complaint online or call the division.",
+   "how": "Inside Tennessee: 800-342-8385.",
+   "url": "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/file-a-complaint.html",
+   "sources": [
+    {
+     "url": "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/contact.html",
+     "title": "Tennessee AG: Consumer Affairs contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tn-tema",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management, with local, federal, nonprofit, business and volunteer partners.",
+   "url": "https://www.tn.gov/tema/about-team.html",
+   "sources": [
+    {
+     "url": "https://www.tn.gov/tema/about-team.html",
+     "title": "TEMA: About"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-tn-tdci-regboards",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses many professions and businesses through its boards and commissions.",
+   "url": "https://www.tn.gov/commerce/rb.html",
+   "sources": [
+    {
+     "url": "https://www.tn.gov/commerce/rb.html",
+     "title": "TN Commerce and Insurance: Regulatory Boards"
+    },
+    {
+     "url": "https://www.tn.gov/commerce/news/2024/3/6/tdci-division-of-regulatory-boards-licensed-over-47000-new-professionals-and-processed-over-107000-renewals-in-2023.html",
+     "title": "TDCI: Division of Regulatory Boards 2023 figures"
     }
    ],
    "checked": "2026-12-03"

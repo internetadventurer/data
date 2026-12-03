@@ -87,6 +87,58 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-sd-ag-consumer",
+   "name": "South Dakota Attorney General, Division of Consumer Protection",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-sd",
+   "website": "https://consumer.sd.gov",
+   "summary": "Takes consumer complaints and inquiries.",
+   "contact": {
+    "phone": "+1 800 300 1986",
+    "email": "consumerhelp@state.sd.us"
+   },
+   "sources": [
+    {
+     "url": "https://consumer.sd.gov/contact.aspx",
+     "title": "SD Attorney General: Consumer Protection contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-sd-oem",
+   "name": "South Dakota Office of Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-sd",
+   "website": "https://dps.sd.gov/emergency-services/emergency-management",
+   "summary": "Protects people and property from natural, manmade and technological disasters, through preparedness, response, recovery and mitigation.",
+   "sources": [
+    {
+     "url": "https://dps.sd.gov/emergency-services/emergency-management",
+     "title": "SD DPS: Emergency Management"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-sd-ujs",
+   "name": "South Dakota Unified Judicial System",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-sd",
+   "website": "https://ujs.sd.gov",
+   "summary": "The Supreme Court, circuit courts and magistrate courts.",
+   "sources": [
+    {
+     "url": "https://ujs.sd.gov/about-us",
+     "title": "SD UJS: About us"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -204,6 +256,73 @@
     {
      "url": "https://sosenterprise.sd.gov/BusinessServices",
      "title": "SD SOS: Business Services portal"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sd-sos",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Give the signed form to your county auditor, or register when you apply for or renew a driver's licence. The auditor must receive it 15 days before the election. Fax and email are not accepted.",
+   "url": "https://sdsos.gov/elections-voting/voting/register-to-vote/",
+   "sources": [
+    {
+     "url": "https://sdsos.gov/elections-voting/voting/register-to-vote/",
+     "title": "SD Secretary of State: Register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sd-ag-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a complaint with the online form. Give your full name, address and phone number.",
+   "how": "Toll-free in South Dakota only: 1-800-300-1986.",
+   "url": "https://consumer.sd.gov/complaintform.aspx",
+   "sources": [
+    {
+     "url": "https://consumer.sd.gov/contact.aspx",
+     "title": "SD Attorney General: Consumer Protection contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sd-oem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency preparedness, response, recovery and mitigation.",
+   "url": "https://dps.sd.gov/emergency-services/emergency-management",
+   "sources": [
+    {
+     "url": "https://dps.sd.gov/emergency-services/emergency-management",
+     "title": "SD DPS: Emergency Management"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-sd-ujs",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system.",
+   "url": "https://ujs.sd.gov/about-us",
+   "sources": [
+    {
+     "url": "https://ujs.sd.gov/about-us",
+     "title": "SD UJS: About us"
     }
    ],
    "checked": "2026-12-03"

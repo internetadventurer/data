@@ -99,6 +99,82 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ok-election-board",
+   "name": "Oklahoma State Election Board",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ok",
+   "website": "https://oklahoma.gov/elections/",
+   "summary": "The state elections agency. Each county has an election board.",
+   "contact": {
+    "address": "2300 N Lincoln Blvd, Room G28, State Capitol Building, Oklahoma City, OK 73105"
+   },
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/elections/voter-registration/register-to-vote.html",
+     "title": "Oklahoma State Election Board: Register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ok-ag-consumer",
+   "name": "Oklahoma Attorney General, Consumer Protection Unit",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ok",
+   "website": "https://oklahoma.gov/oag/",
+   "summary": "Mediates consumer complaints and takes legal action against deceptive, fraudulent or unfair sales practices.",
+   "contact": {
+    "phone": "+1 405 521 2029",
+    "email": "ConsumerProtection@oag.ok.gov",
+    "address": "313 NE 21st Street, Oklahoma City, OK 73105"
+   },
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/oag/about/divisions/cpu.html",
+     "title": "Oklahoma AG: Consumer Protection Unit"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ok-oem",
+   "name": "Oklahoma Department of Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ok",
+   "website": "https://oklahoma.gov/oem/",
+   "summary": "State emergency management agency.",
+   "contact": {
+    "phone": "+1 405 521 2481",
+    "address": "2401 N. Lincoln Blvd, Suite C51, Oklahoma City, OK 73105"
+   },
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/oem/about/contact.html",
+     "title": "Oklahoma OEM: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ok-courts",
+   "name": "Oklahoma state courts",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-ok",
+   "website": "https://www.oscn.net/applications/oscn/start.asp",
+   "summary": "The Supreme Court and Court of Civil Appeals, the Court of Criminal Appeals, and the district courts. The Oklahoma State Courts Network (OSCN) has case search, court rules and forms.",
+   "sources": [
+    {
+     "url": "https://www.justice.gov/jmd/ls/oklahoma",
+     "title": "U.S. DOJ Library: Oklahoma state resources"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -198,6 +274,73 @@
     {
      "url": "https://oklahoma.gov/service/popular-services/vehicle-registration.html",
      "title": "Service Oklahoma: Vehicle registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ok-election-board",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online through the OK Voter Portal with an Oklahoma driver licence or state ID, or mail or hand-deliver the form to your county election board. It must arrive at least 25 days before an election.",
+   "url": "https://oklahoma.gov/elections/voter-registration/register-to-vote.html",
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/elections/voter-registration/register-to-vote.html",
+     "title": "Oklahoma State Election Board: Register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ok-ag-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Fill in the complaint form and email it as a PDF, with \"Complaint\" in the subject line.",
+   "how": "Also (833) 681-1895.",
+   "url": "https://oklahoma.gov/oag/about/divisions/cpu.html",
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/oag/about/divisions/cpu.html",
+     "title": "Oklahoma AG: Consumer Protection Unit"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ok-oem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management and disaster response.",
+   "url": "https://oklahoma.gov/oem/about/contact.html",
+   "sources": [
+    {
+     "url": "https://oklahoma.gov/oem/about/contact.html",
+     "title": "Oklahoma OEM: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ok-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "State courts. Search cases and find court rules and forms on OSCN.",
+   "url": "https://www.oscn.net/applications/oscn/start.asp",
+   "sources": [
+    {
+     "url": "https://www.justice.gov/jmd/ls/oklahoma",
+     "title": "U.S. DOJ Library: Oklahoma state resources"
     }
    ],
    "checked": "2026-12-03"

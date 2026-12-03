@@ -106,6 +106,26 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-mn-sos-elections",
+   "name": "Minnesota Secretary of State, Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-mn",
+   "website": "https://www.sos.mn.gov/elections-voting/",
+   "summary": "Oversees elections and runs online voter registration. County election offices answer local questions.",
+   "contact": {
+    "phone": "+1 651 215 1440",
+    "address": "Veterans Service Building, Suite 210, 20 W 12th Street, Saint Paul, MN 55155"
+   },
+   "sources": [
+    {
+     "url": "https://www.sos.mn.gov/elections-voting/register-to-vote/",
+     "title": "Minnesota Secretary of State: Register to vote"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -258,6 +278,23 @@
     {
      "url": "https://www.ag.state.mn.us/office/complaint.asp",
      "title": "Minnesota Attorney General: File a complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-mn-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online, on a paper form returned to your local elections office, or at your polling place on Election Day.",
+   "how": "Greater Minnesota: 1-877-600-8683.",
+   "url": "https://www.sos.mn.gov/elections-voting/register-to-vote/",
+   "sources": [
+    {
+     "url": "https://www.sos.mn.gov/elections-voting/register-to-vote/",
+     "title": "Minnesota Secretary of State: Register to vote"
     }
    ],
    "checked": "2026-12-03"

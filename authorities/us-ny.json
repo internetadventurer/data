@@ -84,6 +84,101 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ny-sboe",
+   "name": "New York State Board of Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ny",
+   "website": "https://elections.ny.gov",
+   "summary": "The state elections agency. County boards of elections register voters.",
+   "contact": {
+    "phone": "+1 518 474 6220"
+   },
+   "sources": [
+    {
+     "url": "https://elections.ny.gov/voter-registration-faqs",
+     "title": "NYS Board of Elections: Voter registration FAQs"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ny-ag",
+   "name": "Office of the New York Attorney General",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ny",
+   "website": "https://ag.ny.gov",
+   "summary": "Takes consumer complaints, from purchases and credit to data privacy, price gouging and lemon-law disputes.",
+   "contact": {
+    "phone": "+1 800 771 7755",
+    "address": "The Capitol, Albany, NY 12224-0341"
+   },
+   "sources": [
+    {
+     "url": "https://ag.ny.gov/consumer-frauds/filing-a-consumer-complaint",
+     "title": "NY Attorney General: File a complaint, consumer issues"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ny-dhses",
+   "name": "New York State Division of Homeland Security and Emergency Services",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ny",
+   "website": "https://www.dhses.ny.gov",
+   "summary": "Its Office of Emergency Management coordinates all state agencies in disasters and runs a 24-hour Watch Center.",
+   "contact": {
+    "phone": "+1 518 242 5000",
+    "address": "1220 Washington Avenue, State Office Campus, Building 7A, Suite 710, Albany, NY 12226"
+   },
+   "sources": [
+    {
+     "url": "https://www.dhses.ny.gov/oem",
+     "title": "NYS DHSES: Office of Emergency Management"
+    },
+    {
+     "url": "https://www.dhses.ny.gov/contact-us",
+     "title": "NYS DHSES: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ny-courts",
+   "name": "New York State Courts",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-ny",
+   "website": "https://nycourts.gov",
+   "summary": "The Court of Appeals is the highest court. Trial courts include the Supreme Court, Court of Claims, Family, Surrogate's and County Courts, the NYC Civil and Criminal Courts, and town and village courts.",
+   "sources": [
+    {
+     "url": "https://www.nycourts.gov/CTAPPS/outline.htm",
+     "title": "NY Court of Appeals: Court system outline"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ny-nysed-op",
+   "name": "New York State Education Department, Office of the Professions",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-ny",
+   "website": "https://www.op.nysed.gov",
+   "summary": "Regulates more than 50 professions under the Board of Regents: licensing exams, licences, and misconduct investigations.",
+   "sources": [
+    {
+     "url": "https://www.op.nysed.gov/about-office-professions",
+     "title": "NYSED Office of the Professions: About"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -233,6 +328,98 @@
     {
      "url": "https://dmv.ny.gov/registration/register-an-out-of-state-vehicle",
      "title": "NY DMV: Register an out-of-state vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ny-sboe",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online, by mail to your county board of elections, or in person there or at the DMV. Register at least 10 days before an election.",
+   "url": "https://elections.ny.gov/voter-registration-faqs",
+   "sources": [
+    {
+     "url": "https://elections.ny.gov/voter-registration-faqs",
+     "title": "NYS Board of Elections: Voter registration FAQs"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ny-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a consumer complaint online by category.",
+   "how": "OAG Help Line: 1-800-771-7755. Deaf or hard of hearing: 1-800-788-9898.",
+   "url": "https://ag.ny.gov/consumer-frauds/filing-a-consumer-complaint",
+   "sources": [
+    {
+     "url": "https://ag.ny.gov/consumer-frauds/filing-a-consumer-complaint",
+     "title": "NY Attorney General: File a complaint, consumer issues"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ny-dhses",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Helps local governments, volunteer groups and businesses prepare for, respond to and recover from disasters.",
+   "url": "https://www.dhses.ny.gov/oem",
+   "sources": [
+    {
+     "url": "https://www.dhses.ny.gov/oem",
+     "title": "NYS DHSES: Office of Emergency Management"
+    },
+    {
+     "url": "https://www.dhses.ny.gov/contact-us",
+     "title": "NYS DHSES: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ny-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system.",
+   "url": "https://nycourts.gov/COURTHELP/GoingToCourt/courtSystem.shtml",
+   "sources": [
+    {
+     "url": "https://www.nycourts.gov/CTAPPS/outline.htm",
+     "title": "NY Court of Appeals: Court system outline"
+    },
+    {
+     "url": "https://nycourts.gov/COURTHELP/GoingToCourt/courtSystem.shtml",
+     "title": "NY CourtHelp: Court system basics"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ny-nysed-op",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Issues licences for more than 50 professions and investigates professional misconduct.",
+   "url": "https://www.op.nysed.gov/about-office-professions",
+   "sources": [
+    {
+     "url": "https://www.op.nysed.gov/about-office-professions",
+     "title": "NYSED Office of the Professions: About"
     }
    ],
    "checked": "2026-12-03"

@@ -77,6 +77,95 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wa-sos-elections",
+   "name": "Washington Secretary of State, Elections Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wa",
+   "website": "https://sos.wa.gov",
+   "summary": "Oversees state elections.",
+   "sources": [
+    {
+     "url": "https://sos.wa.gov/node/6013",
+     "title": "WA Secretary of State: What if I miss the registration deadline?"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wa-ag",
+   "name": "Washington State Office of the Attorney General",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wa",
+   "website": "https://atg.wa.gov",
+   "summary": "Offers informal resolution of consumer complaints. It asks the business to respond within 30 days but cannot force it to. It cannot act as your lawyer.",
+   "contact": {
+    "phone": "+1 206 464 6684",
+    "address": "800 5th Ave. Suite 2000, Seattle, WA 98104-3188",
+    "hours": "Call centers Monday to Friday, 10 a.m. to 3 p.m."
+   },
+   "sources": [
+    {
+     "url": "https://atg.wa.gov/file-complaint",
+     "title": "Washington AG: File a complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wa-emd",
+   "name": "Washington Emergency Management Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-wa",
+   "website": "https://mil.wa.gov/emergency-management-division",
+   "summary": "Part of the Washington Military Department.",
+   "contact": {
+    "phone": "+1 800 562 6108",
+    "address": "20 Aviation Dr., Building 20, MS TA-20, Camp Murray, WA 98430-5112"
+   },
+   "sources": [
+    {
+     "url": "https://mil.wa.gov/emd-contact-us",
+     "title": "Washington EMD: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wa-courts",
+   "name": "Washington Courts",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-wa",
+   "website": "https://www.courts.wa.gov",
+   "summary": "Supreme Court, Court of Appeals, superior courts, and courts of limited jurisdiction (district and municipal courts).",
+   "sources": [
+    {
+     "url": "https://www.courts.wa.gov/content/publicUpload/Supreme%20Court%20Documents/Court%20System%20Graphic.pdf",
+     "title": "Washington Courts: Court system graphic"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-wa-dol",
+   "name": "Washington State Department of Licensing",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-wa",
+   "website": "https://dol.wa.gov/professional-licenses",
+   "summary": "Licenses many occupations, such as architects, real estate agents and brokers, cosmetologists, private investigators and security guards.",
+   "sources": [
+    {
+     "url": "https://wa.gov/work/professional-licenses",
+     "title": "WA.gov: Professional licenses"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -183,6 +272,90 @@
     {
      "url": "https://dol.wa.gov/node/472",
      "title": "Washington DOL: Moving to Washington, register your vehicle"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wa-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online or by mail until 8 days before Election Day. After that, register in person at a voting center until 8 p.m. on Election Day.",
+   "url": "https://sos.wa.gov/node/6013",
+   "sources": [
+    {
+     "url": "https://sos.wa.gov/node/6013",
+     "title": "WA Secretary of State: What if I miss the registration deadline?"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wa-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File online with the General Consumer Complaint Form, or mail the PDF form.",
+   "how": "In Washington only: 1-800-551-4636.",
+   "url": "https://atg.wa.gov/file-complaint",
+   "sources": [
+    {
+     "url": "https://atg.wa.gov/file-complaint",
+     "title": "Washington AG: File a complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wa-emd",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management and disaster response.",
+   "url": "https://mil.wa.gov/emd-contact-us",
+   "sources": [
+    {
+     "url": "https://mil.wa.gov/emd-contact-us",
+     "title": "Washington EMD: Contact"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wa-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system.",
+   "url": "https://www.courts.wa.gov/court_dir",
+   "sources": [
+    {
+     "url": "https://www.courts.wa.gov/content/publicUpload/Supreme%20Court%20Documents/Court%20System%20Graphic.pdf",
+     "title": "Washington Courts: Court system graphic"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-wa-dol",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licenses many non-health occupations. Health professions are licensed by the Department of Health, and construction trades by the Department of Labor and Industries.",
+   "url": "https://wa.gov/work/professional-licenses",
+   "sources": [
+    {
+     "url": "https://wa.gov/work/professional-licenses",
+     "title": "WA.gov: Professional licenses"
     }
    ],
    "checked": "2026-12-03"

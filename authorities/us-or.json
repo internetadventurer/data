@@ -88,6 +88,81 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-or-sos-elections",
+   "name": "Oregon Secretary of State, Elections Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-or",
+   "website": "https://sos.oregon.gov/voting",
+   "summary": "Runs state elections with each county elections office. Oregon votes by mail.",
+   "sources": [
+    {
+     "url": "https://sos.oregon.gov/voting/Pages/voteinor.aspx",
+     "title": "Oregon Secretary of State: Voting in Oregon"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-or-doj-consumer",
+   "name": "Oregon Department of Justice, Consumer Protection",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-or",
+   "website": "https://www.doj.state.or.us/consumer-protection/",
+   "summary": "Runs the Attorney General's Consumer Hotline and takes complaints against businesses.",
+   "contact": {
+    "phone": "+1 877 877 9392",
+    "email": "help@oregonconsumer.gov",
+    "hours": "Monday to Friday, 8:30 to 4:30"
+   },
+   "sources": [
+    {
+     "url": "https://www.doj.state.or.us/consumer-protection/contact-us/",
+     "title": "Oregon DOJ: Consumer protection contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-or-oem",
+   "name": "Oregon Department of Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-or",
+   "website": "https://www.oregon.gov/oem/",
+   "summary": "State emergency management agency.",
+   "contact": {
+    "phone": "+1 503 378 2911",
+    "email": "oem_publicinfo@oem.oregon.gov",
+    "address": "3930 Fairview Industrial Drive SE, Salem, OR 97302",
+    "hours": "Monday to Friday, 8 a.m. to 5 p.m."
+   },
+   "sources": [
+    {
+     "url": "https://www.oregon.gov/oem/Pages/contact-us.aspx",
+     "title": "Oregon OEM: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-or-ojd",
+   "name": "Oregon Judicial Department",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-or",
+   "website": "https://courts.oregon.gov",
+   "summary": "A unified state court system: circuit courts (trial courts), the Supreme Court, the Court of Appeals and the Tax Court. The Chief Justice is its administrative head.",
+   "sources": [
+    {
+     "url": "https://courts.oregon.gov/about",
+     "title": "Oregon Judicial Department: About"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -206,6 +281,73 @@
     {
      "url": "https://www.oregon.gov/odot/DMV/Pages/New2or/moving.aspx",
      "title": "Oregon DMV: Moving to Oregon"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-or-sos-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Many voters are registered automatically at the DMV. Forms are also at county elections offices. Register at least 21 days before Election Day. Active voters get their ballot by mail.",
+   "url": "https://sos.oregon.gov/voting/Pages/voteinor.aspx",
+   "sources": [
+    {
+     "url": "https://sos.oregon.gov/voting/Pages/voteinor.aspx",
+     "title": "Oregon Secretary of State: Voting in Oregon"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-or-doj-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a complaint against a business online, by phone or by email.",
+   "how": "Attorney General's Consumer Hotline: 1-877-877-9392.",
+   "url": "https://www.doj.state.or.us/consumer-protection/contact-us/",
+   "sources": [
+    {
+     "url": "https://www.doj.state.or.us/consumer-protection/contact-us/",
+     "title": "Oregon DOJ: Consumer protection contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-or-oem",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide emergency management and disaster response.",
+   "url": "https://www.oregon.gov/oem/Pages/contact-us.aspx",
+   "sources": [
+    {
+     "url": "https://www.oregon.gov/oem/Pages/contact-us.aspx",
+     "title": "Oregon OEM: Contact us"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-or-ojd",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system.",
+   "url": "https://courts.oregon.gov/about",
+   "sources": [
+    {
+     "url": "https://courts.oregon.gov/about",
+     "title": "Oregon Judicial Department: About"
     }
    ],
    "checked": "2026-12-03"

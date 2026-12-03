@@ -112,6 +112,89 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-in-election-division",
+   "name": "Indiana Election Division",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-in",
+   "website": "https://www.in.gov/sos/elections/",
+   "summary": "The state election office, within the Secretary of State's office. County voter registration offices process registrations.",
+   "sources": [
+    {
+     "url": "https://www.in.gov/sos/elections/voter-information/register-to-vote/",
+     "title": "Indiana Secretary of State: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-in-dhs",
+   "name": "Indiana Department of Homeland Security",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-in",
+   "local_name": "IDHS",
+   "website": "https://www.in.gov/dhs/emergency-management-and-preparedness/division/?a=123590",
+   "summary": "The state's homeland security department. Its Office of Emergency Management runs the State Emergency Operations Center.",
+   "contact": {
+    "phone": "+1 317 232 2222",
+    "address": "Indiana Government Center South, 302 W. Washington St., Room E208, Indianapolis, IN 46204"
+   },
+   "sources": [
+    {
+     "url": "https://www.in.gov/dhs/emergency-management-and-preparedness/division/?a=123590",
+     "title": "IDHS: Emergency Management and Preparedness Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-in-courts",
+   "name": "Indiana Judicial Branch",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-in",
+   "website": "https://www.in.gov/courts/about/",
+   "summary": "Appellate courts (Supreme Court, Court of Appeals, Tax Court) and trial courts (circuit, superior, and city or town courts).",
+   "sources": [
+    {
+     "url": "https://www.in.gov/courts/about/",
+     "title": "Indiana Judicial Branch: Learn about Indiana's court system"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-in-pla",
+   "name": "Indiana Professional Licensing Agency",
+   "kind": "regulator",
+   "level": "state",
+   "jurisdiction": "us-in",
+   "local_name": "PLA",
+   "website": "https://www.in.gov/pla/license/",
+   "summary": "Supports Indiana's professional licensing boards, commissions and committees.",
+   "digital": [
+    {
+     "name": "MyLicense",
+     "kind": "portal",
+     "url": "https://mylicense.in.gov/eGov/ML1PLA.html",
+     "notes": "Apply, renew or reinstate."
+    },
+    {
+     "name": "License verification",
+     "kind": "lookup",
+     "url": "https://mylicense.in.gov/EVerification/Search.aspx"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.in.gov/pla/license/",
+     "title": "Indiana PLA: Online services"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -279,6 +362,75 @@
     {
      "url": "https://www.in.gov/attorneygeneral/consumer-protection-division/",
      "title": "Indiana Attorney General: Consumer Protection Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-in-election-division",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "County voter registration offices process applications and decide eligibility. Register online at indianavoters.in.gov with an Indiana driver's license or state ID, or return the paper form to your county office or the Election Division.",
+   "how": "You can also apply at a county clerk's office, a BMV branch or a public assistance office. Mailed forms must be postmarked by the deadline. Check your registration: 1-866-IN-1-VOTE.",
+   "url": "https://www.in.gov/sos/elections/voter-information/register-to-vote/",
+   "sources": [
+    {
+     "url": "https://www.in.gov/sos/elections/voter-information/register-to-vote/",
+     "title": "Indiana Secretary of State: Voter registration"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-in-dhs",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Runs the State Emergency Operations Center, coordinates state support for communities, manages damage assessments and is the liaison to FEMA for assistance programs.",
+   "url": "https://www.in.gov/dhs/emergency-management-and-preparedness/division/?a=123590",
+   "sources": [
+    {
+     "url": "https://www.in.gov/dhs/emergency-management-and-preparedness/division/?a=123590",
+     "title": "IDHS: Emergency Management and Preparedness Division"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-in-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Cases start in circuit, superior, or city and town courts; the cases each hears vary by county. The Supreme Court, Court of Appeals and Tax Court mostly hear appeals.",
+   "url": "https://www.in.gov/courts/about/",
+   "sources": [
+    {
+     "url": "https://www.in.gov/courts/about/",
+     "title": "Indiana Judicial Branch: Learn about Indiana's court system"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-in-pla",
+   "topic": "professional_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Licensing boards and commissions under the agency license and discipline professionals.",
+   "how": "Apply, renew and verify online. Verification is free.",
+   "url": "https://www.in.gov/pla/license/",
+   "sources": [
+    {
+     "url": "https://www.in.gov/pla/license/",
+     "title": "Indiana PLA: Online services"
     }
    ],
    "checked": "2026-12-03"

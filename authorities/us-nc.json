@@ -84,6 +84,85 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nc-sbe",
+   "name": "North Carolina State Board of Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nc",
+   "website": "https://www.ncsbe.gov",
+   "summary": "The state elections agency. Handles voter registration and elections.",
+   "contact": {
+    "phone": "+1 919 814 0700",
+    "email": "elections.sboe@ncsbe.gov",
+    "address": "P.O. Box 27255, Raleigh, NC 27611-7255",
+    "contact_url": "https://www.ncsbe.gov/contact"
+   },
+   "sources": [
+    {
+     "url": "https://www.ncsbe.gov/registering",
+     "title": "NCSBE: Registering to vote"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nc-doj-consumer",
+   "name": "North Carolina Department of Justice, Consumer Protection",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nc",
+   "website": "https://www.ncdoj.gov/protecting-consumers/",
+   "summary": "The Attorney General's office. Takes consumer complaints, including robocalls, car sales and repair, health fraud and elder fraud.",
+   "contact": {
+    "phone": "+1 919 716 6000",
+    "address": "114 West Edenton Street, Raleigh, NC 27603"
+   },
+   "sources": [
+    {
+     "url": "https://ncdoj.gov/protecting-consumers/file-a-complaint/",
+     "title": "NC DOJ: File a complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nc-em",
+   "name": "North Carolina Emergency Management",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-nc",
+   "website": "https://ncdps.gov/our-organization/emergency-management",
+   "summary": "State emergency management, part of the NC Department of Public Safety.",
+   "contact": {
+    "phone": "+1 919 825 2500",
+    "address": "1636 Gold Star Drive, Raleigh, NC 27607",
+    "contact_url": "https://www.ncdps.gov/contact/send-email"
+   },
+   "sources": [
+    {
+     "url": "https://www.ncdps.gov/our-organization/emergency-management/contact-nc-emergency-management",
+     "title": "NC DPS: Contact NC Emergency Management"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nc-judicial-branch",
+   "name": "North Carolina Judicial Branch",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-nc",
+   "website": "https://www.nccourts.gov",
+   "summary": "The state courts (the General Court of Justice): Supreme Court, Court of Appeals, Superior Court and District Court. The NC Administrative Office of the Courts supports them.",
+   "sources": [
+    {
+     "url": "https://WWW.NCCOURTS.GOV/about",
+     "title": "NC Judicial Branch: About"
+    }
+   ],
+   "checked": "2026-12-03"
   }
  ],
  "responsibilities": [
@@ -183,6 +262,78 @@
     {
      "url": "https://www.ncdot.gov/dmv/help/moving/Pages/new-residents.aspx",
      "title": "NCDMV: New residents"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nc-sbe",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Register online through the NC DMV, or by mail with the state form.",
+   "how": "A mailed form must be postmarked 25 days before the election, or received by 5 p.m. that day.",
+   "url": "https://www.ncsbe.gov/registering",
+   "sources": [
+    {
+     "url": "https://www.ncsbe.gov/registering",
+     "title": "NCSBE: Registering to vote"
+    },
+    {
+     "url": "https://www.eac.gov/nvra-instructions-north-carolina-english",
+     "title": "EAC: National Mail Voter Registration Form, North Carolina instructions"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nc-doj-consumer",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "File a consumer complaint online. Price gouging complaints are taken only during a state of emergency.",
+   "how": "Toll-free in North Carolina: 1-877-5-NO-SCAM. Robocalls: (844) 8-NO-ROBO. Call (919) 716-6000 to get a form by mail.",
+   "url": "https://ncdoj.gov/protecting-consumers/file-a-complaint/",
+   "sources": [
+    {
+     "url": "https://ncdoj.gov/protecting-consumers/file-a-complaint/",
+     "title": "NC DOJ: File a complaint"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nc-em",
+   "topic": "emergency_management",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Statewide planning for and response to disasters and emergencies.",
+   "url": "https://www.ncdps.gov/our-organization/emergency-management/contact-nc-emergency-management",
+   "sources": [
+    {
+     "url": "https://www.ncdps.gov/our-organization/emergency-management/contact-nc-emergency-management",
+     "title": "NC DPS: Contact NC Emergency Management"
+    }
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nc-judicial-branch",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "The state court system.",
+   "url": "https://WWW.NCCOURTS.GOV/about",
+   "sources": [
+    {
+     "url": "https://WWW.NCCOURTS.GOV/about",
+     "title": "NC Judicial Branch: About"
     }
    ],
    "checked": "2026-12-03"
