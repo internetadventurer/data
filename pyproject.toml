@@ -6,7 +6,7 @@ name = "ia-data"
 version = "1.0.0"
 description = "Internet Adventurer's open place research: criteria, sourced values, profiles and the tools that check them."
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.15"
 license = "MIT"
 dependencies = ["pydantic>=2.9", "pyyaml>=6.0"]
 
@@ -25,7 +25,7 @@ packages = ["src/ia_data"]
 
 [tool.ruff]
 line-length = 140
-target-version = "py312"
+target-version = "py315"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM"]

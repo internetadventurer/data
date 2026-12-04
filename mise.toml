@@ -1,7 +1,7 @@
 # @purpose Pinned tools and the tasks contributors run.
 # @why     The same versions and commands on every laptop and in review.
 [tools]
-python = "3.13"
+python = "3.15"
 uv = "latest"
 
 [tasks.check]
