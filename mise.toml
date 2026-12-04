@@ -2,7 +2,11 @@
 # @why     The same versions and commands on every laptop and in review.
 [tools]
 python = "3.15"
-uv = "latest"
+uv = "0.11.32"
+
+[tasks.setup]
+description = "Once per clone: install the pinned tools and dependencies, and check every push to main with .githooks/pre-push"
+run = ["uv sync --frozen", "git config core.hooksPath .githooks"]
 
 [tasks.check]
 description = "Everything before a commit: check, build (dist/ must be current), pytest, ruff; records the checked tree for the push hook"

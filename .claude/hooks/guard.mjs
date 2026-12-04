@@ -13,7 +13,11 @@ const block = (why) => { console.error(why); process.exit(2); };
 
 if (tool === "Bash") {
   const cmd = String(args.command ?? "");
-  for (const m of cmd.matchAll(/\bgit\s+push\b([^;&|\n]*)/g)) {
+  // `git push`, also with global options first (`git -C dir push`, `git -c k=v push`, `git --git-dir=… push`)
+  const GIT = /\bgit(?:\s+(?:-C\s+\S+|-c\s+\S+|--(?:git-dir|work-tree|namespace)(?:=|\s+)\S+|--no-pager|--no-optional-locks))*\s+push\b([^;&|\n]*)/g;
+  if (/\bgh\s+pr\s+merge\b/.test(cmd) || /\bgh\s+api\b[^|;&\n]*\/merges?\b/.test(cmd))
+    block("Merging on GitHub skips `mise run check`. Merge locally, run the check, then push main.");
+  for (const m of cmd.matchAll(GIT)) {
     const words = m[1].trim().split(/\s+/).filter((w) => w && !w.startsWith("-"));
     const specs = words.slice(1); // after the remote
     const branch = (() => { try { return execFileSync("git", ["branch", "--show-current"], { encoding: "utf8" }).trim(); } catch { return ""; } })();
@@ -30,7 +34,7 @@ if (tool === "Bash") {
   }
 }
 
-if (tool === "Write" || tool === "Edit" || tool === "MultiEdit") {
+if (tool === "Write" || tool === "Edit" || tool === "MultiEdit" || tool === "NotebookEdit") {
   // never edit a merged run's values: a run already on main is history; add a new run instead
   const file = String(args.file_path ?? "").replace(/\\/g, "/");
   const rel = file.replace(/^.*?\/(runs\/)/, "$1");

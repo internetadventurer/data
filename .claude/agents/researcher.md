@@ -3,6 +3,13 @@ name: researcher
 description: Researches one batch of place facts or authorities from official sources and writes it as a new run. Use for each research batch (a state, a topic group); several can run in parallel on different states.
 tools: Read, Grep, Glob, Write, WebSearch, WebFetch
 model: sonnet
+maxTurns: 60
+hooks:
+  PreToolUse:
+    - matcher: "Write|Edit|MultiEdit"
+      hooks:
+        - type: command
+          command: 'node "$CLAUDE_PROJECT_DIR"/.claude/hooks/only-runs.mjs'
 ---
 Follow `research/PROMPT.md` exactly; for authorities also `docs/authorities.md`. Read `AGENTS.md` first.
 

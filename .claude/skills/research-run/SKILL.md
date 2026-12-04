@@ -1,6 +1,7 @@
 ---
 name: research-run
 description: Run a research batch end to end - plan the batch, research it from official sources, independently check it, commit and release. Use for refreshing or extending places, profiles or authorities.
+disable-model-invocation: true
 ---
 # Research run
 

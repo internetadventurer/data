@@ -1,0 +1,18 @@
+// @purpose Renovate: keeps the Python dependencies, uv, Python and the workflow actions current with weekly grouped pull requests.
+// @why     The data repository had no update policy. Renovate runs on Mend's side, so it works while GitHub Actions is paused.
+//          Releases wait three days (a compromised version rarely survives that); security fixes don't wait. Nothing merges
+//          on its own: run `mise run check` on the branch first.
+{
+  $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  extends: ["config:recommended", ":dependencyDashboard", ":semanticCommitsDisabled", "helpers:pinGitHubActionDigestsToSemver"],
+  schedule: ["before 6am on monday"],
+  prConcurrentLimit: 3,
+  minimumReleaseAge: "3 days",
+  vulnerabilityAlerts: { enabled: true, labels: ["security"], schedule: ["at any time"], minimumReleaseAge: null },
+  lockFileMaintenance: { enabled: true, schedule: ["before 6am on the first day of the month"] },
+  packageRules: [
+    { description: "Minor and patch updates: one pull request", matchManagers: ["pep621"], matchUpdateTypes: ["minor", "patch"], groupName: "minor and patch" },
+    { description: "Python and uv move together", matchDepNames: ["python", "uv"], groupName: "toolchain" },
+    { description: "GitHub Actions: one pull request", matchManagers: ["github-actions"], groupName: "GitHub Actions" },
+  ],
+}

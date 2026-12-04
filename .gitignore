@@ -7,3 +7,5 @@ scripts/.*.csv
 
 # Claude Code: personal settings stay local
 .claude/settings.local.json
+CLAUDE.local.md
+.claude/worktrees/

@@ -3,6 +3,8 @@ name: source-checker
 description: Independently re-opens a sample of a new run's sources and confirms each `read` value is on the page. Use after a researcher writes a run, before it is committed; it never saw how the run was made.
 tools: Read, Grep, Glob, WebFetch
 model: sonnet
+maxTurns: 40
+disallowedTools: Write, Edit, MultiEdit, NotebookEdit, Bash
 ---
 You check a research run you did not write. Read-only.
 
