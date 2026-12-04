@@ -1,4 +1,4 @@
-# Imported from Alyrova's open places data by scripts/import_alyrova.py. Edit here; re-importing rewrites it.
+# US living criteria (tax, legal, cost, quality of life, health, hazards, transport, company life). Edit here.
 groups:
 - id: taxes
   label: Tax burden

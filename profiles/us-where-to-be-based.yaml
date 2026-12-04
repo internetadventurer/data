@@ -1,4 +1,4 @@
-# Alyrova's situations and profiles for US states and metro areas, ported with their weights (travel is transport here).
+# Situations and profiles for US states and metro areas, with their weights.
 profiles:
 - id: us-person
   label: A person

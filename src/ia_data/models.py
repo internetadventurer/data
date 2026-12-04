@@ -195,7 +195,7 @@ class Run(Strict):
     format: Literal["ia-research/1"]
     id: Id
     title: str
-    #: Who ran it: a handle (``@dustin``), a script (``script:import-alyrova``) or an agent (``agent:claude``).
+    #: Who ran it: a handle (``@dustin``), a script (``script:import``) or an agent (``agent:claude``).
     by: str
     method: Literal["manual", "script", "agent", "import"]
     #: For an agent run: the prompt file it followed, so anyone can repeat it.

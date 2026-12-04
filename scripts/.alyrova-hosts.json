@@ -1,0 +1,536 @@
+[
+ {
+  "host": "akb.uscourts.gov",
+  "publishers": [
+   "U.S. Bankruptcy Court, District of Alaska"
+  ]
+ },
+ {
+  "host": "aopa.org",
+  "publishers": [
+   "Aircraft Owners and Pilots Association"
+  ]
+ },
+ {
+  "host": "app.leg.wa.gov",
+  "publishers": [
+   "Washington State Legislature"
+  ]
+ },
+ {
+  "host": "apps.bea.gov",
+  "publishers": [
+   "U.S. Bureau of Economic Analysis"
+  ]
+ },
+ {
+  "host": "aqs.epa.gov",
+  "publishers": [
+   "U.S. EPA AirData"
+  ]
+ },
+ {
+  "host": "bjs.ojp.gov",
+  "publishers": [
+   "U.S. Bureau of Justice Statistics with the FBI NIBRS Estimation Program (Crime Known to Law Enforcement, 2025, NCJ 312174)"
+  ]
+ },
+ {
+  "host": "california.public.law",
+  "publishers": [
+   "California Public Law (text of CCP 704.730)",
+   "California Public Law (text of RTC 17742)"
+  ]
+ },
+ {
+  "host": "cdc.gov",
+  "publishers": [
+   "CDC National Center for Health Statistics",
+   "CDC National Center for Health Statistics (U.S. State Life Tables, 2022; NVSR vol. 74 no. 12)"
+  ]
+ },
+ {
+  "host": "cdtfa.ca.gov",
+  "publishers": [
+   "California Department of Tax and Fee Administration"
+  ]
+ },
+ {
+  "host": "census.gov",
+  "publishers": [
+   "U.S. Census Bureau"
+  ]
+ },
+ {
+  "host": "censusreporter.org",
+  "publishers": [
+   "Census Reporter (aggregator of Census ACS)"
+  ]
+ },
+ {
+  "host": "cms.gov",
+  "publishers": [
+   "Centers for Medicare & Medicaid Services (CCIIO)"
+  ]
+ },
+ {
+  "host": "colorado.public.law",
+  "publishers": [
+   "Colorado Public Law (text of C.R.S. 15-16-801)",
+   "Colorado Public Law (text of C.R.S. 38-41-201)"
+  ]
+ },
+ {
+  "host": "coloradosos.gov",
+  "publishers": [
+   "Colorado Secretary of State"
+  ]
+ },
+ {
+  "host": "comptroller.texas.gov",
+  "publishers": [
+   "Texas Comptroller of Public Accounts"
+  ]
+ },
+ {
+  "host": "corp.delaware.gov",
+  "publishers": [
+   "Delaware Division of Corporations"
+  ]
+ },
+ {
+  "host": "corpfiles.delaware.gov",
+  "publishers": [
+   "Delaware Division of Corporations (fee schedule revised 1 Aug 2026)"
+  ]
+ },
+ {
+  "host": "cpw.state.co.us",
+  "publishers": [
+   "Colorado Parks and Wildlife"
+  ]
+ },
+ {
+  "host": "data.hrsa.gov",
+  "publishers": [
+   "HRSA (Area Health Resources Files)"
+  ]
+ },
+ {
+  "host": "delcode.delaware.gov",
+  "publishers": [
+   "Delaware Code Online"
+  ]
+ },
+ {
+  "host": "denvergov.org",
+  "publishers": [
+   "City and County of Denver, Treasury Division"
+  ]
+ },
+ {
+  "host": "detroitmi.gov",
+  "publishers": [
+   "City of Detroit"
+  ]
+ },
+ {
+  "host": "dfa.arkansas.gov",
+  "publishers": [
+   "Arkansas Department of Finance and Administration (list of states with and without similar pass-through entity taxes, Act 362 of 2021, dated 3 June 2026)"
+  ]
+ },
+ {
+  "host": "dfs.ny.gov",
+  "publishers": [
+   "New York State Department of Financial Services"
+  ]
+ },
+ {
+  "host": "dls.maryland.gov",
+  "publishers": [
+   "Maryland Department of Legislative Services (from Comptroller data)"
+  ]
+ },
+ {
+  "host": "dmv.alaska.gov",
+  "publishers": [
+   "Alaska Division of Motor Vehicles"
+  ]
+ },
+ {
+  "host": "dmv.ca.gov",
+  "publishers": [
+   "California Department of Motor Vehicles"
+  ]
+ },
+ {
+  "host": "dmv.colorado.gov",
+  "publishers": [
+   "Colorado Division of Motor Vehicles"
+  ]
+ },
+ {
+  "host": "dmv.de.gov",
+  "publishers": [
+   "Delaware Division of Motor Vehicles"
+  ]
+ },
+ {
+  "host": "dmv.nh.gov",
+  "publishers": [
+   "New Hampshire Division of Motor Vehicles"
+  ]
+ },
+ {
+  "host": "dmv.nv.gov",
+  "publishers": [
+   "Nevada Department of Motor Vehicles"
+  ]
+ },
+ {
+  "host": "dmv.ny.gov",
+  "publishers": [
+   "New York State Department of Motor Vehicles"
+  ]
+ },
+ {
+  "host": "dnrec.delaware.gov",
+  "publishers": [
+   "Delaware DNREC Division of Fish and Wildlife"
+  ]
+ },
+ {
+  "host": "docs.fcc.gov",
+  "publishers": [
+   "Federal Communications Commission (2026 Section 706 Report, FCC 26-55, Appendix A-1)"
+  ]
+ },
+ {
+  "host": "doj.nh.gov",
+  "publishers": [
+   "New Hampshire Department of Justice"
+  ]
+ },
+ {
+  "host": "dol.gov",
+  "publishers": [
+   "U.S. Department of Labor, Wage and Hour Division"
+  ]
+ },
+ {
+  "host": "dor.sd.gov",
+  "publishers": [
+   "South Dakota Department of Revenue",
+   "South Dakota Department of Revenue, Motor Vehicle Division"
+  ]
+ },
+ {
+  "host": "dor.wa.gov",
+  "publishers": [
+   "Washington Department of Revenue",
+   "Washington State Department of Revenue"
+  ]
+ },
+ {
+  "host": "dos.fl.gov",
+  "publishers": [
+   "Florida Department of State, Division of Corporations"
+  ]
+ },
+ {
+  "host": "dot.sd.gov",
+  "publishers": [
+   "South Dakota Department of Transportation, Office of Aeronautics"
+  ]
+ },
+ {
+  "host": "dot.state.wy.us",
+  "publishers": [
+   "Wyoming Department of Transportation"
+  ]
+ },
+ {
+  "host": "dps.sd.gov",
+  "publishers": [
+   "South Dakota Department of Public Safety"
+  ]
+ },
+ {
+  "host": "en.wikipedia.org",
+  "publishers": [
+   "Wikipedia (aggregator of Census Vintage 2025 estimates)"
+  ]
+ },
+ {
+  "host": "faa.gov",
+  "publishers": [
+   "Federal Aviation Administration"
+  ]
+ },
+ {
+  "host": "files.floridados.gov",
+  "publishers": [
+   "Florida Department of State, Division of Elections"
+  ]
+ },
+ {
+  "host": "flhsmv.gov",
+  "publishers": [
+   "Florida Department of Highway Safety and Motor Vehicles"
+  ]
+ },
+ {
+  "host": "floridacourtrules.com",
+  "publishers": [
+   "FloridaCourtRules.com (text of the Florida Constitution)"
+  ]
+ },
+ {
+  "host": "floridarevenue.com",
+  "publishers": [
+   "Florida Department of Revenue"
+  ]
+ },
+ {
+  "host": "flsenate.gov",
+  "publishers": [
+   "Florida Senate (2025 Florida Statutes)"
+  ]
+ },
+ {
+  "host": "foley.com",
+  "publishers": [
+   "Foley & Lardner LLP (law firm overview; aggregator)"
+  ]
+ },
+ {
+  "host": "fred.stlouisfed.org",
+  "publishers": [
+   "Federal Reserve Bank of St. Louis, FRED (republishes BEA)"
+  ]
+ },
+ {
+  "host": "ftb.ca.gov",
+  "publishers": [
+   "California Franchise Tax Board (Publication 1060)"
+  ]
+ },
+ {
+  "host": "gc.nh.gov",
+  "publishers": [
+   "New Hampshire General Court"
+  ]
+ },
+ {
+  "host": "hazards.fema.gov",
+  "publishers": [
+   "FEMA National Risk Index"
+  ]
+ },
+ {
+  "host": "help.sosmt.gov",
+  "publishers": [
+   "Montana Secretary of State"
+  ]
+ },
+ {
+  "host": "homesnacks.com",
+  "publishers": [
+   "HomeSnacks (aggregator of FEMA NRI v1.20)"
+  ]
+ },
+ {
+  "host": "in.gov",
+  "publishers": [
+   "Indiana Department of Revenue"
+  ]
+ },
+ {
+  "host": "law.counselstack.com",
+  "publishers": [
+   "CounselStack (text of Tenn. Code Ann. 26-2-301)"
+  ]
+ },
+ {
+  "host": "law.justia.com",
+  "publishers": [
+   "Justia (2011 South Dakota Code)",
+   "Justia (2023 Alaska Statutes)",
+   "Justia (2025 Delaware Code)",
+   "Justia (2025 Tennessee Code)",
+   "Justia (2025 Wyoming Statutes)",
+   "Justia (Tennessee Code Ann. 48-249-1007, 2017 version)"
+  ]
+ },
+ {
+  "host": "leg.state.nv.us",
+  "publishers": [
+   "Nevada Legislature"
+  ]
+ },
+ {
+  "host": "llcuniversity.com",
+  "publishers": [
+   "LLC University"
+  ]
+ },
+ {
+  "host": "m.flsenate.gov",
+  "publishers": [
+   "Florida Senate (2026 Florida Statutes)"
+  ]
+ },
+ {
+  "host": "nasbla.org",
+  "publishers": [
+   "National Association of State Boating Law Administrators"
+  ]
+ },
+ {
+  "host": "nevada.public.law",
+  "publishers": [
+   "Nevada Public Law (text of NRS 41.193)"
+  ]
+ },
+ {
+  "host": "nvsos.prod.govaccess.org",
+  "publishers": [
+   "Nevada Secretary of State"
+  ]
+ },
+ {
+  "host": "oregon.gov",
+  "publishers": [
+   "Oregon Department of Revenue"
+  ]
+ },
+ {
+  "host": "oui.doleta.gov",
+  "publishers": [
+   "U.S. Department of Labor, Employment and Training Administration (Significant Provisions of State UI Laws, January 2026)"
+  ]
+ },
+ {
+  "host": "pa.gov",
+  "publishers": [
+   "Pennsylvania Department of State"
+  ]
+ },
+ {
+  "host": "phila.gov",
+  "publishers": [
+   "City of Philadelphia Department of Revenue"
+  ]
+ },
+ {
+  "host": "revenue.delaware.gov",
+  "publishers": [
+   "Delaware Division of Revenue"
+  ]
+ },
+ {
+  "host": "rocketmortgage.com",
+  "publishers": [
+   "Rocket Mortgage"
+  ]
+ },
+ {
+  "host": "sdlegislature.gov",
+  "publishers": [
+   "South Dakota Legislature"
+  ]
+ },
+ {
+  "host": "sdsos.gov",
+  "publishers": [
+   "South Dakota Secretary of State"
+  ]
+ },
+ {
+  "host": "sos.state.tx.us",
+  "publishers": [
+   "Texas Secretary of State",
+   "Texas Secretary of State, Elections Division"
+  ]
+ },
+ {
+  "host": "sos.wyo.gov",
+  "publishers": [
+   "Wyoming Secretary of State"
+  ]
+ },
+ {
+  "host": "statisticsoftheworld.com",
+  "publishers": [
+   "Statistics of the World (aggregator of BEA Regional Price Parities)",
+   "Statistics of the World (aggregator of Census ACS 1-year)"
+  ]
+ },
+ {
+  "host": "stlouis-mo.gov",
+  "publishers": [
+   "City of St. Louis Collector of Revenue"
+  ]
+ },
+ {
+  "host": "stripe.com",
+  "publishers": [
+   "Stripe (business formation fee guide; aggregator)"
+  ]
+ },
+ {
+  "host": "tax.nv.gov",
+  "publishers": [
+   "Nevada Department of Taxation"
+  ]
+ },
+ {
+  "host": "tax.ny.gov",
+  "publishers": [
+   "New York State Department of Taxation and Finance"
+  ]
+ },
+ {
+  "host": "taxfoundation.org",
+  "publishers": [
+   "Tax Foundation",
+   "Tax Foundation (aggregator)",
+   "Tax Foundation, Facts & Figures 2026 (aggregator)"
+  ]
+ },
+ {
+  "host": "texas.public.law",
+  "publishers": [
+   "Texas Public Law (text of Tex. Prop. Code 112.036)",
+   "Texas Public Law (text of Tex. Prop. Code 41.002)"
+  ]
+ },
+ {
+  "host": "tn.gov",
+  "publishers": [
+   "Tennessee Department of Revenue",
+   "Tennessee Wildlife Resources Agency"
+  ]
+ },
+ {
+  "host": "txdmv.gov",
+  "publishers": [
+   "Texas Department of Motor Vehicles"
+  ]
+ },
+ {
+  "host": "wgfd.wyo.gov",
+  "publishers": [
+   "Wyoming Game and Fish Department"
+  ]
+ },
+ {
+  "host": "www2.census.gov",
+  "publishers": [
+   "U.S. Census Bureau",
+   "U.S. Census Bureau (ACS Brief ACSBR-027, Health Insurance Coverage by State: 2025)",
+   "U.S. Census Bureau (ACS Brief ACSBR-028, Household Income in States and Metropolitan Areas: 2025)"
+  ]
+ }
+]

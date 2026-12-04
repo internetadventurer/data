@@ -50,7 +50,7 @@ editor opens the page before accepting. Administrators download the accepted one
 
 ## From other projects
 
-Our own research runs and Alyrova's research send values the same way as any run: read on an official page, each with
+Research from any project, ours included, sends values the same way as any run: read on an official page, each with
 its source, `status` set as this repository's rules say. Only public facts about places and authorities. Never
 anything about a customer, a family, an advisor, a member or any other person. Name the project in the run's `by`.
 

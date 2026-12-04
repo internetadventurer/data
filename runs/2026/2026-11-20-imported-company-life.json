@@ -1,11 +1,11 @@
 {
  "format": "ia-research/1",
- "id": "alyrova-company-life",
- "title": "Alyrova research: company life",
- "by": "script:import-alyrova",
+ "id": "imported-company-life",
+ "title": "Imported places research: company life",
+ "by": "script:import",
  "method": "import",
  "date": "2026-11-20",
- "notes": "Imported from Alyrova's open places data, version 2026.11.20-4, run research:company-life. Each value keeps the source, status and check date that research recorded.",
+ "notes": "Imported on 20 Nov 2026 from an earlier places research dataset (US states and metro areas). Each value keeps the source, status and check date that research recorded. Renamed on 4 Dec 2026; no value changed.",
  "values": {
   "US-AK": {
    "corporate_income_tax_top_rate": {

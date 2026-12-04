@@ -1,11 +1,11 @@
 {
  "format": "ia-research/1",
- "id": "alyrova-places-cost-risk",
- "title": "Alyrova research: places cost risk",
- "by": "script:import-alyrova",
+ "id": "imported-places-cost-risk",
+ "title": "Imported places research: places cost risk",
+ "by": "script:import",
  "method": "import",
  "date": "2026-11-20",
- "notes": "Imported from Alyrova's open places data, version 2026.11.20-4, run research:places-cost-risk. Each value keeps the source, status and check date that research recorded.",
+ "notes": "Imported on 20 Nov 2026 from an earlier places research dataset (US states and metro areas). Each value keeps the source, status and check date that research recorded. Renamed on 4 Dec 2026; no value changed.",
  "values": {
   "US-AK": {
    "rpp_all_items": {
