@@ -5,7 +5,8 @@ python = "3.15"
 uv = "latest"
 
 [tasks.check]
-run = "uv run ia-data check"
+description = "Everything before a commit: check, build (dist/ must be current), pytest, ruff; records the checked tree for the push hook"
+run = ["uv run ia-data check", "uv run ia-data build", "uv run pytest -q", "uv run ruff check", "node .claude/hooks/checked-tree.mjs write"]
 [tasks.test]
 run = "uv run ia-data build && uv run pytest -q && uv run ruff check"   # build first: a test checks dist/ is current
 [tasks.build]

@@ -5,3 +5,6 @@ __pycache__/
 .ruff_cache/
 scripts/.*.csv
 scripts/.alyrova-hosts.json
+
+# Claude Code: personal settings stay local
+.claude/settings.local.json
