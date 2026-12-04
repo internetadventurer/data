@@ -28,8 +28,9 @@ uv run ia-data check    # every file, every rule
 uv run ia-data report   # coverage, and what is due for a check today
 ```
 
-GitHub Actions is paused for billing, so the pull request check (`.github/workflows/check.yml`) doesn't run for now. Run the
-same commands yourself before you commit (see [CONTRIBUTING.md](CONTRIBUTING.md#before-you-open-a-pull-request)).
+There is no CI: run `mise run check` yourself before you commit (see
+[CONTRIBUTING.md](CONTRIBUTING.md#before-you-open-a-pull-request)). `mise run setup` adds a pre-push hook that refuses a push
+to `main` the check hasn't passed.
 
 Then pick a way to help, in [CONTRIBUTING.md](CONTRIBUTING.md): fix a value, research a batch, add a criterion, a place or
 an authority.
