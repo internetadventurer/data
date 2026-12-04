@@ -1,0 +1,544 @@
+{
+ "format": "ia-research/1",
+ "id": "us-states-legal-east",
+ "title": "US states legal criteria: eastern states",
+ "by": "agent:claude-researcher",
+ "method": "agent",
+ "prompt": "research/PROMPT.md",
+ "date": "2026-12-04",
+ "notes": "Batch group-east: CT, DC, DE, MA, MD, ME, NJ, NY, PA, RI, VT (68 items). Many are null: the search allowance ran out before vehicle, vessel and domicile pages for most states could be looked up, and no official page states that a state has no domicile filing. Nothing was filled from memory. Check first: (1) CT values come from Justia or the CGA chapter page, because cga.ct.gov refused the chapter 242 fetch; (2) ME and PA aircraft values come from AOPA (an aggregator, undated pages) and are marked found; (3) VT aircraft is null because two sources conflict; (4) the MD aircraft page on marylandregionalaviation.aero was not used because its owner could not be confirmed as the state. This run was not validated with ia-data check: the agent had no shell.",
+ "values": {
+  "US-CT": {
+   "aircraft_tax_registration": {
+    "value": "Register each year with the municipality where the aircraft is based or mainly used (Conn. Gen. Stat. 13b-39a). State sales and use tax not confirmed from an official page.",
+    "as_of": "2019 edition of the statute",
+    "note": "Aggregator (Justia) used as a fallback: cga.ct.gov refused automated access. The statute text read did not give the fee amount. An AOPA page (dated 2016) lists a 6.35% sales tax with aircraft of 6,000 lb or more exempt; not used because it is old and not official.",
+    "source": {
+     "url": "https://law.justia.com/codes/connecticut/2019/title-13b/chapter-242/section-13b-39a/",
+     "publisher": "Justia (Connecticut General Statutes, s. 13b-39a)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "No official page opened. Not researched this run (search allowance used up)."
+   },
+   "homestead_protection": {
+    "value": "Homestead exempt up to $250,000 of fair market value, less liens (Conn. Gen. Stat. 52-352b, subdivision 21). Only $75,000 against judgments for sexual abuse or exploitation of a minor, sexual assault, or other willful, wanton or reckless misconduct by a natural person.",
+    "as_of": "2023 edition of the statute",
+    "note": "Aggregator (Justia) used as a fallback. Case notes on the page say the $250,000 figure applies to bankruptcy and post-judgment proceedings begun on or after 2021-10-01. A mortgage is a consensual lien and is not covered.",
+    "source": {
+     "url": "https://law.justia.com/codes/connecticut/title-52/chapter-906/section-52-352b/",
+     "publisher": "Justia (Connecticut General Statutes, s. 52-352b)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": "Connecticut Uniform Trust Code (Conn. Gen. Stat. 45a-499a to 45a-500s) and the Qualified Dispositions in Trust Act (45a-487j to 45a-487s). A creditor generally cannot challenge a qualified disposition after four years, and must prove it by clear and convincing evidence (45a-487p).",
+    "as_of": "In force from 2020-01-01",
+    "note": "Read on the state's own chapter page (chapter 802c). Only the first 100,000 characters of the page were read, which held these sections.",
+    "source": {
+     "url": "https://www.cga.ct.gov/Current/pub/chap_802c.htm",
+     "publisher": "Connecticut General Assembly",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vehicle_registration_nomad": {
+    "value": null,
+    "note": "Not researched this run (search allowance used up). No DMV page opened."
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "Not researched this run (search allowance used up). No page opened."
+   },
+   "voter_registration_nomad": {
+    "value": "Not on its own, as far as the page shows. A voter with no fixed address gives a physical location (even a park bench) and a mailing address (a shelter or post office is fine). The physical address decides where they vote.",
+    "as_of": "Current page, read 2026-12-04",
+    "note": "The page does not say outright whether a mailing address alone is enough to register. A confirmation letter is sent to the mailing address, which the voter must check.",
+    "source": {
+     "url": "https://portal.ct.gov/sots/election-services/voter-information/homeless-voter-fact-sheet",
+     "publisher": "Connecticut Secretary of the State",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-DC": {
+   "aircraft_tax_registration": {
+    "value": null,
+    "note": "Looked at DC Tax Facts 2024 (ora-cfo.dc.gov): it does not mention aircraft. No DC page on aircraft registration or tax was found."
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "No official page opened. Not researched this run (search allowance used up)."
+   },
+   "homestead_protection": {
+    "value": "The debtor's interest in real property used as a residence is exempt (D.C. Code 15-501(a)(14)); no dollar cap is stated in that paragraph. Deed of trust, mortgage, mechanic's lien and tax lien are not blocked. The general exemption in (a)(3) is $850 plus up to $8,075 of any unused part of the residence exemption.",
+    "as_of": "Current code, read 2026-12-04",
+    "note": "The code does not use the word homestead. The exemptions are for the head of a family or householder living in DC, or someone who earns most of their living in DC and is head of a family or householder.",
+    "source": {
+     "url": "https://code.dccouncil.gov/us/dc/council/code/sections/15-501",
+     "publisher": "Council of the District of Columbia (D.C. Code 15-501)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": "District of Columbia Uniform Trust Code, D.C. Code Title 19, Chapter 13 (19-1301.01 to 19-1311.03). Subchapter V (19-1305.01 to 19-1305.07) covers creditor's claims and spendthrift and discretionary trusts.",
+    "as_of": "Current code, read 2026-12-04",
+    "note": "The chapter index was read, not the text of section 19-1305.05, so what it says about a settlor's own creditors is not recorded here.",
+    "source": {
+     "url": "https://code.dccouncil.gov/us/dc/council/code/titles/19/chapters/13",
+     "publisher": "Council of the District of Columbia (D.C. Code Title 19, Chapter 13)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vehicle_registration_nomad": {
+    "value": null,
+    "note": "Not researched this run (search allowance used up). No DMV page opened."
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "Not researched this run (search allowance used up). No page opened."
+   },
+   "voter_registration_nomad": {
+    "value": "Proposed rule only: an unhoused applicant may use the address on a DMV non-driver ID that carries the address of a certified social service provider. Otherwise DC requires a current, fixed residence address (proposed 503.3(b)). A homeless shelter occupancy statement from the last 90 days counts as proof of residence.",
+    "as_of": "Proposed rulemaking notice (no publication date shown on the page)",
+    "note": "This is a notice of proposed rulemaking, not a final rule, so the status is found. The page does not say whether a mailing address alone is enough. The DCBOE voter registration page separately lists a homeless shelter occupancy statement as proof of residence.",
+    "source": {
+     "url": "https://dcboe.org/getmedia/dc9fe7bb-ea96-44ce-b4e1-f211d4580384/Proposed-Rulemaking-Regarding-Unhoused-Voters.pdf",
+     "publisher": "DC Board of Elections",
+     "status": "found",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-DE": {
+   "domicile_declaration": {
+    "value": null,
+    "note": "Looked at the Delaware Department of Elections candidate residency sheet: it does not mention domicile and describes primary residency documents for candidates only (15 Del. C. 3114). No state domicile filing found."
+   },
+   "voter_registration_nomad": {
+    "value": "Yes, with conditions. A person with no fixed residence or who is homeless can register with two pieces of ID, one of which shows the mailing address on the application. The mailing address may be a shelter or agency.",
+    "as_of": "Current page, read 2026-12-04",
+    "note": "A mailing address alone is not enough: it must appear on one of the two IDs.",
+    "source": {
+     "url": "https://elections.delaware.gov/voter/fixedresidence.html",
+     "publisher": "Delaware Department of Elections",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-MA": {
+   "aircraft_tax_registration": {
+    "value": "Register the aircraft with MassDOT Aeronautics online; fee $50 to $300 by maximum takeoff weight and when it was acquired ($100 to $300 if acquired on or before June 30; half that on or after July 1). Sales and use tax: aircraft are exempt (G.L. c.64H s.6(vv) and c.64I s.7(e)).",
+    "as_of": "Current page, read 2026-12-04",
+    "note": "Registration page read at the source URL. The tax exemption was read on the Department of Revenue's TIR 02-2 (https://www.mass.gov/technical-information-release/tir-02-2-sales-and-use-tax-exemptions-for-aircraft-and-replacement), which says the exemption took effect 2002-03-01. The registration page does not say who must register.",
+    "source": {
+     "url": "https://www.mass.gov/how-to/how-to-register-an-aircraft",
+     "publisher": "Massachusetts MassDOT Aeronautics Division",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Read mass.gov 'Legal and Residency Status in Massachusetts': it mentions only a statement to support a domicile change, filed with an amended return or abatement, and says the person claiming the change bears the burden of proof. It does not describe a standalone declaration of domicile, and does not say there is none."
+   },
+   "homestead_protection": {
+    "value": "Automatic homestead exemption of $125,000 on a principal residence, with no filing; $1,000,000 if a written declaration is recorded (G.L. c.188). Covers single-family and 2 to 4 family homes, manufactured homes, condominium and co-op units. Only one principal residence per owner.",
+    "as_of": "Current page, read 2026-12-04",
+    "note": "The $125,000 automatic exemption is set in section 4 and the declared one in section 5, which were not opened in full.",
+    "source": {
+     "url": "https://www.mass.gov/info-details/mass-general-laws-c188-ss-1",
+     "publisher": "Massachusetts Government (G.L. c.188 s.1)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": "Massachusetts Uniform Trust Code, G.L. c.203E. Article V is titled 'Creditor's Claims; Spendthrift and Discretionary Trusts'.",
+    "as_of": "Current page, read 2026-12-04",
+    "note": "Only the chapter's index of articles was shown; no section text. What Article V says about a settlor's own trust, decanting and directed trusts was not read.",
+    "source": {
+     "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter203E",
+     "publisher": "Massachusetts Legislature (G.L. c.203E)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vehicle_registration_nomad": {
+    "value": null,
+    "note": "Not researched this run (search allowance used up). No RMV page opened."
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "Not researched this run (search allowance used up). No page opened."
+   },
+   "voter_registration_nomad": {
+    "value": null,
+    "note": "Read the Secretary of the Commonwealth 'registering to vote' page and 950 CMR 57: neither covers people with no street address. 950 CMR 57.07(3)(d) requires a street address for automatic voter registration, with a mailing address optional. No page says whether a mail-forwarding address alone is enough."
+   }
+  },
+  "US-MD": {
+   "aircraft_tax_registration": {
+    "value": null,
+    "note": "A page on marylandregionalaviation.aero says Maryland has no state aircraft registration and imposes a 6% sales tax on the purchase price. I could not confirm that site belongs to the state, so I did not use it. No Maryland Aviation Administration or Comptroller page was opened."
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "No official page opened. Not researched this run (search allowance used up)."
+   },
+   "homestead_protection": {
+    "value": "No general state homestead dollar figure in Courts and Judicial Proceedings 11-504. Owner-occupied residential real property is exempt only in bankruptcy for a debtor domiciled in Maryland, up to the federal 11 U.S.C. 522(d)(1) amount (11-504(f)). Other: $6,000 wildcard in cash or selected property (b)(6).",
+    "as_of": "2026 regular session statute, read 2026-12-04",
+    "note": "The statute text does not state the federal dollar figure.",
+    "source": {
+     "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gcj/11-504.pdf",
+     "publisher": "Maryland General Assembly (Courts and Judicial Proceedings 11-504)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": "Trust law is in Maryland Code, Estates and Trusts, Title 14.5. Section 14.5-808 lets a trust give a person other than the trustee power over trustee decisions: that adviser is a fiduciary, and a trustee who must follow the adviser is not liable except for willful misconduct.",
+    "as_of": "2026 regular session statute, read 2026-12-04",
+    "note": "Only section 14.5-808 was read. The page does not name the act or say anything on asset protection; do not read this as a rating.",
+    "source": {
+     "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/get/14.5-808.pdf",
+     "publisher": "Maryland General Assembly (Estates and Trusts 14.5-808)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vehicle_registration_nomad": {
+    "value": null,
+    "note": "Not researched this run (search allowance used up). No MVA page opened."
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "Not researched this run (search allowance used up). No page opened."
+   },
+   "voter_registration_nomad": {
+    "value": null,
+    "note": "Read the State Board of Elections application page and the paper form. Neither mentions homeless people or no fixed address. The form asks for 'Address where you live (No PO boxes)' and a separate 'Address where you receive mail'."
+   }
+  },
+  "US-ME": {
+   "aircraft_tax_registration": {
+    "value": "Sales and use tax 5.5%; aircraft over 6,000 lb with one or more turbine engines are exempt. Annual state aircraft registration fee of $10. An aircraft excise tax applies in lieu of personal property tax.",
+    "as_of": "Page undated, read 2026-12-04",
+    "note": "Aggregator (AOPA) used as a fallback, and it tells readers to confirm with Maine Revenue Services. Maine Revenue Services Rule 318 (https://www.maine.gov/REVENUE/rules/html/Rule318.htm) separately exempts property used as an instrumentality of interstate or foreign commerce under conditions; I could not tell from it how that applies to aircraft.",
+    "source": {
+     "url": "https://www.aopa.org/advocacy/state-advocacy/maine",
+     "publisher": "Aircraft Owners and Pilots Association",
+     "status": "found",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "No official page opened. Not researched this run (search allowance used up)."
+   },
+   "homestead_protection": {
+    "value": "Homestead exempt up to $80,000 of the debtor's interest (14 M.R.S. 4422). $160,000 if minor dependents live with the debtor, or the debtor or a dependent is 60 or older or disabled. Joint owners: the lesser of the cap or their share times double the cap. A principal residence is exempt from attachment for medical debt.",
+    "as_of": "Current statute, read 2026-12-04",
+    "note": "Not available against judgments for torts involving more than ordinary negligence. The amount is the one in force when the lien was recorded.",
+    "source": {
+     "url": "https://legislature.maine.gov/statutes/14/title14sec4422.html",
+     "publisher": "Maine Legislature (14 M.R.S. 4422)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Search results listed the Maine Uniform Directed Trust Act (Title 18-B, chapter 21) but its page returned no readable text, and no other Maine trust statute page was opened."
+   },
+   "vehicle_registration_nomad": {
+    "value": null,
+    "note": "Read Maine Revenue Services Instructional Bulletin 42: it covers use tax at registration and nonresident purchases, not whether a mail address is enough or inspection. No BMV page opened."
+   },
+   "vessel_tax_registration": {
+    "value": "Sales or use tax must be paid before a watercraft is registered, unless the applicant shows the tax was collected by a dealer or pays the use tax due. Renewals by the same owner are exempt (12 M.R.S. 13003).",
+    "as_of": "Current statute, read 2026-12-04",
+    "note": "Title and the registration fee were not checked.",
+    "source": {
+     "url": "https://autodiscover.legislature.maine.gov/statutes/12/title12sec13003.docx",
+     "publisher": "Maine Legislature (12 M.R.S. 13003)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "voter_registration_nomad": {
+    "value": "Yes. Homeless voters and those in shelters register where they currently live, even a place like a park bench, and may describe it under oath to the municipal clerk. They are not required to give a mailing address.",
+    "as_of": "Current page, read 2026-12-04",
+    "note": "Residence for voting is the place of a fixed and principal home (21-A M.R.S. 112(1)).",
+    "source": {
+     "url": "https://www.maine.gov/sos/cec/elec/voter-info/resident.html",
+     "publisher": "Maine Secretary of State",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-NJ": {
+   "aircraft_tax_registration": {
+    "value": "No state aircraft registration or fee. State sales and use tax on aircraft not confirmed.",
+    "as_of": "Current page, read 2026-12-04",
+    "note": "The page says 'New Jersey has no state registration requirements or fees for aircraft.' It does not address sales or use tax.",
+    "source": {
+     "url": "https://www.nj.gov/transportation/freight/aviation/faqs.shtm",
+     "publisher": "New Jersey Department of Transportation",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "No official page opened. Not researched this run (search allowance used up)."
+   },
+   "homestead_protection": {
+    "value": "No homestead exemption in N.J.S.A. 2A:17-19: it exempts only $1,000 of goods, shares and other personal property, plus all wearing apparel. Not available against taxes or assessments or the debt used to buy the property.",
+    "as_of": "2023 edition of the statute",
+    "note": "Aggregator (Justia) used as a fallback. Only this section was read, so another statute or federal bankruptcy exemptions are not ruled out.",
+    "source": {
+     "url": "https://law.justia.com/codes/new-jersey/title-2a/section-2a-17-19/",
+     "publisher": "Justia (New Jersey Revised Statutes 2A:17-19)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": "New Jersey Uniform Trust Code, N.J.S.A. 3B:31-1 to 3B:31-84 (P.L. 2015, c.276), covering creation, administration, spendthrift and special needs trusts, creditor claims and revocable trusts.",
+    "as_of": "Enacted 2016-01-19; effective 180 days later",
+    "note": "The effective date of about 2016-07-17 is worked out from the act's text, not stated as a date.",
+    "source": {
+     "url": "https://pub.njleg.gov/bills/2014/PL15/276_.HTM",
+     "publisher": "New Jersey Legislature (P.L. 2015, c.276)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vehicle_registration_nomad": {
+    "value": null,
+    "note": "Not researched this run (search allowance used up). No MVC page opened."
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "Not researched this run (search allowance used up). No page opened."
+   },
+   "voter_registration_nomad": {
+    "value": null,
+    "note": "Read two nj.gov Division of Elections pages: neither mentions homeless people, no fixed address, or the difference between residence and mailing address."
+   }
+  },
+  "US-NY": {
+   "domicile_declaration": {
+    "value": null,
+    "note": "No official page opened. Not researched this run (search allowance used up)."
+   },
+   "trust_friendly": {
+    "value": "Not friendly to self-settled trusts: a trust set up for the creator's own use is void against the creator's existing and later creditors (EPTL 7-3.1(a)). Exceptions: IRAs and qualified retirement plans (7-3.1(b)); a trustee's discretion to pay principal or taxes to the creator does not by itself make the trust self-settled (7-3.1(d)).",
+    "as_of": "Revision dated 2020-04-10",
+    "note": "Summarised from the page: it was too long to quote in full.",
+    "source": {
+     "url": "https://www.nysenate.gov/legislation/laws/EPT/7-3.1",
+     "publisher": "New York State Senate (EPTL 7-3.1)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "voter_registration_nomad": {
+    "value": "Both are asked for. A homeless applicant gives a brief physical description of where they live (no P.O. box) and a mailing address; a local shelter address is enough for the mailing address, and a P.O. box is allowed there.",
+    "as_of": "Current page, read 2026-12-04",
+    "note": "Instructions for the agency-based registration form. The state's main voter form page was not read.",
+    "source": {
+     "url": "https://elections.ny.gov/how-fill-out-agency-based-registration-form",
+     "publisher": "New York State Board of Elections",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-PA": {
+   "aircraft_tax_registration": {
+    "value": "Sales tax 6% plus local tax (2% in Philadelphia, 1% in Allegheny County). A state aircraft registration fee applies; the amount is not given.",
+    "as_of": "Page undated, read 2026-12-04",
+    "note": "Aggregator (AOPA) used as a fallback. The PennDOT aviation page read had no registration or tax text, and the Department of Revenue form link redirected to a search page.",
+    "source": {
+     "url": "https://www.aopa.org/advocacy/state-advocacy/pennsylvania",
+     "publisher": "Aircraft Owners and Pilots Association",
+     "status": "found",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "No official page opened. Not researched this run (search allowance used up)."
+   },
+   "homestead_protection": {
+    "value": "No homestead exemption in 42 Pa.C.S. 8123. It exempts property of any kind (including real property) only to the value of $300.",
+    "as_of": "Current statute, read 2026-12-04",
+    "note": "Aggregator (Counsel Stack) used as a fallback. Only this section was read; other Pennsylvania exemptions or federal bankruptcy exemptions are not ruled out.",
+    "source": {
+     "url": "https://law.counselstack.com/statute/pa/42/8123",
+     "publisher": "Counsel Stack (42 Pa.C.S. 8123)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": "Uniform Trust Act, 20 Pa.C.S. Chapter 77 (short title in section 7701).",
+    "as_of": "Current text, read 2026-12-04",
+    "note": "Aggregator (Counsel Stack) used as a fallback. Only the short-title section was read; creditor and self-settled trust rules were not checked.",
+    "source": {
+     "url": "https://law.counselstack.com/statute/pa/20/7701",
+     "publisher": "Counsel Stack (20 Pa.C.S. 7701)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vehicle_registration_nomad": {
+    "value": null,
+    "note": "Not researched this run (search allowance used up). No PennDOT page opened."
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "Not researched this run (search allowance used up). No page opened."
+   },
+   "voter_registration_nomad": {
+    "value": "Yes. A person with no street address or permanent residence, including a homeless person, uses a map on the form to show where they live or spend most of their time. The form also has a separate mailing address.",
+    "as_of": "2025 form, read 2026-12-04",
+    "note": "Read the official mail-in application form. Whether the mailing address alone would be enough is not stated.",
+    "source": {
+     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/vote/resources/documents-and-forms/voter_registration_application_mail_english_2025.pdf",
+     "publisher": "Pennsylvania Department of State",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-RI": {
+   "aircraft_tax_registration": {
+    "value": "Register the federal aircraft certificate with the Rhode Island Airport Corporation each year. Annual fee by weight: $30 under 2,000 lb, $60 to 3,000 lb, $110 to 4,500 lb, $160 to 12,500 lb, $250 above. The fees are in lieu of all personal property taxes on aircraft (R.I. Gen. Laws 1-4-6). State sales tax on aircraft not confirmed.",
+    "as_of": "Current statute, read 2026-12-04",
+    "note": "Late registration after the first six months costs 50% of the annual fee. Exempt: government aircraft not used commercially, foreign-registered aircraft, scheduled airline aircraft. An older AOPA page (2016) says aircraft are exempt from state sales tax; not used.",
+    "source": {
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE1/1-4/1-4-6.htm",
+     "publisher": "Rhode Island General Assembly (R.I. Gen. Laws 1-4-6)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "No official page opened. Not researched this run (search allowance used up)."
+   },
+   "homestead_protection": {
+    "value": "Homestead estate of $500,000 in the land and buildings (or personal property used as a residence), arising automatically with no declaration to file (R.I. Gen. Laws 9-26-4.1). Principal residence only, one claimant per family.",
+    "as_of": "Current statute, read 2026-12-04",
+    "note": "The estate does not protect against taxes and certain liens, debts from before it was acquired, purchase debts, family court support orders, some medical assistance liens, and debts to federally insured depository institutions.",
+    "source": {
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE9/9-26/9-26-4.1.htm",
+     "publisher": "Rhode Island General Assembly (R.I. Gen. Laws 9-26-4.1)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": "Qualified Dispositions in Trust, R.I. Gen. Laws chapter 18-9.2: a transfer to an irrevocable trust that bars transfer of the interest, names Rhode Island law, and uses a Rhode Island resident or regulated trustee qualifies. The transferor may keep certain rights (veto over distributions, some income, up to 5% a year).",
+    "as_of": "Section 18-9.2-2 last amended 2007",
+    "note": "Only the definitions section was read. It does not state the creditor protection outcome or any time limit; those are in other sections of the chapter.",
+    "source": {
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE18/18-9.2/18-9.2-2.htm",
+     "publisher": "Rhode Island General Assembly (R.I. Gen. Laws 18-9.2-2)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vehicle_registration_nomad": {
+    "value": null,
+    "note": "Not researched this run (search allowance used up). No DMV page opened."
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "Not researched this run (search allowance used up). No page opened."
+   },
+   "voter_registration_nomad": {
+    "value": "Yes. Residents without a permanent address may register from the address of their city or town board of canvassers, or give a location where they are commonly found. A post office box is not a residence.",
+    "as_of": "Current regulation, read 2026-12-04",
+    "note": "Board of Elections rule 410-20-00-19, s.19.5(A)(1)(f)(1). The form also has a separate mailing address field.",
+    "source": {
+     "url": "https://rules.sos.ri.gov/Regulations/part/410-20-00-19",
+     "publisher": "Rhode Island Secretary of State (Rules and Regulations)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-VT": {
+   "aircraft_tax_registration": {
+    "value": null,
+    "note": "Vermont 5 V.S.A. 205 and 207 were read: neither sets an aircraft registration or fee (207 is about approving airports). An AOPA page lists a 6% sales tax with no aircraft exemption, but AOPA also has a 2017 headline saying Vermont keeps an aircraft sales tax exemption. Two aggregator sources disagree, so I left it null."
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "No official page opened. Not researched this run (search allowance used up)."
+   },
+   "homestead_protection": {
+    "value": "Homestead exempt up to $125,000 in value: the dwelling house, outbuildings and the land used with them, owned by a natural person who uses or keeps it as a home (27 V.S.A. 101). Rents, income and products are covered too.",
+    "as_of": "Current statute, read 2026-12-04",
+    "note": "Exempt from creditor claims except as the chapter provides.",
+    "source": {
+     "url": "https://legislature.vermont.gov/statutes/section/27/003/00101",
+     "publisher": "Vermont Legislature (27 V.S.A. 101)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": "Vermont Uniform Trust Code, 14A V.S.A. Under 14A V.S.A. 505(a)(2) a creditor of the settlor of an irrevocable trust may reach the maximum amount that can be paid to or for the settlor, so it is not a self-settled asset protection regime. Spendthrift terms are in 502.",
+    "as_of": "Current statute, read 2026-12-04",
+    "note": "The chapter page does not call it a Uniform Trust Code by name; the title comes from the chapter's place in Title 14A. Special needs trusts are excepted from 505(a)(2).",
+    "source": {
+     "url": "https://legislature.vermont.gov/statutes/fullchapter/14A/005",
+     "publisher": "Vermont Legislature (14A V.S.A. chapter 5)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vehicle_registration_nomad": {
+    "value": "Residents must register vehicles every year; a new resident within 60 days of moving. A vehicle without a valid Vermont inspection sticker must be inspected within 15 days of registration, with proof of insurance. The page does not say whether a mail-forwarding address is enough.",
+    "as_of": "Current page, read 2026-12-04",
+    "note": "The online process separates the vehicle's mailing address from the physical address. The page does not mention a P.O. box. The page is a listing of items, so the status is found.",
+    "source": {
+     "url": "https://dmv.vermont.gov/tags/registration?page=1",
+     "publisher": "Vermont Department of Motor Vehicles",
+     "status": "found",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "Read the DMV purchase and use tax page: it covers vehicles only and says nothing about boats. No boat registration page opened."
+   },
+   "voter_registration_nomad": {
+    "value": "Yes. A homeless person registers in the town that contains the place they consider their principal dwelling place, under the same residency test as anyone else. A mailing address is needed only when it differs from the dwelling; the physical address is then kept off the public checklist.",
+    "as_of": "Current page, read 2026-12-04",
+    "note": "Residency means where the person intends to keep a principal home and returns to when away.",
+    "source": {
+     "url": "https://sos.vermont.gov/elections/voters/voter-faqs/voter-registration-faqs",
+     "publisher": "Vermont Secretary of State",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  }
+ }
+}

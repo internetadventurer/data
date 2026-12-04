@@ -1,0 +1,436 @@
+{
+ "format": "ia-research/1",
+ "id": "us-states-legal-midwest",
+ "title": "US states legal criteria: Midwest (IA, IL, IN, KS, MI, MN, MO, ND, NE, OH, WI)",
+ "by": "agent:claude-researcher",
+ "method": "agent",
+ "prompt": "research/PROMPT.md",
+ "date": "2026-12-04",
+ "notes": "Batch group-midwest: 77 items, 11 states, 7 criteria. Official state pages only (legislature, DMV or DOT, election office, revenue, DNR, aeronautics). Where a page answers only part of a criterion, the value says what the page shows and the note says what is missing; nothing is filled from memory. Null: domicile_declaration and trust_friendly for all 11 states (the search budget ran out before those were researched, so no page was opened), plus a few vehicle, voter and aircraft items listed in their notes. Check first: Indiana homestead (found, republisher, statutory amount may have been adjusted by rule), Ohio and Minnesota homestead (amounts are indexed, the page text may not show today's figure), the Michigan homestead ($3,500 as the statute text shows). Hosts dot.state.mn.us and dnr.state.mn.us are not in sources.yaml (expect a warning).",
+ "values": {
+  "US-IA": {
+   "aircraft_tax_registration": {
+    "value": "Residents and businesses must register aircraft with the Iowa DOT unless kept outside the state; annual fee set by age, list price and use; one-time 6 percent use tax on the purchase price, collected at registration.",
+    "as_of": "2026-12-04",
+    "note": "Fee amounts are not on the page.",
+    "source": {"url": "https://iowadot.gov/modes-travel/aviation/aircraft-registration", "publisher": "Iowa Department of Transportation", "status": "read", "checked": "2026-12-04"}
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "homestead_protection": {
+    "value": "The homestead is exempt from judicial sale (Iowa Code 561.16). Size limit: one-half acre inside a city plat, otherwise 40 acres (561.2). One homestead per person.",
+    "as_of": "2026-12-04",
+    "note": "Opened both sections (2025 Iowa Code PDFs). 561.2 is https://www.legis.iowa.gov/docs/code/2025/561.2.pdf. The exemption applies where no other statute says otherwise.",
+    "source": {"url": "https://www.legis.iowa.gov/docs/code/2025/561.16.pdf", "publisher": "Iowa Legislature (Iowa Code)", "status": "read", "checked": "2026-12-04"}
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "vehicle_registration_nomad": {
+    "value": null,
+    "note": "Iowa DOT page says to title and register within 30 days of establishing residency but does not say what address is accepted or whether an inspection is needed. County treasurers handle it; their pages were not opened."
+   },
+   "vessel_tax_registration": {
+    "value": "Residents must register vessels used on public water with the county recorder in their county of residence (Iowa DNR); renewal every three years; title listed as a document if applicable.",
+    "as_of": "2026-12-04",
+    "note": "The page does not mention sales or use tax, so tax is not covered.",
+    "source": {"url": "https://www.iowadnr.gov/things-do/boating/registration", "publisher": "Iowa Department of Natural Resources", "status": "read", "checked": "2026-12-04"}
+   },
+   "voter_registration_nomad": {
+    "value": "The address must be where you primarily sleep. Homeless people are residents of the place where they usually sleep. A business or other non-residential address can't be used unless it is your primary nighttime residence.",
+    "as_of": "2026-12-04",
+    "note": "The page does not say whether a mailing address alone is accepted.",
+    "source": {"url": "https://sos.iowa.gov/elections/voterinformation/regfaq.html", "publisher": "Iowa Secretary of State", "status": "read", "checked": "2026-12-04"}
+   }
+  },
+  "US-IL": {
+   "aircraft_tax_registration": {
+    "value": "Aircraft use tax applies to aircraft bought from a non-dealer or acquired by gift or transfer: file Form RUT-75 within 30 days of acquisition or of bringing it into Illinois. IDOT will not register the aircraft without proof of tax paid or exempt.",
+    "as_of": "2026-12-04",
+    "note": "The rate is in IDOR's Use Tax Rate Table and was not opened. State registration is with IDOT Division of Aeronautics.",
+    "source": {"url": "https://tax.illinois.gov/research/taxinformation/sales/aircraft.html", "publisher": "Illinois Department of Revenue", "status": "read", "checked": "2026-12-04"}
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "homestead_protection": {
+    "value": "$15,000 of an individual's interest in a residence (farm or lot with buildings, condominium, co-op or personal property occupied as a residence); co-owners are capped at their share of $30,000 (735 ILCS 5/12-901).",
+    "as_of": "2026-12-04",
+    "note": "Page cites P.A. 94-293, effective 2006-01-01. The co-owner sentence was cut off in the page text.",
+    "source": {"url": "https://ilga.gov/legislation/ilcs/documents/073500050K12-901.htm", "publisher": "Illinois General Assembly (ILCS)", "status": "read", "checked": "2026-12-04"}
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "vehicle_registration_nomad": {
+    "value": "The application needs the owner's domicile address and a mailing address. If the mailing address is a P.O. box, the driver license address may be used to verify residence (625 ILCS 5/3-405(a)(1)). Inspection not covered by this page.",
+    "as_of": "2026-12-04",
+    "note": "Statute, not the Secretary of State's page. Whether a forwarding service address can be the domicile address is not stated.",
+    "source": {"url": "https://lig.ilga.gov/legislation/ilcs/documents/062500050K3-405.htm", "publisher": "Illinois General Assembly (ILCS)", "status": "read", "checked": "2026-12-04"}
+   },
+   "vessel_tax_registration": {
+    "value": "Use tax applies to watercraft: Form RUT-25 for boats brought in or bought out of state (30 days), RUT-75 for gifts and non-retail transfers (30 days), ST-556 for dealer purchases (20 days). Proof of tax paid or not due is needed to title or register with IDNR.",
+    "as_of": "2026-12-04",
+    "note": "Tax rate not on the page.",
+    "source": {"url": "https://dnr.illinois.gov/boating/taxrequirementonwatercraft.html", "publisher": "Illinois Department of Natural Resources", "status": "read", "checked": "2026-12-04"}
+   },
+   "voter_registration_nomad": {
+    "value": "Yes, if you have a mailing address: a homeless person may register, and the mailing address (a shelter, day shelter or private home) counts as the voting residence (10 ILCS 5/3-2).",
+    "as_of": "2026-12-04",
+    "note": "Statute. Election authorities may set reasonable limits on where homeless voters register. Whether a commercial mail-forwarding address qualifies is not stated.",
+    "source": {"url": "https://ilga.gov/legislation/ilcs/documents/001000050K3-2.htm", "publisher": "Illinois General Assembly (ILCS)", "status": "read", "checked": "2026-12-04"}
+   }
+  },
+  "US-IN": {
+   "aircraft_tax_registration": {
+    "value": "Annual aircraft excise tax set by weight, class and age, charged per pound and falling with age (for example Class A, age 0 to 4 years: $0.04 per pound; Class C: $0.09).",
+    "as_of": "2026-12-04",
+    "note": "The page shows the excise tax only. Registration fee and sales tax on aircraft are not on it.",
+    "source": {"url": "https://in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/miscellaneous-tax-rates", "publisher": "Indiana Department of Revenue", "status": "read", "checked": "2026-12-04"}
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "homestead_protection": {
+    "value": "Statute sets $15,000 for a personal or family residence (IC 34-55-10-2(c)(1)), plus $8,000 for other real estate or tangible property and $300 for intangibles. The Department of Financial Institutions adjusts the amounts by rule, so the current figure may be higher.",
+    "as_of": "2026-12-04",
+    "note": "Found, not read: the page is a statute republisher (CounselStack), and the adjusted amount under 750 IAC 1-1-1 was not seen. The official DFI interim rule PDF opened did not cover it.",
+    "source": {"url": "https://law.counselstack.com/statute/in/34-55-10-2", "publisher": "CounselStack (Indiana Code 34-55-10-2)", "status": "found", "checked": "2026-12-04"}
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Mail address: not stated. Changing the legal address in a registration needs two proofs of address. Inspection: the page names only emissions testing for Lake and Porter counties. New residents register within 60 days.",
+    "as_of": "2026-12-04",
+    "note": "Partial: the page does not say whether a mail-forwarding address is enough.",
+    "source": {"url": "https://www.in.gov/bmv/registration-plates/vehicle-registrations", "publisher": "Indiana Bureau of Motor Vehicles", "status": "read", "checked": "2026-12-04"}
+   },
+   "vessel_tax_registration": {
+    "value": "Boat registration fee (length fee plus excise class fee) and an annual boat excise tax by class and age, paid at registration; boats in storage pay a flat $12 storage excise tax.",
+    "as_of": "2026-12-04",
+    "note": "Title fees and sales or use tax are not on the page.",
+    "source": {"url": "https://in.gov/bmv/fees-taxes/boat-fees-and-taxes", "publisher": "Indiana Bureau of Motor Vehicles", "status": "read", "checked": "2026-12-04"}
+   },
+   "voter_registration_nomad": {
+    "value": "No, a mailing address alone is not enough. The applicant gives a residence location that places them in a precinct (a map or description if there is no street address) and also a mailing address in the county. A P.O. box can't be the residence.",
+    "as_of": "2026-04",
+    "note": "Guidebook revised April 2026. Only the first 100,000 of 408,049 characters of the PDF were read.",
+    "source": {"url": "https://www.in.gov/sos/elections/files/2026-Voter-Registration-Guidebook-Revised-Apr-2026.FINAL.pdf", "publisher": "Indiana Secretary of State", "status": "read", "checked": "2026-12-04"}
+   }
+  },
+  "US-KS": {
+   "aircraft_tax_registration": {
+    "value": null,
+    "note": "Kansas Department of Revenue airport fact sheet (2008) covers only exemptions for airports and fuel, not private aircraft purchase tax or state registration. No other official page opened."
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "homestead_protection": {
+    "value": "Exempt from forced sale under any process of law: up to 160 acres of farming land, or one acre within an incorporated town or city (Kansas Constitution Article 15, section 9). Not exempt from sale for taxes.",
+    "as_of": "2026-12-04",
+    "note": "Constitution. The page also lists exceptions for purchase money and improvements. No dollar cap seen. K.S.A. 60-2301 was not opened.",
+    "source": {"url": "https://www.ksrevisor.gov/kanconst/093_015_0009.html", "publisher": "Kansas Office of Revisor of Statutes", "status": "read", "checked": "2026-12-04"}
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "vehicle_registration_nomad": {
+    "value": null,
+    "note": "Kansas Department of Revenue registration FAQ does not address address type, new residents or inspection; its VIN inspection page (Highway Patrol) was not opened."
+   },
+   "vessel_tax_registration": {
+    "value": "Motor and sail vessels must be registered and numbered ($42.50, three years). Kansas does not title watercraft or register or title motors.",
+    "as_of": "2026-12-04",
+    "note": "Sales or use tax is not on the page.",
+    "source": {"url": "https://kdwpt.ks.gov/Boating/Register-or-Unregister-Your-Boat", "publisher": "Kansas Department of Wildlife and Parks", "status": "read", "checked": "2026-12-04"}
+   },
+   "voter_registration_nomad": {
+    "value": "A residential address or location is required (K.S.A. 25-2309(b)(2)); rural routes are plotted on a map. The page does not address homeless applicants or mail-only addresses.",
+    "as_of": "2026-12-04",
+    "note": "Election Standards chapter I. The officer does not require proof of residency.",
+    "source": {"url": "https://sos.ks.gov/elections/election-standards/Kansas-Election-Standards-Chapter-I-Voter-Registration.pdf", "publisher": "Kansas Secretary of State", "status": "read", "checked": "2026-12-04"}
+   }
+  },
+  "US-MI": {
+   "aircraft_tax_registration": {
+    "value": "Register with the FAA, then with MDOT Office of Aeronautics (form M-4004) unless exempt. Aircraft use tax is paid to the Michigan Department of Treasury.",
+    "as_of": "2026-12-04",
+    "note": "MDOT fee and the use tax rate are not on the page.",
+    "source": {"url": "https://www.michigan.gov/mdot/travel/mobility/aeronautics/licensing", "publisher": "Michigan Department of Transportation", "status": "read", "checked": "2026-12-04"}
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "homestead_protection": {
+    "value": "Homestead of up to 40 acres, or one lot in a recorded plat, city or village, with a value limit of $3,500 (MCL 600.6023(1)(g)).",
+    "as_of": "2026-12-04",
+    "note": "Statute text as shown on the page. Other homestead provisions (Constitution Article X, section 3) were not opened.",
+    "source": {"url": "https://ombudsman.legislature.mi.gov/documents/mcl/pdf/MCL-600-6023.pdf", "publisher": "Michigan Legislature (MCL)", "status": "read", "checked": "2026-12-04"}
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "vehicle_registration_nomad": {
+    "value": null,
+    "note": "Secretary of State new-resident page lists documents (previous registration, original title, no-fault insurance, ID) but no proof of residency or address rule for vehicles, and no inspection."
+   },
+   "vessel_tax_registration": {
+    "value": "Registration for three years; title required for boats 20 feet or longer and any boat with a permanently affixed engine; 6 percent sales tax due, or proof it was paid, at registration.",
+    "as_of": "2026-12-04",
+    "note": "The page does not separately address use tax.",
+    "source": {"url": "https://www.michigan.gov/sos/vehicle/recreational-vehicles-watercraft", "publisher": "Michigan Secretary of State", "status": "read", "checked": "2026-12-04"}
+   },
+   "voter_registration_nomad": {
+    "value": "Yes: you may register without a permanent home by listing a shelter address, a street corner or park, or an address where you receive mail. You must be a Michigan resident and live in your city or township 30 days to vote.",
+    "as_of": "2026-12-04",
+    "note": "Page does not explain how a mailing address differs from a residence address.",
+    "source": {"url": "https://www.michigan.gov/sos/elections/voting/housing-insecure-voting-rights", "publisher": "Michigan Secretary of State", "status": "read", "checked": "2026-12-04"}
+   }
+  },
+  "US-MN": {
+   "aircraft_tax_registration": {
+    "value": "Anyone who acquires an aircraft or first brings one into Minnesota must register it. Annual registration tax by manufacturer list price ($100 up to $75,000), in lieu of other aircraft taxes except sales and use tax, which must be settled before first registration.",
+    "as_of": "2026-12-04",
+    "note": "Sales and use tax rate is not on the page.",
+    "source": {"url": "https://www.dot.state.mn.us/aero/aircraftregistration/generalinformation.html", "publisher": "Minnesota Department of Transportation", "status": "read", "checked": "2026-12-04"}
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "homestead_protection": {
+    "value": "Up to 160 acres; value cap $540,000 per homestead, or $1,350,000 if used mainly for agriculture; the amounts change periodically (Minn. Stat. 510.02).",
+    "as_of": "2026-12-04",
+    "note": "2025 Minnesota Statutes. The page gives one 160-acre cap and no separate city-lot limit. Amounts are indexed (see 550.37 subd. 4a).",
+    "source": {"url": "https://www.revisor.mn.gov/statutes/cite/510/full", "publisher": "Minnesota Office of the Revisor of Statutes", "status": "read", "checked": "2026-12-04"}
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "vehicle_registration_nomad": {
+    "value": null,
+    "note": "DPS Driver and Vehicle Services new-resident page does not say whether a residence or P.O. box address is required or whether an inspection is needed. The application form was not opened."
+   },
+   "vessel_tax_registration": {
+    "value": "Registration lasts three calendar years; a new boat needs a sales receipt showing sales tax was paid; title transfer fee $17.00.",
+    "as_of": "2026-12-04",
+    "note": "Sales tax rate and use tax are not on the page. Fees from 2023-12-01.",
+    "source": {"url": "https://dnr.state.mn.us/licenses/watercraft", "publisher": "Minnesota Department of Natural Resources", "status": "read", "checked": "2026-12-04"}
+   },
+   "voter_registration_nomad": {
+    "value": "Your voting residence is where you sleep (shelter, a friend's house or outside). If outside, describe the location on the application. An outdoor address marks the record 'challenged' and you swear an oath at the polls.",
+    "as_of": "2026-12-04",
+    "note": "The page does not mention a mailing address.",
+    "source": {"url": "https://sos.mn.gov/elections-voting/register-to-vote/im-homeless", "publisher": "Minnesota Secretary of State", "status": "read", "checked": "2026-12-04"}
+   }
+  },
+  "US-MO": {
+   "aircraft_tax_registration": {
+    "value": "Consumer's use tax applies unless tax was paid to the seller: state rate 4.225 percent plus local use tax where hangared, on the purchase price; Form 5741, generally due April 15 of the next year; credit for tax paid to another state.",
+    "as_of": "2026-12-04",
+    "note": "The page does not address state aircraft registration.",
+    "source": {"url": "https://dor.mo.gov/faq/taxation/business/aircraft-sales-use.html", "publisher": "Missouri Department of Revenue", "status": "read", "checked": "2026-12-04"}
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "homestead_protection": {
+    "value": "Homestead exempt from attachment and execution up to an aggregate value of $40,000 (dwelling, appurtenances and land used with it; RSMo 513.475).",
+    "as_of": "2026-12-04",
+    "note": "Statute section only; the rest of the chapter was not opened.",
+    "source": {"url": "https://www.revisor.mo.gov/main/OneSection.aspx?section=513.475", "publisher": "Missouri Revisor of Statutes", "status": "read", "checked": "2026-12-04"}
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Mail address: not stated. Needs proof of personal property tax paid or a statement of non-assessment, a Missouri safety inspection dated within 60 days if applicable, an emissions inspection in St. Louis City and Jefferson, St. Charles and St. Louis counties, and a VIN and odometer check (out-of-state owners may use Form 768 and an inspection from the vehicle's state).",
+    "as_of": "2026-12-04",
+    "note": "Partial: the form does not say whether a mail-forwarding address is enough.",
+    "source": {"url": "https://dor.mo.gov/forms/Title-and-Registration-for-New-Resident.pdf", "publisher": "Missouri Department of Revenue", "status": "read", "checked": "2026-12-04"}
+   },
+   "vessel_tax_registration": {
+    "value": "Title within 60 days of purchase; motorized boats and sailboats over 12 feet are titled and registered; 4.225 percent state sales tax plus local tax. Out-of-state owners who registered and used the boat elsewhere for 90 days before titling owe no tax.",
+    "as_of": "2026-12-04",
+    "note": "Registration renews every three years (expires June 30). Title fee $7.50.",
+    "source": {"url": "https://dor.mo.gov/motor-vehicle/watercraft/", "publisher": "Missouri Department of Revenue", "status": "read", "checked": "2026-12-04"}
+   },
+   "voter_registration_nomad": {
+    "value": null,
+    "note": "The Secretary of State voting-rights FAQ opened says only that you must be registered where your domicile is; it does not address homeless voters or mail addresses."
+   }
+  },
+  "US-ND": {
+   "aircraft_tax_registration": {
+    "value": "All aircraft must be registered in North Dakota (FAA registration does not satisfy this); annual registration fee; excise tax of 5 percent of the purchase price (3 percent for aerial application). Due within 30 days of purchase or of bringing it into the state; credit for tax paid in another state.",
+    "as_of": "2026-12-04",
+    "note": "Fee amount is not on the page. Out-of-state owners register after more than 30 days in a year.",
+    "source": {"url": "https://aero.nd.gov/licensing/aircraft-registration/faq", "publisher": "North Dakota Aeronautics Commission", "status": "read", "checked": "2026-12-04"}
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "homestead_protection": {
+    "value": "Homestead exempt up to $150,000 in value, over and above liens and encumbrances; tracts must be contiguous (N.D.C.C. 47-18-01).",
+    "as_of": "2026-12-04",
+    "note": "Area limits (acres, city lot) are in the chapter and were not read.",
+    "source": {"url": "https://ndlegis.gov/cencode/t47c18.pdf", "publisher": "North Dakota Legislative Branch (Century Code)", "status": "read", "checked": "2026-12-04"}
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "vehicle_registration_nomad": {
+    "value": null,
+    "note": "NDDOT motor vehicle page does not address address type or inspection; it points to the Motor Vehicle Registration Manual, which was not opened."
+   },
+   "vessel_tax_registration": {
+    "value": "North Dakota does not title watercraft. Motorized watercraft must be registered (three-year cycle) with Game and Fish; residency is not required. A casual sale from a non-dealer is not subject to sales tax; a purchase from a business is.",
+    "as_of": "2026-12-04",
+    "note": "Use tax is not mentioned on the page.",
+    "source": {"url": "https://gf.nd.gov/boating/registration/faq", "publisher": "North Dakota Game and Fish Department", "status": "read", "checked": "2026-12-04"}
+   },
+   "voter_registration_nomad": {
+    "value": "North Dakota has no voter registration. You need to have lived in the state 30 days before an election and acceptable ID. A homeless voter with an outdated address can show a shelter or relief agency certification or a letter from the person they stay with.",
+    "as_of": "2026-12-04",
+    "note": "The page does not address mailing addresses; ID should show the residential address.",
+    "source": {"url": "https://vip.sos.nd.gov/pdfs/portals/Homeless%20Flyer.pdf", "publisher": "North Dakota Secretary of State", "status": "read", "checked": "2026-12-04"}
+   }
+  },
+  "US-NE": {
+   "aircraft_tax_registration": {
+    "value": null,
+    "note": "Statute 77-2704.26 only exempts aircraft delivered to nonresidents not registered or based in Nebraska; it does not say whether Nebraska registers aircraft or what tax applies to residents. Aeronautics pages were not opened."
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "homestead_protection": {
+    "value": "Exempt from judgment liens and forced sale up to $120,000 in value: up to 160 acres outside a city or village, or up to two contiguous lots inside one (Neb. Rev. Stat. 40-101).",
+    "as_of": "2026-12-04",
+    "note": "Statute text; the old $2,000 figure in the annotations is former law.",
+    "source": {"url": "https://nebraskalegislature.gov/laws/statutes.php?statute=40-101", "publisher": "Nebraska Legislature", "status": "read", "checked": "2026-12-04"}
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Mail address: not stated; register in the county where you reside within 30 days of arriving. A vehicle inspection (Sheriff's, $10) comes first, then the title, then registration.",
+    "as_of": "2026-12-04",
+    "note": "Partial: the page lists no proof-of-address document and does not say whether a mail-forwarding address is enough.",
+    "source": {"url": "https://dmv.nebraska.gov/node/526", "publisher": "Nebraska Department of Motor Vehicles", "status": "read", "checked": "2026-12-04"}
+   },
+   "vessel_tax_registration": {
+    "value": "Motorboat registration is done at any county treasurer's office; Game and Parks regulates it.",
+    "as_of": "2026-12-04",
+    "note": "Partial: title and sales or use tax are not on the page.",
+    "source": {"url": "https://dmv.nebraska.gov/node/516", "publisher": "Nebraska Department of Motor Vehicles", "status": "read", "checked": "2026-12-04"}
+   },
+   "voter_registration_nomad": {
+    "value": "Yes: a voter with no residence address is treated as living at the office of the election commissioner or county clerk of the county of residence; a voter whose residence is not a postal address may give a separate mailing address (Neb. Rev. Stat. 32-317).",
+    "as_of": "2026-12-04",
+    "note": "Statute.",
+    "source": {"url": "https://nebraskalegislature.gov/laws/statutes.php?statute=32-317", "publisher": "Nebraska Legislature", "status": "read", "checked": "2026-12-04"}
+   }
+  },
+  "US-OH": {
+   "aircraft_tax_registration": {
+    "value": "Annual registration fee of $15 per seat ($15 per balloon or glider); renewal by January 31, fines up to $500 if late. No tax is mentioned on the page.",
+    "as_of": "2026-12-04",
+    "note": "Renewal notice for aircraft with an FAA N-number. It does not say who must register or address sales or use tax.",
+    "source": {"url": "https://dam.assets.ohio.gov/image/upload/transportation.ohio.gov/aviation/registration/aircraft-registration.pdf", "publisher": "Ohio Department of Transportation (Aviation)", "status": "read", "checked": "2026-12-04"}
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "homestead_protection": {
+    "value": "Exempt interest of up to $125,000 in one parcel or item of property used as a residence by the person or a dependent (R.C. 2329.66(A)(1)(b)); amounts are adjusted for inflation every three years.",
+    "as_of": "2026-12-04",
+    "note": "Figure is the statute text as shown. The inflation-adjusted amount published by the Ohio Judicial Conference was not opened and may be higher.",
+    "source": {"url": "https://codes.ohio.gov/ohio-revised-code/section-2329.66", "publisher": "Ohio Laws and Administrative Rules (Revised Code)", "status": "read", "checked": "2026-12-04"}
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Mail address: not stated. The page asks for an Ohio title, an Ohio driver license or ID (or proof of Social Security number) and an E-Check certificate if registering in a county that requires it.",
+    "as_of": "2026-12-04",
+    "note": "Partial: the page does not name a proof-of-residency document for the vehicle or mention P.O. boxes. Its Ohio residential address rule applies to the driver license.",
+    "source": {"url": "https://bmv.ohio.gov/new-to-ohio.aspx", "publisher": "Ohio Bureau of Motor Vehicles", "status": "read", "checked": "2026-12-04"}
+   },
+   "vessel_tax_registration": {
+    "value": "A title application is rejected unless the sales or use tax is paid with it or proof of payment or exemption is shown (R.C. 1548.06(D)).",
+    "as_of": "2026-12-04",
+    "note": "Statute covers watercraft titling. Registration with ODNR and the tax rate were not opened.",
+    "source": {"url": "https://codes.ohio.gov/ohio-revised-code/section-1548.06", "publisher": "Ohio Laws and Administrative Rules (Revised Code)", "status": "read", "checked": "2026-12-04"}
+   },
+   "voter_registration_nomad": {
+    "value": "A homeless person may use a shelter or other place where they regularly stay and intend to return as their residence. A different mailing address may be given, but a P.O. box, USPS office or commercial mail store can't be the voting residence.",
+    "as_of": "2026-12-04",
+    "note": "Election Official Manual, chapter 4. Only the first 100,000 of 168,114 characters were read.",
+    "source": {"url": "https://www.ohiosos.gov/assets/dir2026-31-eom-chapter-4.pdf", "publisher": "Ohio Secretary of State", "status": "read", "checked": "2026-12-04"}
+   }
+  },
+  "US-WI": {
+   "aircraft_tax_registration": {
+    "value": "Private non-commercial aircraft based in Wisconsin for 30 consecutive days or 60 days in a year must register with WisDOT or file for an exemption; any tax due is submitted with the application.",
+    "as_of": "2026-12-04",
+    "note": "Fee amounts and the tax rate are not on the page (contact the Department of Revenue).",
+    "source": {"url": "https://wisconsindot.gov/Pages/doing-bus/aeronautics/ac-rgstrtn/default.aspx", "publisher": "Wisconsin Department of Transportation", "status": "read", "checked": "2026-12-04"}
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "homestead_protection": {
+    "value": "Exempt from execution, judgment liens and the owner's debts up to $75,000 per owner (each spouse may claim up to $75,000); not exempt from mortgages, mechanics' and purchase money liens or taxes (Wis. Stat. 815.20(1)).",
+    "as_of": "2026-12-04",
+    "note": "Sale proceeds are protected up to the same amount for two years if used to buy another homestead.",
+    "source": {"url": "https://docs.legis.wisconsin.gov/statutes/statutes/815/20", "publisher": "Wisconsin State Legislature", "status": "read", "checked": "2026-12-04"}
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not researched: the search budget ran out. No page opened."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Mail address: not stated. The page does not mention a safety inspection; some counties require emissions testing within 45 days of first registration. Ownership proof is the original title or an out-of-state registration.",
+    "as_of": "2026-12-04",
+    "note": "Partial: the page says to update your address with USPS first and does not say what address to list on the registration.",
+    "source": {"url": "https://wisconsindot.gov/pages/dmv/vehicles/title-plates/new-res-default.aspx", "publisher": "Wisconsin Department of Transportation", "status": "read", "checked": "2026-12-04"}
+   },
+   "vessel_tax_registration": {
+    "value": "Registration required for motorized boats and sailboats over 12 feet (three years); title required for boats 16 feet or longer; the application asks for sales tax paid.",
+    "as_of": "2026-12-04",
+    "note": "The page gives no tax rate or use tax rule.",
+    "source": {"url": "https://dnr.wisconsin.gov/permits/registrations/boat/geninfo.html", "publisher": "Wisconsin Department of Natural Resources", "status": "read", "checked": "2026-12-04"}
+   },
+   "voter_registration_nomad": {
+    "value": "No, a mailing address alone is not enough: use a fixed physical place you regularly stay or return to (shelter, park bench). A P.O. box is not acceptable as the voting address.",
+    "as_of": "2026-12-04",
+    "note": "Enabling Qualified Homeless Voters to Vote. A proof-of-residence document may still be needed.",
+    "source": {"url": "https://elections.wi.gov/media/11610/download", "publisher": "Wisconsin Elections Commission", "status": "read", "checked": "2026-12-04"}
+   }
+  }
+ }
+}

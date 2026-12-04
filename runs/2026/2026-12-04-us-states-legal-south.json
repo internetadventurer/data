@@ -1,0 +1,612 @@
+{
+ "format": "ia-research/1",
+ "id": "us-states-legal-south",
+ "title": "US southern states: legal criteria (domicile, voting, vehicles, boats, aircraft, homestead, trusts)",
+ "by": "agent:claude-researcher",
+ "method": "agent",
+ "prompt": "research/PROMPT.md",
+ "date": "2026-12-04",
+ "notes": "Batch group-south: 11 states x 7 criteria (80 items; domicile also covers TN and TX, voting also covers TN). Official state pages first; AOPA (aggregator) only for aircraft where no state page was reached, and said so in the note. The web search budget ran out part way, so homestead for AR, MS, OK, SC, VA and WV, all trust_friendly items and some others are null: no page was opened for them. domicile_declaration is null everywhere: no official page about a state filing was found for any of the 13 states. The page text for vehicle items rarely says whether a mail-forwarding address is enough; the value records what the page asks for and the note says what it does not address. sos.la.gov refused automated access (robots), and two other pages failed to load (see the item notes). Reviewer: AOPA pages carry a 2016 metadata date, so those aircraft values may be old. The Alabama homestead figure mixes a court table ($18,800 from 1 April 2024) and Act 2026-203; check it first. Could not run `ia-data check` in this session (no shell tool): run it before merging.",
+ "values": {
+  "US-AL": {
+   "aircraft_tax_registration": {
+    "value": "State sales tax 4% plus 0-8.5% local tax. The page lists trade-in value and credit for tax paid as allowed, and the casual-sale (yard sale) rule as not allowed. It does not say whether the state requires aircraft registration.",
+    "note": "Aggregator (AOPA state page), used as a fallback; the page has no visible update date and its metadata says 2016. Its 'Aircraft Registration Fee' row reads 'No' and 'Personal Property Tax' reads 'Yes' under an exemptions heading; the page gives no detail.",
+    "source": {
+     "url": "https://www.aopa.org/advocacy/state-advocacy/alabama",
+     "publisher": "Aircraft Owners and Pilots Association",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Searched Alabama Department of Revenue and state sites; found income-tax residency rules (rule 810-3-2-.01, not opened) but no page about a filing to declare domicile."
+   },
+   "homestead_protection": {
+    "value": "Capped. The statute figure is $15,000 for a homestead of up to 160 acres. Act 2026-203, effective 1 June 2026, raises it to $56,400 for residents aged 62 or older and for people with disabilities. The Southern District bankruptcy court table shows $18,800 for the general homestead, effective 1 April 2024.",
+    "as_of": "2026-06-01",
+    "note": "Two pages combined. The $18,800 figure is from https://www.alsb.uscourts.gov/alabama-exemption-amounts (no statute cite, no acreage on that page). The Act text was read on the court's site, not on the legislature's site; the Act number came from a garbled stamp. Whether the general figure was adjusted again after April 2024 was not checked.",
+    "source": {
+     "url": "https://www.alsb.uscourts.gov/sites/alsb/files/Signed%20HB96.pdf",
+     "publisher": "U.S. Bankruptcy Court, Southern District of Alabama (copy of Alabama HB96, 2026)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "No trust statute page was opened for this state."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Register within 30 days of the vehicle entering the state (Code of Alabama 40-12-262). If a title is required, apply for an Alabama title through a designated agent first. Alabama liability insurance is required. The licensing official inspects the vehicle when no title is required and at each change of ownership. No emissions testing.",
+    "note": "The page does not say what address is needed or whether a mail-forwarding address is enough.",
+    "source": {
+     "url": "https://www.revenue.alabama.gov/faqs/i-just-moved-to-alabama-how-long-do-i-have-before-i-must-register-my-vehicle/",
+     "publisher": "Alabama Department of Revenue",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": "Titling through the Alabama Department of Revenue: required for vessels built after 31 Dec 2023, vessels with Alabama as state of principal use from 1 Jan 2024, and vessels under 18 feet with an engine of 75 hp or more. Title application fee $20, filed electronically.",
+    "note": "The page does not address sales or use tax. Registration with the state marine police was not read.",
+    "source": {
+     "url": "https://www.revenue.alabama.gov/faqs/what-vessels-are-required-to-be-titled-in-alabama/",
+     "publisher": "Alabama Department of Revenue",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "voter_registration_nomad": {
+    "value": null,
+    "note": "The Secretary of State 2024 Voter Guide was opened; it does not address homeless voters, no street address or a mailing address for registration."
+   }
+  },
+  "US-AR": {
+   "aircraft_tax_registration": {
+    "value": "State sales tax 6.5% plus 0-5.5% local tax. The page lists the fly-away rule and trade-in value as allowed. It does not say whether the state requires aircraft registration.",
+    "note": "Aggregator (AOPA state page), used as a fallback; metadata date 2016, no visible update date. Its 'Aircraft Registration Fee' row reads 'No'; 'Personal Property Tax' reads 'Yes; (average milage = 38)'.",
+    "source": {
+     "url": "https://www.aopa.org/advocacy/state-advocacy/arkansas",
+     "publisher": "Aircraft Owners and Pilots Association",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Searched Arkansas state sites; found no page about a filing to declare domicile."
+   },
+   "homestead_protection": {
+    "value": null,
+    "note": "A search returned only bankruptcy court opinions; no exemption table or statute page was opened (search budget ran out)."
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "No trust statute page was opened for this state."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Register within 60 days of purchase (10% penalty on the sales tax plus $3 per 10 days after that). New residents bring the title and an odometer statement; if a lienholder holds the title, out-of-state registration is accepted.",
+    "note": "The Office of Motor Vehicle FAQ page gives no separate deadline for new residents and does not address proof of address, PO boxes or inspection.",
+    "source": {
+     "url": "https://www.dfa.arkansas.gov/office/motor-vehicle/faqs-for-dsmv/",
+     "publisher": "Arkansas Department of Finance and Administration, Office of Motor Vehicle",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": "Motorboats must be registered (Certificate of Number) within 30 days of purchase; fee $7.50 under 16 ft, $15 for 16 to under 26 ft, $51 for 26 to under 40 ft, $105 for 40 ft and over; valid 3 years. Sales tax is collected at the State Revenue Office; no sales tax on casual (individual to individual) boat sales. Boats registered in another state are exempt for 90 or fewer consecutive days.",
+    "note": "The page does not address boat titles or use tax.",
+    "source": {
+     "url": "https://www.dfa.arkansas.gov/office/motor-vehicle/motor-boat-registration/",
+     "publisher": "Arkansas Department of Finance and Administration, Office of Motor Vehicle",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "voter_registration_nomad": {
+    "value": "No for a mail address. The Secretary of State says you must register where you actually live or reside, and that 'A valid street address' is required; P.O. boxes are not allowed.",
+    "note": "The FAQ page does not address homeless voters or people with no fixed address.",
+    "source": {
+     "url": "https://www.sos.arkansas.gov/frequently-asked-questions/36",
+     "publisher": "Arkansas Secretary of State",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-GA": {
+   "aircraft_tax_registration": {
+    "value": "State sales tax 4% plus 1-4% local tax. The fly-away rule is limited (aircraft must be manufactured in Georgia); trade-in value is allowed. Personal property tax: 40% of market value times the millage rate. The page does not say whether the state requires aircraft registration.",
+    "note": "Aggregator (AOPA state page), used as a fallback; metadata date 2016, no visible update date. Its 'Aircraft Registration Fee' row reads 'No'.",
+    "source": {
+     "url": "https://www.aopa.org/advocacy/state-advocacy/georgia",
+     "publisher": "Aircraft Owners and Pilots Association",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Searched; found only O.C.G.A. 19-2-1 (how domicile is changed) on a statute republisher in the results, not opened. No filing to declare domicile was found."
+   },
+   "homestead_protection": {
+    "value": "Capped: $50,000 for an individual debtor and $100,000 for spouses filing jointly (O.C.G.A. 44-13-100(a)(1)), on the debtor's primary residence, from 1 July 2026. Adjusted for inflation each year from 1 July 2031. Before that date: $21,500 and $43,000.",
+    "as_of": "2026-07-01",
+    "note": "Read on the Middle District of Georgia bankruptcy court's announcement, not on the statute page.",
+    "source": {
+     "url": "https://www.gamb.uscourts.gov/USCourts/news/homestead-exemption-increase-announcement",
+     "publisher": "U.S. Bankruptcy Court, Middle District of Georgia",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "No trust statute page was opened for this state."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Register within 30 days of moving to Georgia. Needs a valid Georgia driver license or ID first, the signed MV-1 form, the original out-of-state title (or registration from a non-title state), Georgia liability insurance, $20 registration, $18 title fee and 3% title ad valorem tax. Emissions inspection before registering in listed metro counties (including Cobb, DeKalb, Fulton, Gwinnett).",
+    "note": "The page does not list proof of address, PO box rules or VIN verification.",
+    "source": {
+     "url": "https://dor.georgia.gov/motor-vehicles/vehicle-registration-license-plates/new-georgia",
+     "publisher": "Georgia Department of Revenue",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": "A Georgia Certificate of Boat Registration and validation decal are required on public waters (not for sailboats under 12 ft, non-motorized boats, or boats only on private ponds). Boats with valid out-of-state registration need not register unless used in Georgia more than 60 consecutive days. Apply by mail with the application and fee.",
+    "note": "The page does not address titles, fees or sales and use tax.",
+    "source": {
+     "url": "https://georgiawildlife.com/register-boat-pwc",
+     "publisher": "Georgia Department of Natural Resources, Wildlife Resources Division",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "voter_registration_nomad": {
+    "value": null,
+    "note": "The Secretary of State Elections FAQ was opened; it says only 'A legal resident of Georgia and of the county in which you wish to vote' and does not address homeless voters or mailing addresses. O.C.G.A. 21-2-217 (rules for determining residence) appeared in search results but was not opened."
+   }
+  },
+  "US-KY": {
+   "aircraft_tax_registration": {
+    "value": "Aircraft are taxed as property. Personal (non-business) aircraft file form 62A500-A by 15 May; business aircraft file Schedule C of form 62A500 by 15 May; public service company commercial aircraft file forms 61A206(P) and 61206-M by 30 April.",
+    "note": "The Department of Revenue page does not address state registration or sales and use tax.",
+    "source": {
+     "url": "https://revenue.ky.gov/Property/Aircraft/Pages/default.aspx",
+     "publisher": "Kentucky Department of Revenue",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Searched Kentucky state sites; found no page about a filing to declare domicile."
+   },
+   "homestead_protection": {
+    "value": "Capped: $5,000 in total value of real or personal property used as the debtor's or a dependent's permanent Kentucky residence, or a burial plot (KRS 427.060). Does not apply to foreclosure of a mortgage given by the owner, to purchase-money debt, or to debts that existed before the property was bought or improved.",
+    "source": {
+     "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=18546",
+     "publisher": "Kentucky Legislative Research Commission (KRS 427.060)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "No trust statute page was opened for this state."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Title and register within 10 days of establishing residency (the page also says apply for registration within 15 days) at the County Clerk in the county where you live. Needs Kentucky insurance dated within 45 days, a Kentucky license, ID or Social Security card, form TC 96-182 with the signed-over title, and a passed Sheriff's Inspection for vehicles brought from another state.",
+    "note": "The page gives two deadlines (10 and 15 days). It does not list a separate proof-of-address document or say whether a mail-forwarding address is enough.",
+    "source": {
+     "url": "https://drive.ky.gov/Drivers/Pages/New-To-Kentucky.aspx",
+     "publisher": "Kentucky Transportation Cabinet (DRIVE)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": "Motorboats must be numbered and registered (KRS 235.040) through the County Clerk; Kentucky does not title the motor. Titling needs a certificate of origin or assigned out-of-state title (or registration plus notarized bill of sale), photo ID and form TC-96-184. Boats are taxed like vehicles (ad valorem tax, due 30 April, collected by the county clerk). Documented vessels are exempt from titling.",
+    "note": "The page gives no sales or use tax rate and no fees other than a $6 replacement title.",
+    "source": {
+     "url": "https://drive.ky.gov/Vehicles/Pages/Boats.aspx",
+     "publisher": "Kentucky Transportation Cabinet (DRIVE)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "voter_registration_nomad": {
+    "value": "The form asks for the address where you live (no P.O. Box) and an optional separate mailing address. A homeless voter with no established fixed residence of regular return may list a location with a fixed address as the place of habitation.",
+    "source": {
+     "url": "https://elect.ky.gov/Resources/Documents/SBE%2001%20-%20KY%20Voter%20Registration%20Application%20FILLABLE%20406.pdf",
+     "publisher": "Kentucky State Board of Elections (voter registration application SBE 01)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-LA": {
+   "aircraft_tax_registration": {
+    "value": "State sales tax 4% plus 0-7.666% local tax. The casual-sale rule, fly-away rule, trade-in value and credit for tax paid are listed as allowed. Personal property tax: exempt for aircraft under 6,000 lb not used commercially (page wording). The page does not say whether the state requires aircraft registration.",
+    "note": "Aggregator (AOPA state page), used as a fallback; metadata date 2016, no visible update date. Its 'Aircraft Registration Fee' row reads 'No'. The row 'Personal Property Tax: Yes; less than 6,000lbs and not used for commercial purposes' sits under an exemptions heading, so it is read as an exemption. This page was opened for the Louisiana row list; the figures above are those the page shows for the state AOPA labels Louisiana.",
+    "source": {
+     "url": "https://www.aopa.org/advocacy/state-advocacy/louisiana",
+     "publisher": "Aircraft Owners and Pilots Association",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Searched Louisiana legislature and state sites; results were not opened. No filing to declare domicile was confirmed."
+   },
+   "homestead_protection": {
+    "value": "Capped: $35,000 exempt (subject to certain liens), up to 160 acres in one or more tracts (La. R.S. 20:1; La. Const. art. XII, sec. 9).",
+    "note": "Read on the Eastern District of Louisiana bankruptcy court's exemption table, which has no date; check the statute for later changes.",
+    "source": {
+     "url": "https://www.laeb.uscourts.gov/sites/laeb/files/LouisianaExemptions.pdf",
+     "publisher": "U.S. Bankruptcy Court, Eastern District of Louisiana",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "No trust statute page was opened for this state."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Out-of-state titling needs application DPSMV1799, the current title (notarized if needed), lien release, odometer disclosure, photo ID and proof of liability insurance (unless bought from a dealer). If the documents show no non-resident proof, the Office of Motor Vehicles treats the owner as a Louisiana resident and use tax is due.",
+    "note": "The page gives no registration deadline and no VIN inspection rule; it does not say whether a mail-forwarding address is enough.",
+    "source": {
+     "url": "https://expresslane.la.gov/omv/vehicles/",
+     "publisher": "Louisiana Office of Motor Vehicles",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": "Registration is required for any boat with mechanical propulsion on Louisiana waters; a title is required if the boat is financed, already titled, homemade or has a wrong hull number, otherwise optional. Registration valid 3 years: $36 under 16 ft, $57 for 16 to 25 ft 11 in, $78 for 26 to 39 ft 11 in, $99 for 40 ft and over; title $26; inspection $25. A boat is registered in its state of primary use; out-of-state registered boats may operate for up to 90 consecutive days.",
+    "note": "The page gives no sales or use tax rates. Louisiana Department of Revenue form R-1331 (watercraft sales tax payment certification) appeared in search results but was not opened.",
+    "source": {
+     "url": "https://www.wlf.louisiana.gov/page/boat-title-and-registration-faqs",
+     "publisher": "Louisiana Department of Wildlife and Fisheries",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "voter_registration_nomad": {
+    "value": null,
+    "note": "sos.la.gov refused the fetch (robots disallowed) for both the register-to-vote and FAQ pages. The Louisiana legislature pages from the search (legis.la.gov Law.aspx d=81242 and others) were not opened."
+   }
+  },
+  "US-MS": {
+   "aircraft_tax_registration": {
+    "value": "State sales tax 7% plus 0-1% local tax. Casual sales and fly-away sales are not exempt; trade-in value and credit for tax paid are allowed. State aircraft registration fee, tiered by weight. No personal property tax on aircraft.",
+    "note": "Aggregator (AOPA state page), used as a fallback; metadata date 2016, no visible update date. The page gives no dollar amounts for the registration fee. Mississippi Department of Revenue pages from the search were not opened.",
+    "source": {
+     "url": "https://www.aopa.org/advocacy/state-advocacy/mississippi",
+     "publisher": "Aircraft Owners and Pilots Association",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Searched Mississippi state sites; found only the resident income tax form, not opened. No filing to declare domicile was found."
+   },
+   "homestead_protection": {
+    "value": null,
+    "note": "Miss. Code 85-3-21 on Justia appeared in the search but the page failed to load (client error), so the amount was not read."
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "No trust statute page was opened for this state."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Register within 30 days of moving, if you hold a current registration from your previous state (late penalty and a $250 penalty otherwise), at the county tax collector in the county where the vehicle is domiciled or parked overnight. Bring the previous state's title with an odometer statement and the current registration receipt, and the Mississippi title and registration application. A Mississippi driver license is required. No emissions test. First registration $14, title $9, plus privilege, ad valorem and sales or use tax.",
+    "note": "The page lists no proof-of-residence document and does not say whether a mail-forwarding address is enough.",
+    "source": {
+     "url": "https://www.dor.ms.gov/motor-vehicle/motor-vehicle-frequently-asked-questions",
+     "publisher": "Mississippi Department of Revenue",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "The Department of Wildlife, Fisheries and Parks boat registration FAQ (ms.gov/mdwfp) failed to load (client error). Not read."
+   },
+   "voter_registration_nomad": {
+    "value": null,
+    "note": "The Secretary of State Blue Book elections chapter was opened; it says a voter must be a resident of the state and the county, city or town for 30 days, but it does not address homeless voters or mailing addresses."
+   }
+  },
+  "US-NC": {
+   "aircraft_tax_registration": {
+    "value": "Sales and use tax at the 4.75% state rate, capped at $2,500 per article; local and transit rates do not apply. If sales tax was not paid, use tax at the same rate and cap is due when the aircraft is brought in for use, filed on form E-554.",
+    "note": "The page does not address state aircraft registration.",
+    "source": {
+     "url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/aircraft-and-qualified-jet-engines",
+     "publisher": "North Carolina Department of Revenue",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Searched North Carolina state sites; found no page about a filing to declare domicile."
+   },
+   "homestead_protection": {
+    "value": "Capped: $35,000 in a residence, a residential cooperative or a burial plot (G.S. 1C-1601(a)(1)); up to $60,000 for an unmarried debtor aged 65 or older whose former co-owner (tenancy by the entirety or survivorship) has died. Up to $5,000 of any unused amount may be applied to other property. Does not apply to claims for taxes, purchase-money debt, mechanic's or laborer's liens, child support or alimony.",
+    "source": {
+     "url": "https://ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_1C/GS_1C-1601.pdf",
+     "publisher": "North Carolina General Assembly (G.S. 1C-1601)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "No trust statute page was opened for this state."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Register within 60 days of establishing a permanent residence (or at gainful employment or when the reciprocity period ends, usually 30 days, whichever is first). A North Carolina license is needed first. Bring the title, form MVR-1, odometer form MVR-180 if under 10 years old, and North Carolina insurance (out-of-state policies are not accepted). An inspection is required before the registration can be renewed.",
+    "note": "The page does not list proof of address for vehicles or VIN verification, and does not say whether a mail-forwarding address is enough.",
+    "source": {
+     "url": "https://www.ncdot.gov/dmv/help/moving/Pages/new-residents.aspx",
+     "publisher": "North Carolina Division of Motor Vehicles",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": "Registration and title through the Wildlife Resources Commission with form VL-1; vessels 14 ft or longer and personal watercraft must be titled. A vessel registered elsewhere and kept in North Carolina more than 60 consecutive days must be registered here (active-duty military exempt). The page points to the Department of Revenue for use tax on a vessel bought in another state.",
+    "note": "The page does not give fees or the use tax rate.",
+    "source": {
+     "url": "https://www.ncwildlife.gov/boating/registration-and-titling",
+     "publisher": "North Carolina Wildlife Resources Commission",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "voter_registration_nomad": {
+    "value": "Yes in effect. Residence is where the home is established and the person intends to return; where it is not tied to real property, the usual sleeping area controls. Residence is read broadly so all persons can register, including stating a mailing address different from the residence address.",
+    "note": "The statute does not mention homeless persons by name.",
+    "source": {
+     "url": "https://www.ncleg.gov/enactedlegislation/statutes/pdf/bysection/chapter_163/gs_163-57.pdf",
+     "publisher": "North Carolina General Assembly (G.S. 163-57)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-OK": {
+   "aircraft_tax_registration": {
+    "value": "Private aircraft must be registered with Service Oklahoma (since 1 July 2024); commercially owned aircraft are not required to register. Excise tax of 3.25% of the purchase price, due at transfer of ownership or first registration. Registration expires 31 December; antique aircraft pay $10 a year.",
+    "as_of": "2026",
+    "source": {
+     "url": "https://oklahoma.gov/service/all-services/auto-vehicle/aircraft.html",
+     "publisher": "Service Oklahoma",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Searched Oklahoma state sites; found no page about a filing to declare domicile."
+   },
+   "homestead_protection": {
+    "value": null,
+    "note": "The search for Oklahoma homestead (31 O.S. 2) was not run (search budget ran out). Not read."
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "No trust statute page was opened for this state."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Moving to Oklahoma: bring the out-of-state title, form 701-6, a valid driver license, proof of Oklahoma insurance and the vehicle, at Service Oklahoma or a licensed operator.",
+    "note": "The page gives no deadline, proof-of-address rule or VIN inspection rule, and does not say whether a mail-forwarding address is enough.",
+    "source": {
+     "url": "https://oklahoma.gov/service/all-services/auto-vehicle/title-transfers.html",
+     "publisher": "Service Oklahoma",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": "Boat and motor registration fee is $1 for the first $150 of value plus $1 per $100 above, in year 1; 90% of the prior year's fee in years 2 to 10; capped by statute at $151. Boat title fee $2.25.",
+    "note": "The Service Oklahoma fees page does not address the excise tax on boats. Check the Oklahoma Tax Commission.",
+    "source": {
+     "url": "https://oklahoma.gov/service/all-services/auto-vehicle/fees.html",
+     "publisher": "Service Oklahoma",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "voter_registration_nomad": {
+    "value": null,
+    "note": "Search returned only legislature bills, not opened. No Oklahoma State Election Board page was found."
+   }
+  },
+  "US-SC": {
+   "aircraft_tax_registration": {
+    "value": "State sales tax 6%, with aircraft sales tax capped at $500 and local taxes not applying. The casual-sale rule and trade-in value are allowed; the fly-away rule is not. Personal property tax: value x 10.5% x the millage rate. The page does not say whether the state requires aircraft registration.",
+    "note": "Aggregator (AOPA state page), used as a fallback; metadata date 2016, no visible update date. Its 'Aircraft Registration Fee' row reads 'No'.",
+    "source": {
+     "url": "https://aopa.org/advocacy/state-advocacy/south-carolina",
+     "publisher": "Aircraft Owners and Pilots Association",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "The South Carolina Department of Revenue 'Guide to Determining a Taxpayer's Domicile' appeared in search results but was not opened. No filing to declare domicile was confirmed."
+   },
+   "homestead_protection": {
+    "value": null,
+    "note": "The search for South Carolina homestead (15-41-30) was not run (search budget ran out). Not read."
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "No trust statute page was opened for this state."
+   },
+   "vehicle_registration_nomad": {
+    "value": "At an SCDMV branch bring Title Application (Form 400), the out-of-state title or registration, ID, liability insurance details, the original paid county vehicle property tax receipt, a $250 Infrastructure Maintenance Fee and title and registration fees. The property tax bill (from the county auditor, using the VIN) must be paid before registering. One South Carolina proof of address may be needed for vehicles kept in the state at least six months a year.",
+    "note": "The page gives no deadline and no inspection rule. It does not say whether a mail-forwarding address is enough.",
+    "source": {
+     "url": "https://dmv.sc.gov/vehicle-owners/moving-to-sc",
+     "publisher": "South Carolina Department of Motor Vehicles",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": "Most motorized boats and outboard motors of 5 hp or more must be titled with the Department of Natural Resources. Casual excise (use) tax is 5%, capped at $500. County property tax applies: pay it before titling a boat that was ever registered in the state, or it is billed after titling for a boat bought out of state. After purchase, a boat may be used for 60 days on the temporary certificate.",
+    "note": "The page gives no fee amounts.",
+    "source": {
+     "url": "https://www.dnr.sc.gov/boating/Titling_and_Registration/index.html",
+     "publisher": "South Carolina Department of Natural Resources",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "voter_registration_nomad": {
+    "value": "No for a mail address. You must register at the address where you reside (S.C. Code 7-1-25). A P.O. box can be given for mailing and contact only (the page says this for students on campus).",
+    "note": "The page does not address homeless voters or people with no fixed address; it refers them to the county board.",
+    "source": {
+     "url": "https://scvotes.gov/voters/register-to-vote/",
+     "publisher": "South Carolina Election Commission",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-TN": {
+   "domicile_declaration": {
+    "value": null,
+    "note": "Searched Tennessee state sites; found no page about a filing to declare domicile."
+   },
+   "voter_registration_nomad": {
+    "value": "Yes. A homeless person does not need a traditional address: they describe where they usually stay or return to (a shelter or a spot such as a street corner) well enough for the election commission to assign a precinct (T.C.A. 2-2-122). Registering by mail needs a mailing address where they can receive mail: a shelter, a friend or family member, or General Delivery (absentee ballots cannot go to General Delivery).",
+    "source": {
+     "url": "https://sos.tn.gov/elections/faqs/where-do-homeless-persons-register-to-vote",
+     "publisher": "Tennessee Secretary of State",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-TX": {
+   "domicile_declaration": {
+    "value": null,
+    "note": "Searched Texas state sites; found no page about a filing to declare domicile (only DPS and Secretary of State residency forms for driver licenses and voters)."
+   }
+  },
+  "US-VA": {
+   "aircraft_tax_registration": {
+    "value": "Aircraft owned by a Virginia resident must be registered with the Department of Aviation (also aircraft of non-residents kept in Virginia 90 non-consecutive days in 12 months). Noncommercial fee $30 for 1 year, $55 for 2 years, $70 for 3 years. A first registration is not issued unless Virginia aircraft sales and use tax (or similar tax paid to another state) was paid. Operating an unregistered aircraft is a Class 1 misdemeanor.",
+    "source": {
+     "url": "https://doav.virginia.gov/aircraft-registration/",
+     "publisher": "Virginia Department of Aviation",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Searched Virginia state sites; results were tax rulings and the in-state tuition domicile statute (23.1-502), not opened. No filing to declare domicile was found."
+   },
+   "homestead_protection": {
+    "value": null,
+    "note": "The search for Virginia homestead (Title 34) was not run (search budget ran out). Not read."
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "No trust statute page was opened for this state."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Title within 30 days of moving to Virginia, then register at a DMV customer service center within 30 days. Get Virginia insurance first. The vehicle must pass the annual safety inspection; an emissions inspection is needed in listed Northern Virginia and other localities unless a valid certificate from the last 12 months exists.",
+    "note": "The page does not list documents or proof of address, and does not say whether a mail-forwarding address is enough.",
+    "source": {
+     "url": "https://www.dmv.virginia.gov/moving/new-virginia",
+     "publisher": "Virginia Department of Motor Vehicles",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": "All motorboats need a Certificate of Title and Certificate of Number (registration); sailboats over 18 ft need a title. Buyers pay a 2% watercraft sales tax on the price of the boat and motor, maximum $2,000, when they title it (dealers excepted).",
+    "note": "The page does not mention use tax or how out-of-state boats are treated.",
+    "source": {
+     "url": "https://dwr.virginia.gov/boating/registration/laws/",
+     "publisher": "Virginia Department of Wildlife Resources",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "voter_registration_nomad": {
+    "value": "A person with no permanent address describes the actual physical dwelling place on the application, with enough detail for the registrar to assign a precinct, and may give a mailing address for election mail. A mailing service or business office address cannot be the residence address (unless the applicant lives there). P.O. boxes are accepted only when mail cannot be received at the residence address.",
+    "as_of": "2024-08",
+    "source": {
+     "url": "https://www.elections.virginia.gov/media/grebhandbook/2024-updates/6_Voter_-Registration_2024_FINAL.pdf",
+     "publisher": "Virginia Department of Elections (General Registrar and Electoral Board Handbook, chapter 6, August 2024)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-WV": {
+   "aircraft_tax_registration": {
+    "value": "State sales tax 6% plus 0-1% local tax. The casual-sale rule and trade-in value are allowed; the fly-away rule is not. Personal property tax based on the county. The page does not say whether the state requires aircraft registration.",
+    "note": "Aggregator (AOPA state page), used as a fallback; metadata date 2016, no visible update date. An AOPA news item (2020) on a West Virginia fly-away exemption appeared in search results; it was not opened, so this value may be out of date. Its 'Aircraft Registration Fee' row reads 'No'.",
+    "source": {
+     "url": "https://www.aopa.org/advocacy/state-advocacy/west-virginia",
+     "publisher": "Aircraft Owners and Pilots Association",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Searched West Virginia state sites; results were income tax forms, not opened. No filing to declare domicile was found."
+   },
+   "homestead_protection": {
+    "value": null,
+    "note": "The search for West Virginia homestead (38-10-4) was not run (search budget ran out). Not read."
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "No trust statute page was opened for this state."
+   },
+   "vehicle_registration_nomad": {
+    "value": null,
+    "note": "The DMV 'Out-of-State Transfers / New Residents' page was opened; it covers only driver licenses, not vehicle titling or registration. The WV DMV vehicles pages were not opened."
+   },
+   "vessel_tax_registration": {
+    "value": "All motorboats must be titled (since 1 July 1989). Registration runs on a 3-year cycle and cannot be transferred; for motors of 3 hp or 70 lb thrust or more the fee is $30 under 16 ft, $45 for 16 to 25 ft, $60 for 26 to 39 ft, $75 for 40 ft and over (first year; lower in years 2 and 3). An out-of-state title needs form MB-6 and fees; a boat from a registration-only state also needs form DMV-1-B (hull check by a law enforcement officer).",
+    "note": "The page does not mention sales tax on boats.",
+    "source": {
+     "url": "https://dmv.wv.gov/motorboats",
+     "publisher": "West Virginia Division of Motor Vehicles",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "voter_registration_nomad": {
+    "value": "Yes for homeless voters. The application needs a residence address (number and street, or route, city and county). A homeless person with no fixed residence address who resides and remains regularly in the county may use the address of a shelter, assistance center or family member, or another location the county clerk approves. A residence mailing address is requested if different, but an application cannot be rejected for lacking it.",
+    "source": {
+     "url": "https://code.wvlegislature.gov/3-2-5/",
+     "publisher": "West Virginia Legislature (W. Va. Code 3-2-5)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  }
+ }
+}

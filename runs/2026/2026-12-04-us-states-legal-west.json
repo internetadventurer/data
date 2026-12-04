@@ -1,0 +1,494 @@
+{
+ "format": "ia-research/1",
+ "id": "us-states-legal-west",
+ "title": "US states (west): legal criteria",
+ "by": "agent:claude-researcher",
+ "method": "agent",
+ "prompt": "research/PROMPT.md",
+ "date": "2026-12-04",
+ "notes": "Batch group-west, 58 items, 13 states. 32 have a value and 26 are null. Null on purpose: declaration of domicile (all 12 states), trust law (all 8) and boats (6 of 7) were not reached, because the search tool hit its limit for the session before those items were searched. They are gaps, not findings that no rule exists. Where a page shows no date, as_of is the day it was read (2026-12-04). Check first: New Mexico homestead (an undated 2022 legislative handout, status found); Utah homestead (the State Auditor page lists four amounts without labels, so the mapping to primary residence and other property follows the 2019 statute text); the aircraft values, which cover registration and say where tax was not shown. Hawaii vehicle values come from a county page (Kauai); Hawaii registers vehicles by county. Nevada voter value comes from the Washoe County page; the Nevada state pages were not opened.",
+ "values": {
+  "US-AK": {
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "voter_registration_nomad": {
+    "value": "Not on its own. The residence address must be a physical description of where the person lives; a PO box or rural route is not accepted as the residence. Where streets are not used, the applicant may describe the location (a highway and milepost, a harbor and slip number, a village name). A separate mailing address is optional and an out-of-state mailing address is accepted.",
+    "as_of": "2026-12-04",
+    "note": "Read from the Division of Elections registration handbook (form B06); the page shows no date.",
+    "source": {
+     "url": "https://www.elections.alaska.gov/doc/forms/B06.pdf",
+     "publisher": "Alaska Division of Elections",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-AZ": {
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "homestead_protection": {
+    "value": "Equity in one home up to $400,000 (the statute's base figure), adjusted each 1 January for inflation since 2024 (CPI-U, rounded up to the next $100). Open to adults 18 or older who live in Arizona. A house, condominium or cooperative unit, or a mobile home with its land. One homestead per single person or married couple. The statute page does not give the current adjusted figure. A.R.S. 33-1101.",
+    "as_of": "2026-12-04",
+    "note": "Statute text from the Arizona Legislature; the page shows no date.",
+    "source": {
+     "url": "https://azleg.gov/ars/33/01101.htm",
+     "publisher": "Arizona Legislature (A.R.S. 33-1101)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Title and register in person at an MVD office with the out-of-state title (or registration if a lienholder holds the title). An emissions compliance form applies only in the Phoenix and Tucson areas. The pages say nothing about proof of address, a mail-forwarding address or a VIN inspection.",
+    "as_of": "2026-12-04",
+    "note": "From two ADOT MVD pages (the out-of-state vehicles page and the title transfer page); neither shows a date.",
+    "source": {
+     "url": "https://azdot.gov/mvd/services/vehicle-services/title-and-registration/out-state-vehicles",
+     "publisher": "Arizona Department of Transportation, Motor Vehicle Division",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "voter_registration_nomad": {
+    "value": "A mail address alone is not enough. A person with no fixed home must register at one of four addresses: a homeless shelter they return to, a temporary living place (halfway house, transitional housing), the county courthouse of the county where they live, or the post office general delivery that covers where they live. Ballots go to the address on the form. Residence in Arizona for at least 29 days before the election.",
+    "as_of": "2026-12-04",
+    "note": "The page shows no date.",
+    "source": {
+     "url": "https://azcleanelections.gov/how-to-vote/voters-without-an-address",
+     "publisher": "Arizona Secretary of State (Clean Elections, voters without an address)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-CA": {
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "voter_registration_nomad": {
+    "value": "A PO box or business address cannot be the registration address, but can be used to receive mail. The person needs a place where they can be assigned to a precinct: where they spend most of their time (such as a shelter), or cross streets or a park described clearly enough to find the precinct. Register online with a California driver license or ID, or through the county elections office.",
+    "as_of": "2026-12-04",
+    "note": "Secretary of State guidance sheet on homelessness; the page shows no date. It mentions same-day registration for the 2026 election.",
+    "source": {
+     "url": "https://elections.cdn.sos.ca.gov/pdfs/trusted-info/trusted-info-homelessness.pdf",
+     "publisher": "California Secretary of State",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-CO": {
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "voter_registration_nomad": {
+    "value": "Yes, in two parts. The voter registers at a \"home base\", a place they regularly return to and intend to remain (examples: a park, a vacant lot, a shelter). If the home base gets no mail, the voter also names a mailing address where they can regularly get mail, which can be a post office box. The page does not mention mail forwarding.",
+    "as_of": "2026-12-04",
+    "note": "The page shows no date.",
+    "source": {
+     "url": "https://coloradosos.gov/pubs/elections/vote/displacedVoters.html",
+     "publisher": "Colorado Secretary of State",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-HI": {
+   "aircraft_tax_registration": {
+    "value": "State registration with the Department of Transportation is required for all aircraft not exempt under HAR Title 19, Chapter 31.1. One form per aircraft; $10 filing fee; renewal forms are sent at the end of each calendar year. The page does not mention aircraft taxes.",
+    "as_of": "2026-12-04",
+    "note": "The page shows no date. Tax not covered by this page. The Department of Taxation use tax brochure (files.hawaii.gov/tax/legal/brochures/Use_brochure-25.pdf, Appendix I) lists aircraft and vessels bought from a seller subject to the general excise tax as not subject to use tax; sales tax on an aircraft was not checked.",
+    "source": {
+     "url": "https://hidot.hawaii.gov/airports/?p=1559",
+     "publisher": "Hawaii Department of Transportation, Airports Division",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "homestead_protection": {
+    "value": "Capped. One parcel in Hawaii, equity only: $30,000 for the head of a family or a person 65 or older, $20,000 for other individuals. Does not protect against mortgages and other security instruments, federal or state tax liens, county improvement district liens, a lien under HRS 507-42, or liens recorded before the owner acquired the property and lived in it. HRS 651-92.",
+    "as_of": "2026-12-04",
+    "note": "Current HRS text on the Hawaii Legislature's site; the page shows no date.",
+    "source": {
+     "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/HRS0651/HRS_0651-0092.htm",
+     "publisher": "Hawaii State Legislature (HRS 651-92)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Registration is by county. In Kauai County an out-of-state vehicle needs: the signed registration application, the last out-of-state registration, the title (or a lienholder's letter), proof of arrival date (bill of lading, shipping receipt or arrival certification), a Hawaii safety inspection certificate (a temporary one within 30 days of arrival), and a stamped G-27 form for vehicles bought out of state. The page does not mention proof of address.",
+    "as_of": "2026-12-04",
+    "note": "County page (Kauai), not a state page; other counties may differ. The page shows no date.",
+    "source": {
+     "url": "https://www.kauai.gov/Government/Departments-Agencies/Finance/Drivers-Licensing-and-Motor-Vehicles/Out-of-State-Vehicles",
+     "publisher": "County of Kauai, Motor Vehicle Registration",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": "Use tax: aircraft or marine vessels acquired by sale or lease from a seller subject to the general excise tax are not subject to use tax. Title and registration are not covered by this source.",
+    "as_of": "2025",
+    "note": "Partial. Appendix I of the Department of Taxation's 2025 use tax brochure. Sales tax, title and registration of boats not found in this run.",
+    "source": {
+     "url": "https://files.hawaii.gov/tax/legal/brochures/Use_brochure-25.pdf",
+     "publisher": "Hawaii Department of Taxation",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "voter_registration_nomad": {
+    "value": "Yes. The residential address can be any identifiable location in the county that describes where the voter physically is; with no street address, cross streets or landmarks are accepted. The mailing address can be a PO box or other mail service, including general delivery. An old address on a Hawaii driver license or ID is still acceptable for identity.",
+    "as_of": "2026-12-04",
+    "note": "Office of Elections page for houseless voters. It lists 2026 deadlines.",
+    "source": {
+     "url": "https://elections.hawaii.gov/?p=11794",
+     "publisher": "State of Hawaii Office of Elections",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-ID": {
+   "aircraft_tax_registration": {
+    "value": "Registration: every aircraft operating in Idaho must be registered with the Transportation Department (Idaho Code 21-114). Fee 3 cents per pound of maximum certified gross weight, at least $20 and at most $600; renewal due 31 December; new or imported aircraft within 30 days. Aircraft that are not airworthy or fly in Idaho under 90 cumulative days a year need not register. Tax: use tax at the sales tax rate on an aircraft kept in Idaho, with credit for tax paid to another state; a nonresident buyer who takes the aircraft out to register elsewhere, will not need to register it in Idaho and keeps it in Idaho no more than 90 days in 12 months can claim an exemption (Form ST-134NR).",
+    "as_of": "2026-12-04",
+    "note": "Registration from the ITD aircraft FAQ (the source below). Tax from the State Tax Commission aircraft page (https://tax.idaho.gov/taxes/sales-use/transportation/aircraft/), which I also read on 2026-12-04. Neither page shows a date.",
+    "source": {
+     "url": "https://itd.idaho.gov/faqs/aircraft-registration/",
+     "publisher": "Idaho Transportation Department",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "homestead_protection": {
+    "value": "Capped at $175,000 (Idaho Code 55-1003; section last amended 2020). The land can be of any size; the cap is on value. The page does not say whether the homestead arises automatically or must be declared.",
+    "as_of": "2026-12-04",
+    "note": "Read from the Idaho Legislature's statute page. Rules on declaring a homestead are in other sections of chapter 10 and were not read.",
+    "source": {
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/Title55/T55CH10/SECT55-1003/",
+     "publisher": "Idaho Legislature (Idaho Code 55-1003)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Title and register within 30 days of moving to Idaho, even if the old registration has not expired. A DMV employee inspects the VIN at the visit. Bring the current title and registration, and Idaho liability insurance is required. The page lists no proof of residency or address for titling a vehicle (proof of residency is for driver licenses).",
+    "as_of": "2026-12-04",
+    "note": "The page does not say whether a mail-forwarding address is enough.",
+    "source": {
+     "url": "https://itd.idaho.gov/guide/new-to-idaho/",
+     "publisher": "Idaho Transportation Department",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "voter_registration_nomad": {
+    "value": "Partly. The registration needs a residence address, or other information that definitely locates the elector's residence (Idaho Code 34-411(1)(b)); a mailing address is separate and only if different. Proof of residence must show the person's name and current Idaho physical address, and a document showing only a PO box does not qualify.",
+    "as_of": "2026-12-04",
+    "note": "Statute page. The statute does not say outright that a street address can be left out.",
+    "source": {
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/title34/t34ch4/sect34-411/",
+     "publisher": "Idaho Legislature (Idaho Code 34-411)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-MT": {
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "homestead_protection": {
+    "value": "Capped by value: $350,000 in 2021, rising 4% every calendar year after 2021 (MCA 70-32-104(3)). The page does not give the amount for 2026.",
+    "as_of": "2023",
+    "note": "Montana Code Annotated 2023 edition; last amended 2021 (Ch. 442). A later session may have changed it; not checked.",
+    "source": {
+     "url": "https://mca.legmt.gov/bills/2024/mca/title_0700/chapter_0320/part_0010/section_0040/0700-0320-0010-0040.html",
+     "publisher": "Montana Legislature (MCA 70-32-104)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "vehicle_registration_nomad": {
+    "value": "New residents must title and register within 60 days of establishing residency. Nonresidents who work in Montana show their out-of-state registration to the County Treasurer and pay the taxes or fees due. The page does not say whether a mail-forwarding address is enough, and does not mention a VIN inspection.",
+    "as_of": "2026-12-04",
+    "note": "The page shows no date.",
+    "source": {
+     "url": "https://mvdmt.gov/vehicle-registration",
+     "publisher": "Montana Motor Vehicle Division",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "The Montana MVD page lists motorboats and sailboats over 12 feet as needing registration, but boat tax and title were not read; left empty."
+   },
+   "voter_registration_nomad": {
+    "value": "The applicant must give an address of residence, a mailing address and previous registration. The residential address or other residential geographic information must be easily verifiable, or the registration may be incomplete. The page does not address PO boxes or people with no street address.",
+    "as_of": "2026-12-04",
+    "note": "Political practices commissioner's voter registration guide; the page shows no date. I did not open MCA 13-2-208 itself.",
+    "source": {
+     "url": "https://politicalpractices.mt.gov/Education-and-Resources/Voter-Registration.pdf",
+     "publisher": "Montana Commissioner of Political Practices",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-NM": {
+   "aircraft_tax_registration": {
+    "value": "Registration: the owner or lessee of an aircraft based or hangared in New Mexico must register it every year before 1 March, and within 15 days of buying, leasing or bringing in an aircraft. Fee set by maximum gross weight under NMSA 64-4-11 (rate table not read). Late fee 10% of the registration fee per month. Tax not read from an official page.",
+    "as_of": "2026-12-04",
+    "note": "Rule 18.11.2 NMAC. For tax, an AOPA page (aggregator, not opened as the source) lists a 5.125% state sales tax plus local tax and no personal property tax on aircraft; check the Taxation and Revenue Department.",
+    "source": {
+     "url": "https://www.srca.nm.gov/parts/title18/18.011.0002.html",
+     "publisher": "New Mexico State Records Center and Archives (18.11.2 NMAC)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "homestead_protection": {
+    "value": "Capped: $60,000 for a single person, $120,000 for a married couple, according to a New Mexico Legislature committee handout. The handout also describes a proposed bill to raise it to $200,000.",
+    "as_of": "2022",
+    "note": "Undated handout (file name suggests 22 August 2022). A 2021 bill text on nmlegis.gov also calls $60,000 the existing figure. The statute (NMSA 42-10-9) was not opened on an official page, and I could not confirm whether the proposal passed. Check before relying on it.",
+    "source": {
+     "url": "https://www.nmlegis.gov/handouts/CCJ%20082222%20Item%201%20Factsheet-2022%20Exemption%20Bill.pdf",
+     "publisher": "New Mexico Legislature (Courts, Corrections and Justice Committee handout)",
+     "status": "found",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "vehicle_registration_nomad": {
+    "value": "Bring the title or ownership document, the odometer reading, proof of insurance and two proofs of New Mexico residency to an MVD field office. A VIN inspection is required for every vehicle coming from another state, usually done by an MVD agent at the office. Emissions and deadlines are not on the page.",
+    "as_of": "2026-12-04",
+    "note": "The page does not say whether a mail-forwarding address counts as proof of residency.",
+    "source": {
+     "url": "https://www.mvd.newmexico.gov/how-do-i-obtain-a-new-mexico-vehicle-title-registration-and-license-plate/",
+     "publisher": "New Mexico Motor Vehicle Division",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "voter_registration_nomad": {
+    "value": "Not on its own. The form asks for the physical street address where the voter lives and, separately, an address for mail; every form must include a mailing address. A person with no street address (rural, non-street or non-traditional place) uses the rural address side of the form and draws a map of the home with nearby landmarks and roads.",
+    "as_of": "2026",
+    "note": "State voter registration form (2026 edition).",
+    "source": {
+     "url": "https://www.sos.nm.gov/wp-content/uploads/2026/07/VoterReg_2026_ENG.pdf",
+     "publisher": "New Mexico Secretary of State",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-NV": {
+   "voter_registration_nomad": {
+    "value": "Yes for the residence: it is where the person actually sleeps or stays, and with no formal address they describe the place with nearby intersections, landmarks or parcel information so the county can place them in a precinct (NRS 293.486). A mailing address is also required, and the page does not say what to use when there is no fixed home.",
+    "as_of": "2026-12-04",
+    "note": "Washoe County Registrar of Voters page, not the Nevada Secretary of State; Nevada state pages were not opened. The page shows no date.",
+    "source": {
+     "url": "https://washoecounty.gov/voters/register/homeless.php",
+     "publisher": "Washoe County Registrar of Voters (Nevada)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-OR": {
+   "aircraft_tax_registration": {
+    "value": "Registration with the Oregon Department of Aviation within 60 days is required for aircraft based in Oregon (owned by residents or nonresidents) and aircraft used commercially in Oregon, and within 60 days of buying, bringing in or returning an aircraft to service (ORS 837.040). Renewed each year on the anniversary of the registration; late renewal has a penalty fee. Fee amounts were not on the page. Tax was not covered by the page.",
+    "as_of": "2026-12-04",
+    "note": "An AOPA page (aggregator, read) lists no sales tax, no personal property tax on aircraft and a tiered registration fee; not checked against Oregon tax authorities.",
+    "source": {
+     "url": "https://oregon.gov/aviation/Pages/HOME/Registration-Renewal.aspx",
+     "publisher": "Oregon Department of Aviation",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "homestead_protection": {
+    "value": "Capped and indexed. From 1 July 2026 to 1 July 2027: $158,300 for a single judgment debtor, $316,700 for two or more in one household. It applies without the debtor claiming it and covers the owner's actual home. For child support, spousal support and money awards that include restitution the figures are $40,000 and $50,000. ORS 18.395.",
+    "as_of": "2026-07-01",
+    "note": "Amounts from the Judicial Department table. The conditions and the support figures come from ORS 18.395 on oregon.public.law (an aggregator I also read; it was current through the 2025 edition).",
+    "source": {
+     "url": "https://www.courts.oregon.gov/Documents/Homestead-Garnishment-Exemption-Adjustments-Table.pdf",
+     "publisher": "Oregon Judicial Department",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "vehicle_registration_nomad": {
+    "value": "To register, a person must be a resident of or domiciled in Oregon. The application can list an Oregon situs address where the vehicle is kept; if only an out-of-state residence address is given, DMV may ask for proof of residency or domicile (form 7182). A VIN inspection ($9) is required for an out-of-state title. A DEQ emissions test applies in the Portland and Medford areas. Title within 30 days of sale to avoid a late fee.",
+    "as_of": "2026-12-04",
+    "note": "The page does not say whether a mail-forwarding address is enough. It shows no date.",
+    "source": {
+     "url": "https://www.oregon.gov/odot/dmv/pages/vehicle/titlereg.aspx?vm=r",
+     "publisher": "Oregon DMV",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "voter_registration_nomad": {
+    "value": "Yes. The residence can be any definable location in the county that describes where the person physically is (a shelter, park or motor home). The mailing address can be the county clerk's office.",
+    "as_of": "2026-12-04",
+    "note": "Secretary of State page on voters without a permanent address; it shows no date.",
+    "source": {
+     "url": "https://sos.oregon.gov/voting/Pages/homeless-confidential.aspx",
+     "publisher": "Oregon Secretary of State",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-UT": {
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "homestead_protection": {
+    "value": "Capped and indexed each year. 2025 amounts: $52,400 for an individual's primary residence ($104,700 per household) and $6,200 for other property ($12,500 per household). Utah Code 78B-5-503.",
+    "as_of": "2025",
+    "note": "The State Auditor's page lists the four amounts by statute subsection without labels. The pairing follows the 2019 statute text on le.utah.gov, which sets $42,000 and $84,000 for a primary residence and $5,000 and $10,000 for other property. The 2026 amounts were not found.",
+    "source": {
+     "url": "https://auditor.at.utah.gov/wp-content/uploads/2025/01/Homestead-Exemption-Value-2025Final.pdf",
+     "publisher": "Utah State Auditor",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "vehicle_registration_nomad": {
+    "value": "New residents have 60 days to transfer title and registration. Even-year models take an emissions test in even years and odd-year models in odd years, where required; a 30-day temporary permit costs $6. The page lists no proof of address and does not mention a VIN inspection; it points to other pages for both. Address changes can be made online, by phone or at a DMV office.",
+    "as_of": "2026-12-04",
+    "note": "The page does not say whether a mail-forwarding address is enough.",
+    "source": {
+     "url": "https://dmv.utah.gov/register/registering-your-vehicle/",
+     "publisher": "Utah Division of Motor Vehicles",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   },
+   "vessel_tax_registration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "voter_registration_nomad": {
+    "value": "Unclear from the form. The form asks for a residential address with no PO boxes, and has a separate field for a mailing address or PO box (needed to get a mail ballot somewhere other than home). It gives no instructions for people with no street address and points to the county clerk or the Lieutenant Governor's office (801-538-1041).",
+    "as_of": "2026-12-04",
+    "note": "State of Utah voter registration form. The Lieutenant Governor's registration page did not address the question.",
+    "source": {
+     "url": "https://vote.utah.gov/wp-content/uploads/2024/01/State-of-Utah-Voter-Registration-Form.pdf",
+     "publisher": "Utah Office of the Lieutenant Governor (Elections)",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-WA": {
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "trust_friendly": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "voter_registration_nomad": {
+    "value": "Yes, with a map location and a mailing address. A person may not be disqualified for lacking a traditional residential address. The registration needs a narrative description of where they reside or spend most of their time (a park, bridge or intersection), which staff pin on the map. A valid mailing address is required: a traditional one or General Delivery at a named post office. Without one a verification notice goes to the described location and the voter has 45 days to respond.",
+    "as_of": "2025-07-17",
+    "note": "Elections Clearinghouse Notice 25-06 of 17 July 2025, which replaced notice 19-04.",
+    "source": {
+     "url": "https://www.sos.wa.gov/sites/default/files/2025-07/25-06%20Voters%20without%20Traditional%20Residential%20Addresses.pdf",
+     "publisher": "Washington Secretary of State",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  },
+  "US-WY": {
+   "domicile_declaration": {
+    "value": null,
+    "note": "Not searched in this run (search limit reached); left empty rather than guessed."
+   },
+   "voter_registration_nomad": {
+    "value": "Not shown. The voter must be a bona fide Wyoming resident for 30 days before the election and give proof of residency with a Wyoming address. With none of the listed documents, the applicant may sign an attestation of residency, or give a letter on letterhead from a social service agency verifying homelessness and attesting to residence. The guide does not say whether a PO box or separate mailing address is accepted.",
+    "as_of": "2026",
+    "note": "Secretary of State 2026 voter guide.",
+    "source": {
+     "url": "https://sos.wyo.gov/Elections/Docs/2026/2026_Voter_Guide.pdf",
+     "publisher": "Wyoming Secretary of State",
+     "status": "read",
+     "checked": "2026-12-04"
+    }
+   }
+  }
+ }
+}

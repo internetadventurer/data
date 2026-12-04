@@ -12,9 +12,9 @@ Read: the research opened the page and it shows the value. Found: weaker evidenc
 | sales_tax_avg_local_rate | region | 51 | 51 | 0 | 0 |
 | property_tax_effective_rate | region | 51 | 50 | 0 | 1 |
 | local_income_tax | metro | 25 | 25 | 0 | 0 |
-| homestead_protection | region | 51 | 13 | 0 | 38 |
+| homestead_protection | region | 51 | 43 | 2 | 6 |
 | domicile_declaration | region | 51 | 4 | 0 | 47 |
-| trust_friendly | region | 51 | 11 | 0 | 40 |
+| trust_friendly | region | 51 | 20 | 0 | 31 |
 | llc_formation_fee | region | 51 | 51 | 0 | 0 |
 | llc_annual_fee | region | 51 | 51 | 0 | 0 |
 | corporate_formation_fee | region | 51 | 51 | 0 | 0 |
@@ -26,10 +26,10 @@ Read: the research opened the page and it shows the value. Found: weaker evidenc
 | minimum_wage_state | region | 51 | 51 | 0 | 0 |
 | unemployment_insurance_wage_base | region | 51 | 51 | 0 | 0 |
 | noncompete_enforceability | region | 51 | 51 | 0 | 0 |
-| vehicle_registration_nomad | region | 51 | 13 | 0 | 38 |
-| voter_registration_nomad | region | 51 | 4 | 0 | 47 |
-| vessel_tax_registration | region | 51 | 13 | 0 | 38 |
-| aircraft_tax_registration | region | 51 | 16 | 0 | 35 |
+| vehicle_registration_nomad | region | 51 | 36 | 1 | 14 |
+| voter_registration_nomad | region | 51 | 41 | 1 | 9 |
+| vessel_tax_registration | region | 51 | 36 | 0 | 15 |
+| aircraft_tax_registration | region | 51 | 44 | 2 | 5 |
 | large_hub_airports | region | 51 | 51 | 0 | 0 |
 | large_hub_airports | metro | 25 | 25 | 0 | 0 |
 | rpp_all_items | region | 51 | 51 | 0 | 0 |
@@ -64,4 +64,4 @@ Read: the research opened the page and it shows the value. Found: weaker evidenc
 | us_national_parks | region | 51 | 0 | 51 | 0 |
 | us_world_heritage_sites | region | 51 | 0 | 51 | 0 |
 
-In all: 1724 read, 102 found, 992 missing.
+In all: 1874 read, 108 found, 836 missing.
