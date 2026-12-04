@@ -6,7 +6,7 @@ and no secrets. Internet Adventurer is a personal project of Dustin Whittle, wit
 ## Reporting a problem
 
 Report a vulnerability privately: use **Report a vulnerability** on this repository's Security tab (GitHub private
-vulnerability reporting), or email help@internetadventurer.com with "security" in the subject. Please don't open a public issue.
+vulnerability reporting), or email privacy@internetadventurer.com with "security" in the subject. Please don't open a public issue.
 
 - We acknowledge within 7 days and aim to fix within 90 days, then publish an advisory that credits you, if you'd like.
 - In scope: this repository's code, the build and release (`dist/`), the check gates (`.githooks/`, `.claude/hooks/`),
