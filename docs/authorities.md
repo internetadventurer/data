@@ -72,7 +72,7 @@ council), `special_district`, `international`.
 
 | Group | Topics |
 | --- | --- |
-| Identity and civil | `birth_records`, `death_records`, `marriage`, `id_card`, `passport`, `name_change`, `immigration_visas`, `voter_registration`, `census` |
+| Identity and civil | `birth_records`, `death_records`, `marriage`, `id_card`, `passport`, `name_change`, `immigration_visas`, `voter_registration`, `elections`, `census` |
 | Tax | `income_tax`, `corporate_tax`, `sales_tax`, `vat`, `property_tax`, `property_appraisal`, `payroll_tax`, `customs`, `tourist_tax`, `vehicle_tax` |
 | Business | `company_registration`, `business_license`, `trade_name`, `professional_license`, `securities`, `banking`, `insurance`, `consumer_protection`, `competition`, `data_protection`, `employment`, `workplace_safety`, `trademarks_patents` |
 | Property and building | `land_records`, `building_permit`, `zoning`, `code_enforcement`, `short_term_rental` |
@@ -81,7 +81,7 @@ council), `special_district`, `international`.
 | Air | `pilot_license`, `aircraft_registration`, `drone`, `airspace`, `airports` |
 | Arms and hunting | `firearm_license`, `firearm_purchase`, `hunting_license` |
 | Communications | `spectrum_license`, `broadcast`, `amateur_radio`, `telecom` |
-| Utilities | `electricity`, `water`, `sewer`, `gas`, `trash`, `internet` |
+| Utilities | `electricity`, `water`, `sewer`, `gas`, `trash`, `internet`, `postal` |
 | Safety and justice | `police`, `fire`, `emergency`, `emergency_management`, `courts`, `legal_aid`, `prosecution` |
 | Health and environment | `public_health`, `medical_license`, `food_safety`, `environmental_permits`, `wildlife`, `parks` |
 | Education | `schools`, `higher_education` |

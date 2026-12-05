@@ -80,6 +80,229 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-nps",
+   "name": "National Park Service",
+   "kind": "agency",
+   "level": "national",
+   "jurisdiction": "us",
+   "website": "https://www.nps.gov",
+   "summary": "A bureau of the U.S. Department of the Interior. It preserves the natural and cultural resources and values of the National Park System.",
+   "sources": [
+    {
+     "url": "https://www.nps.gov/aboutus/our-organization.htm",
+     "title": "NPS: Our Organization"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "us-cvb",
+   "name": "Central Violations Bureau",
+   "kind": "court",
+   "level": "national",
+   "jurisdiction": "us",
+   "website": "https://www.cvb.uscourts.gov",
+   "summary": "A national center of the U.S. federal courts. It processes tickets (violation notices) for offences on federal property, such as national parks and military bases.",
+   "contact": {
+    "phone": "+1 800 827 2982",
+    "email": "info@cvb.uscourts.gov",
+    "address": "P.O. Box 780549, San Antonio, TX 78278-0549",
+    "hours": "Monday to Friday, 9 a.m. to 5 p.m. Central; closed noon to 1 p.m."
+   },
+   "digital": [
+    {
+     "name": "Pay a federal ticket online",
+     "kind": "portal",
+     "url": "https://www.cvb.uscourts.gov/pay-ticket/online-payment-federal-tickets",
+     "notes": "Payment is taken through Pay.gov. You need the CVB location code, the violation number and the amount."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.cvb.uscourts.gov/",
+     "title": "CVB: Home"
+    },
+    {
+     "url": "https://www.cvb.uscourts.gov/pay-ticket",
+     "title": "CVB: Pay your ticket"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "us-courts-ao",
+   "name": "Administrative Office of the U.S. Courts",
+   "kind": "agency",
+   "level": "national",
+   "jurisdiction": "us",
+   "website": "https://www.uscourts.gov",
+   "summary": "Runs uscourts.gov and its Federal Court Finder. It gives no case information or legal advice: for a case, contact the local federal court.",
+   "contact": {
+    "phone": "+1 202 502 2600"
+   },
+   "sources": [
+    {
+     "url": "https://www.uscourts.gov/",
+     "title": "United States Courts: Home"
+    },
+    {
+     "url": "https://www.uscourts.gov/contact-us",
+     "title": "United States Courts: Contact us"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "us-ftc",
+   "name": "Federal Trade Commission",
+   "kind": "regulator",
+   "level": "national",
+   "jurisdiction": "us",
+   "website": "https://www.ftc.gov",
+   "summary": "The federal consumer protection agency. It takes reports of scams, fraud and bad business practices at ReportFraud.ftc.gov.",
+   "digital": [
+    {
+     "name": "ReportFraud.ftc.gov",
+     "kind": "portal",
+     "url": "https://reportfraud.ftc.gov/",
+     "notes": "On 2026-12-05 the site showed a shutdown notice: the service resumes when funding is restored."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ftc.gov/media/how-report-fraud-reportfraudftcgov",
+     "title": "FTC: How to report fraud at ReportFraud.ftc.gov"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "us-cfpb",
+   "name": "Consumer Financial Protection Bureau",
+   "kind": "regulator",
+   "level": "national",
+   "jurisdiction": "us",
+   "website": "https://www.consumerfinance.gov",
+   "summary": "The federal regulator for consumer financial products. It takes complaints about them and sends each one to the company.",
+   "contact": {
+    "phone": "+1 855 411 2372",
+    "address": "Consumer Financial Protection Bureau, PO Box 27170, Washington, DC 20038",
+    "hours": "9 a.m. to 6 p.m. ET, Monday to Friday, except federal holidays"
+   },
+   "digital": [
+    {
+     "name": "Submit a complaint",
+     "kind": "portal",
+     "url": "https://www.consumerfinance.gov/complaint/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.consumerfinance.gov/complaint/",
+     "title": "CFPB: Submit a complaint"
+    },
+    {
+     "url": "https://www.consumerfinance.gov/about-us/contact-us/",
+     "title": "CFPB: Contact us"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "us-usps",
+   "name": "United States Postal Service",
+   "kind": "agency",
+   "level": "national",
+   "jurisdiction": "us",
+   "website": "https://www.usps.com",
+   "summary": "The national postal service. It takes complaints by phone, online and at local post offices, and claims for insured mail that was lost or damaged.",
+   "contact": {
+    "phone": "+1 800 275 8777"
+   },
+   "digital": [
+    {
+     "name": "Online claims",
+     "kind": "portal",
+     "url": "https://onlineclaims.usps.com/OICWeb/",
+     "notes": "Needs a USPS.com account."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://usa.gov/postal-service-complaints",
+     "title": "USA.gov: How to file a U.S. Postal Service complaint"
+    },
+    {
+     "url": "https://www.usps.com/help/claims.htm",
+     "title": "USPS: File a USPS Claim: Domestic"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "us-prc",
+   "name": "Postal Regulatory Commission",
+   "kind": "regulator",
+   "level": "national",
+   "jurisdiction": "us",
+   "website": "https://www.prc.gov",
+   "summary": "Regulates the Postal Service. It takes comments and complaints about changes such as postage rates, and records mail service inquiries.",
+   "contact": {
+    "phone": "+1 202 789 6800",
+    "address": "901 New York Avenue NW, Suite 200, Washington, DC 20268-0001"
+   },
+   "sources": [
+    {
+     "url": "https://www.prc.gov/contact",
+     "title": "PRC: Contact us"
+    },
+    {
+     "url": "https://prc.gov/consumer-assistance",
+     "title": "PRC: Consumer Assistance"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "us-eac",
+   "name": "U.S. Election Assistance Commission",
+   "kind": "agency",
+   "level": "national",
+   "jurisdiction": "us",
+   "website": "https://www.eac.gov",
+   "summary": "An independent, bipartisan commission set up by the Help America Vote Act of 2002. It helps election officials run elections and maintains the national mail voter registration form.",
+   "sources": [
+    {
+     "url": "https://www.eac.gov/about",
+     "title": "EAC: About the EAC"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "us-dos",
+   "name": "U.S. Department of State",
+   "kind": "agency",
+   "level": "national",
+   "jurisdiction": "us",
+   "website": "https://travel.state.gov",
+   "summary": "Issues U.S. passports. The National Passport Information Center answers questions about applications.",
+   "contact": {
+    "phone": "+1 877 487 2778"
+   },
+   "sources": [
+    {
+     "url": "https://travel.state.gov/en/passports/renew-replace/online.html",
+     "title": "State Department: Renew your passport online"
+    },
+    {
+     "url": "https://travel.state.gov/en/passports/apply/help.html",
+     "title": "State Department: Passport application help"
+    }
+   ],
+   "checked": "2026-12-05"
   }
  ],
  "responsibilities": [
@@ -134,6 +357,213 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-nps",
+   "topic": "parks",
+   "audience": [
+    "person"
+   ],
+   "what": "Runs the National Park System.",
+   "url": "https://www.nps.gov/aboutus/our-organization.htm",
+   "sources": [
+    {
+     "url": "https://www.nps.gov/aboutus/our-organization.htm",
+     "title": "NPS: Our Organization"
+    }
+   ],
+   "checked": "2026-12-05",
+   "how": "A ticket received in a national park is handled by the Central Violations Bureau (us-cvb), not the NPS."
+  },
+  {
+   "authority": "us-cvb",
+   "topic": "parks",
+   "audience": [
+    "person"
+   ],
+   "what": "Processes tickets for offences on federal property, such as national parks.",
+   "how": "Pay the amount on the ticket online through Pay.gov, or mail a check or money order with your location code and violation number. Paying ends the case, and you give up the right to contest it. To contest, appear in court at the time and place on the ticket. If Box A is checked you must appear. If the ticket has no court date, a Notice to Appear comes about four weeks before court; call if none arrives within 60 days. Payment must be received on or before the court date. No page gives a number of days.",
+   "url": "https://www.cvb.uscourts.gov/my-options",
+   "fees": "If you plead guilty or are convicted, the court may add a special assessment of $5, $10 or $25 per offence.",
+   "sources": [
+    {
+     "url": "https://www.cvb.uscourts.gov/my-options",
+     "title": "CVB: My options"
+    },
+    {
+     "url": "https://www.cvb.uscourts.gov/help/when-my-payment-due",
+     "title": "CVB: When is my payment due?"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-cvb",
+   "topic": "traffic",
+   "audience": [
+    "person"
+   ],
+   "what": "Processes federal tickets for moving offences, such as speeding, on federal property.",
+   "how": "Pay online or by mail before the court date, or appear in court to contest. Paid tickets for moving offences are reported, and can affect your licence. To ask about a driving course, don't pay: call +1 800 827 2982. The pages name speeding as a moving offence, and national parks as federal property they cover, but not both in one sentence. Points are set by your state.",
+   "url": "https://www.cvb.uscourts.gov/pay-ticket/help-frequently-asked-questions",
+   "sources": [
+    {
+     "url": "https://www.cvb.uscourts.gov/pay-ticket/help-frequently-asked-questions",
+     "title": "CVB: Frequently asked questions"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-courts-ao",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Publishes the Federal Court Finder, with each federal court's address and phone.",
+   "how": "Use Find a Federal Court on uscourts.gov, by address, city, state or ZIP code. For a case, contact that court directly. The finder blocks automated access; its search fields were read from the home page.",
+   "url": "https://www.uscourts.gov/federal-court-finder/find",
+   "sources": [
+    {
+     "url": "https://www.uscourts.gov/",
+     "title": "United States Courts: Home"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-ftc",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Takes reports of scams, fraud and bad business practices, to build cases and warn others.",
+   "how": "Go to ReportFraud.ftc.gov and choose Report Now. Say what happened; contact details are optional. You get a report number and next steps. The FTC doesn't say it resolves individual reports. On 2026-12-05 the site showed a shutdown notice.",
+   "url": "https://reportfraud.ftc.gov/",
+   "sources": [
+    {
+     "url": "https://www.ftc.gov/media/how-report-fraud-reportfraudftcgov",
+     "title": "FTC: How to report fraud at ReportFraud.ftc.gov"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-cfpb",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Takes complaints about bank accounts, credit cards, credit reports, debt collection, mortgages, student loans and car loans, and sends them to the company.",
+   "how": "Submit online at consumerfinance.gov/complaint, or call +1 855 411 2372. Most companies respond within 15 days; some final responses take 60 days.",
+   "url": "https://www.consumerfinance.gov/complaint/",
+   "sources": [
+    {
+     "url": "https://www.consumerfinance.gov/complaint/",
+     "title": "CFPB: Submit a complaint"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-usps",
+   "topic": "postal",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Takes complaints about mail service, and claims for insured mail that was lost, damaged or missing contents.",
+   "how": "For a complaint, call 1-800-ASK-USPS, use the Email Us form, or ask the station manager at your post office. For a claim, file online with a USPS.com account. Damaged items or missing contents: no later than 60 days after mailing. Lost Priority Mail Express: 7 to 60 days after mailing; lost Priority Mail or Ground Advantage: 15 to 60 days.",
+   "url": "https://www.usps.com/help/claims.htm",
+   "sources": [
+    {
+     "url": "https://usa.gov/postal-service-complaints",
+     "title": "USA.gov: How to file a U.S. Postal Service complaint"
+    },
+    {
+     "url": "https://www.usps.com/help/claims.htm",
+     "title": "USPS: File a USPS Claim: Domestic"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-prc",
+   "topic": "postal",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Takes comments and complaints about Postal Service changes, such as postage rates, and records mail service inquiries.",
+   "how": "Use the PRC contact form. A service inquiry may be sent to the Postal Service, which responds within 45 days. For a local problem, call 1-800-ASK-USPS first.",
+   "url": "https://www.prc.gov/contact",
+   "sources": [
+    {
+     "url": "https://www.prc.gov/contact",
+     "title": "PRC: Contact us"
+    },
+    {
+     "url": "https://prc.gov/consumer-assistance",
+     "title": "PRC: Consumer Assistance"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-eac",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Maintains the national mail voter registration form and sends people to Vote.gov. States register voters.",
+   "how": "On Vote.gov, pick your state or territory; each sets its own rules and deadline. Your state or local election office registers you.",
+   "url": "https://vote.gov/register",
+   "sources": [
+    {
+     "url": "https://vote.gov/register",
+     "title": "Vote.gov: Register to vote"
+    },
+    {
+     "url": "https://www.eac.gov/about",
+     "title": "EAC: About the EAC"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-eac",
+   "topic": "elections",
+   "audience": [
+    "person"
+   ],
+   "what": "Helps election officials run elections, sets voluntary voting system guidelines and certifies voting systems.",
+   "url": "https://www.eac.gov/about",
+   "sources": [
+    {
+     "url": "https://www.eac.gov/about",
+     "title": "EAC: About the EAC"
+    }
+   ],
+   "checked": "2026-12-05",
+   "how": "The EAC doesn't run elections."
+  },
+  {
+   "authority": "us-dos",
+   "topic": "passport",
+   "audience": [
+    "person"
+   ],
+   "what": "Issues U.S. passport books and cards.",
+   "how": "Apply at an acceptance facility with form DS-11 for a first passport. Renew by mail with form DS-82, or online at opr.travel.state.gov if you are eligible. Questions: +1 877 487 2778. Fees and processing times weren't confirmed.",
+   "url": "https://travel.state.gov/en/passports/renew-replace/online.html",
+   "sources": [
+    {
+     "url": "https://travel.state.gov/en/passports/renew-replace/online.html",
+     "title": "State Department: Renew your passport online"
+    }
+   ],
+   "checked": "2026-12-05"
   }
  ]
 }

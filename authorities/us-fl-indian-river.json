@@ -1079,6 +1079,45 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-indian-river-clerk",
+   "topic": "traffic",
+   "audience": [
+    "person"
+   ],
+   "what": "The Clerk's Traffic Department handles every traffic ticket issued in Indian River County.",
+   "how": "Pay online, by phone at 1-877-794-0052, at the Courthouse (2000 16th Avenue, Room 105, Vero Beach) or by mail. To contest, file a Plea of Not Guilty and Request for Hearing within 30 calendar days of the ticket.",
+   "url": "https://indianriverclerk.com/court-services/traffic/",
+   "fees": "After 30 days, a $23 late fee. A payment plan needs 10% down plus a $25 fee. Cards carry a 3.5% fee. Licence reinstatement is $60, if eligible.",
+   "sources": [
+    {
+     "url": "https://indianriverclerk.com/court-services/traffic/",
+     "title": "Indian River County Clerk: Traffic"
+    },
+    {
+     "url": "https://indianriverclerk.com/faqs/",
+     "title": "Indian River County Clerk: FAQs"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-fl-indian-river-supervisor-of-elections",
+   "topic": "elections",
+   "audience": [
+    "person"
+   ],
+   "what": "Runs elections in the county and lists the next one.",
+   "how": "The Upcoming Elections page gives the registration deadline, early voting days, mail ballot deadline and election day.",
+   "url": "https://voteindianriver.gov/election_information/upcoming_elections.php",
+   "sources": [
+    {
+     "url": "https://voteindianriver.gov/election_information/upcoming_elections.php",
+     "title": "Indian River County Supervisor of Elections: Upcoming elections"
+    }
+   ],
+   "checked": "2026-12-05"
   }
  ],
  "rates": [

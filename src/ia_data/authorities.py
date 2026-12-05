@@ -18,7 +18,7 @@ KINDS = ("legislature", "executive", "agency", "regulator", "court", "registry",
          "utility", "provider", "district", "elected_office", "association", "ombudsman")
 TOPICS: dict[str, list[str]] = {
     "Identity and civil": ["birth_records", "death_records", "marriage", "id_card", "passport", "name_change",
-                           "immigration_visas", "residency", "citizenship", "voter_registration", "census"],
+                           "immigration_visas", "residency", "citizenship", "voter_registration", "elections", "census"],
     "Tax": ["income_tax", "corporate_tax", "sales_tax", "vat", "property_tax", "property_appraisal", "payroll_tax",
             "customs", "tourist_tax", "vehicle_tax"],
     "Business": ["company_registration", "business_license", "trade_name", "professional_license", "securities",
@@ -30,7 +30,7 @@ TOPICS: dict[str, list[str]] = {
     "Air": ["pilot_license", "aircraft_registration", "drone", "airspace", "airports"],
     "Arms and hunting": ["firearm_license", "firearm_purchase", "hunting_license"],
     "Communications": ["spectrum_license", "broadcast", "amateur_radio", "telecom"],
-    "Utilities": ["electricity", "water", "sewer", "gas", "trash", "internet"],
+    "Utilities": ["electricity", "water", "sewer", "gas", "trash", "internet", "postal"],
     "Safety and justice": ["police", "fire", "emergency", "emergency_management", "courts", "legal_aid", "prosecution"],
     "Health and environment": ["public_health", "health_insurance", "medical_license", "food_safety",
                                "environmental_permits", "wildlife", "parks"],

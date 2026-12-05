@@ -311,6 +311,76 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-fl-fdacs",
+   "name": "Florida Department of Agriculture and Consumer Services",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-fl",
+   "website": "https://www.fdacs.gov",
+   "summary": "Runs the state consumer help line and takes complaints about businesses. It may mediate, but can't make a business repair, replace or refund.",
+   "contact": {
+    "phone": "+1 800 435 7352",
+    "hours": "Monday to Friday, 8 a.m. to 5 p.m. Eastern"
+   },
+   "digital": [
+    {
+     "name": "File a complaint",
+     "kind": "form",
+     "url": "https://csapp.fdacs.gov/cspublicapp/Complaints/FileComplaint.aspx"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://contact.fdacs.gov/",
+     "title": "FDACS: Contact"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "us-fl-ag",
+   "name": "Office of the Attorney General of Florida",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-fl",
+   "website": "https://www.myfloridalegal.com",
+   "summary": "The state's chief legal office. Its consumer protection section takes complaints online or by mail.",
+   "contact": {
+    "phone": "+1 866 966 7226",
+    "address": "Office of the Attorney General, PL-01 The Capitol, Tallahassee, FL 32399-1050"
+   },
+   "sources": [
+    {
+     "url": "https://www.myfloridalegal.com/node/1185",
+     "title": "Florida Attorney General: Consumer complaint form"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "us-fl-elections",
+   "name": "Florida Division of Elections",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-fl",
+   "website": "https://dos.fl.gov/elections/",
+   "summary": "Part of the Florida Department of State. Runs online voter registration and publishes state election dates. County Supervisors of Elections run local elections.",
+   "digital": [
+    {
+     "name": "RegisterToVoteFlorida.gov",
+     "kind": "portal",
+     "url": "https://registertovoteflorida.gov"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://dos.fl.gov/elections/for-voters/",
+     "title": "Florida Division of Elections: For voters"
+    }
+   ],
+   "checked": "2026-12-05"
   }
  ],
  "responsibilities": [
@@ -637,6 +707,113 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-fl-driver-licensing",
+   "topic": "traffic",
+   "audience": [
+    "person"
+   ],
+   "what": "Explains your choices after a Florida civil traffic ticket, and keeps points on driver records.",
+   "how": "Within 30 days, tell the clerk of court on the ticket what you choose: pay, take a driver improvement course (18% off and points may be withheld) or ask for a hearing. Paying adds points. Miss the 30 days and you may face extra fines and a suspended licence.",
+   "url": "https://www.flhsmv.gov/traffic",
+   "sources": [
+    {
+     "url": "https://www.flhsmv.gov/traffic",
+     "title": "FLHSMV: Traffic citations"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-fl-fdacs",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Takes consumer complaints about businesses. It may mediate, but can't force a refund.",
+   "how": "File online, or call 1-800-HELP-FLA (1-800-435-7352); in Spanish 1-800-FL-AYUDA. Monday to Friday, 8 a.m. to 5 p.m. Eastern.",
+   "url": "https://csapp.fdacs.gov/cspublicapp/Complaints/FileComplaint.aspx",
+   "sources": [
+    {
+     "url": "https://csapp.fdacs.gov/cspublicapp/Complaints/FileComplaint.aspx",
+     "title": "FDACS: File a complaint"
+    },
+    {
+     "url": "https://contact.fdacs.gov/",
+     "title": "FDACS: Contact"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-fl-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Takes consumer complaints, including price gouging.",
+   "how": "Use the online form, or mail the printed form with copies (not originals) to PL-01 The Capitol, Tallahassee, FL 32399-1050. Toll free within Florida: 1-866-9-NO-SCAM.",
+   "url": "https://www.myfloridalegal.com/node/1185",
+   "sources": [
+    {
+     "url": "https://www.myfloridalegal.com/node/1185",
+     "title": "Florida Attorney General: Consumer complaint form"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-fl-dbpr",
+   "topic": "business_license",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Takes complaints about a business it licenses, or one working without a licence.",
+   "how": "Pick the business type on the File a Complaint page; most link to the online form. Not listed? Call (850) 487-1395.",
+   "url": "https://www2.myfloridalicense.com/consumer-services/file-a-complaint/",
+   "sources": [
+    {
+     "url": "https://www2.myfloridalicense.com/consumer-services/file-a-complaint/",
+     "title": "Florida DBPR: File a complaint"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-fl-elections",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Runs Florida's online voter registration. You must be a U.S. citizen, a Florida resident and 18; you can pre-register at 16.",
+   "how": "Register at RegisterToVoteFlorida.gov, or give paper form DS-DE 39 to your county Supervisor of Elections. The deadline is 29 days before the election.",
+   "url": "https://dos.fl.gov/elections/for-voters/voter-registration/register-to-vote-or-update-your-information/",
+   "sources": [
+    {
+     "url": "https://dos.fl.gov/elections/for-voters/voter-registration/register-to-vote-or-update-your-information/",
+     "title": "Florida Division of Elections: Register to vote"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-fl-elections",
+   "topic": "elections",
+   "audience": [
+    "person"
+   ],
+   "what": "Publishes the dates of state primary and general elections.",
+   "how": "See the Election Dates page. For local dates, ask your county Supervisor of Elections.",
+   "url": "https://dos.fl.gov/elections/for-voters/election-dates/",
+   "sources": [
+    {
+     "url": "https://dos.fl.gov/elections/for-voters/election-dates/",
+     "title": "Florida Division of Elections: Election dates"
+    }
+   ],
+   "checked": "2026-12-05"
   }
  ]
 }
