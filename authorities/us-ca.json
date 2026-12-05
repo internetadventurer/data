@@ -314,6 +314,46 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-ag",
+   "name": "California Department of Justice, Office of the Attorney General",
+   "kind": "agency",
+   "level": "state",
+   "jurisdiction": "us-ca",
+   "website": "https://oag.ca.gov",
+   "summary": "The state's chief law officer. Its Public Inquiry Unit takes consumer complaints against businesses no other agency regulates. It can't give legal advice or represent people.",
+   "contact": {
+    "phone": "+1 800 952 5225",
+    "address": "Public Inquiry Unit, P.O. Box 944255, Sacramento, CA 94244-2550"
+   },
+   "sources": [
+    {
+     "url": "https://oag.ca.gov/contact",
+     "title": "California Attorney General: Contact us"
+    },
+    {
+     "url": "https://oag.ca.gov/consumers",
+     "title": "California Attorney General: Protecting consumers"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "us-ca-courts",
+   "name": "Judicial Branch of California, Self-Help Guide",
+   "kind": "court",
+   "level": "state",
+   "jurisdiction": "us-ca",
+   "website": "https://selfhelp.courts.ca.gov",
+   "summary": "The state courts' plain-language guides to traffic tickets, small claims and other cases.",
+   "sources": [
+    {
+     "url": "https://selfhelp.courts.ca.gov/small-claims-california",
+     "title": "California Courts Self-Help Guide: Small claims in California"
+    }
+   ],
+   "checked": "2026-12-05"
   }
  ],
  "responsibilities": [
@@ -544,14 +584,19 @@
     "company"
    ],
    "what": "Licenses professionals through its boards and bureaus and investigates complaints.",
-   "url": "https://www.dca.ca.gov",
+   "url": "https://www.dca.ca.gov/consumers/complaints/consumer.shtml",
    "sources": [
     {
      "url": "https://www.dca.ca.gov/about_us/index.shtml",
      "title": "California Department of Consumer Affairs: About DCA"
+    },
+    {
+     "url": "https://www.dca.ca.gov/consumers/complaints/consumer.shtml",
+     "title": "DCA: To file a complaint against a professional or business"
     }
    ],
-   "checked": "2026-12-03"
+   "checked": "2026-12-05",
+   "how": "On the complaint page, pick the profession or business; you file on that board's or bureau's own site. Main line 800-952-5210; TTY 711."
   },
   {
    "authority": "us-ca-dbw",
@@ -600,6 +645,118 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-ag",
+   "topic": "consumer_protection",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Takes consumer complaints against businesses that no other agency regulates.",
+   "how": "If another agency regulates the business, use the referral table on the page. Otherwise use the Complaint Against Business form online, or mail it to the Public Inquiry Unit, P.O. Box 944255, Sacramento, CA 94244-2550. Toll free: 800-952-5225. The office may refer you elsewhere and can't represent you.",
+   "url": "https://oag.ca.gov/consumers",
+   "sources": [
+    {
+     "url": "https://oag.ca.gov/consumers",
+     "title": "California Attorney General: Protecting consumers"
+    },
+    {
+     "url": "https://oag.ca.gov/contact",
+     "title": "California Attorney General: Contact us"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-ca-driver-licensing",
+   "topic": "traffic",
+   "audience": [
+    "person"
+   ],
+   "what": "Adds points to your driving record for traffic convictions and at-fault collisions.",
+   "how": "Most moving violations, such as speeding, count 1 point; hit and run and DUI count 2. At 4 points in 12 months, 6 in 24 or 8 in 36, the DMV orders a year's probation that includes a six-month suspension, effective 34 days after the order is mailed.",
+   "url": "https://www.dmv.ca.gov/portal/driver-education-and-safety/dmv-safety-guidelines-actions/negligence/negligent-operator-actions/",
+   "sources": [
+    {
+     "url": "https://www.dmv.ca.gov/portal/driver-education-and-safety/dmv-safety-guidelines-actions/negligence/",
+     "title": "California DMV: Driver negligence"
+    },
+    {
+     "url": "https://www.dmv.ca.gov/portal/driver-education-and-safety/dmv-safety-guidelines-actions/negligence/negligent-operator-actions/",
+     "title": "California DMV: Negligent operator actions"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-ca-courts",
+   "topic": "traffic",
+   "audience": [
+    "person"
+   ],
+   "what": "Explains the choices for a traffic ticket: pay (with traffic school if eligible), fix a fix-it ticket, or ask for a trial.",
+   "how": "Your court notice shows the due date; it can take 30 days or more to arrive. Miss it and the court may add up to $100 and a failure-to-appear charge. Finish traffic school in time, if eligible, and the point is hidden from insurers. You can contest at trial in person or by written declaration.",
+   "url": "https://selfhelp.courts.ca.gov/traffic",
+   "sources": [
+    {
+     "url": "https://selfhelp.courts.ca.gov/traffic",
+     "title": "California Courts Self-Help Guide: Guide to traffic tickets"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-ca-courts",
+   "topic": "courts",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Small claims: up to $12,500 for a person, $6,250 for a business.",
+   "how": "Lawyers can advise you but can't represent you in court. If you started the case, you can't appeal a loss.",
+   "url": "https://selfhelp.courts.ca.gov/small-claims-california",
+   "sources": [
+    {
+     "url": "https://selfhelp.courts.ca.gov/small-claims-california",
+     "title": "California Courts Self-Help Guide: Small claims in California"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-ca-sos",
+   "topic": "voter_registration",
+   "audience": [
+    "person"
+   ],
+   "what": "Registers voters statewide: US citizens living in California, 18 or older on Election Day.",
+   "how": "Register online at registertovote.ca.gov, or on a paper form from your county elections office, a library, a DMV office or a post office. The deadline is 15 days before Election Day; after it, register conditionally at your county elections office. Hotline 800-345-VOTE (8683).",
+   "url": "https://www.sos.ca.gov/elections/voter-registration",
+   "sources": [
+    {
+     "url": "https://www.sos.ca.gov/elections/voter-registration",
+     "title": "California Secretary of State: Voter registration"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-ca-sos",
+   "topic": "elections",
+   "audience": [
+    "person"
+   ],
+   "what": "Publishes statewide election dates and deadlines.",
+   "how": "See Election Dates and Resources. On 5 December 2026 it listed no election after 3 November 2026 yet.",
+   "url": "https://www.sos.ca.gov/elections/voting-resources/voting-california/election-dates-and-resources",
+   "sources": [
+    {
+     "url": "https://www.sos.ca.gov/elections/voting-resources/voting-california/election-dates-and-resources",
+     "title": "California Secretary of State: Election dates and resources"
+    }
+   ],
+   "checked": "2026-12-05"
   }
  ]
 }

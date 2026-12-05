@@ -643,6 +643,46 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "us-ca-san-francisco-entertainment-commission",
+   "name": "San Francisco Entertainment Commission",
+   "kind": "regulator",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "website": "https://www.sf.gov/departments--city-administrator--entertainment-commission",
+   "summary": "Permits and regulates entertainment at venues and events; its Enforcement Division handles sound complaints about them.",
+   "contact": {
+    "phone": "+1 628 652 6030",
+    "email": "entertainment.commission@sfgov.org",
+    "address": "49 South Van Ness Avenue, San Francisco, CA 94103"
+   },
+   "sources": [
+    {
+     "url": "https://www.sf.gov/departments--city-administrator--entertainment-commission",
+     "title": "SF.gov: Entertainment Commission"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "us-ca-san-francisco-district-attorney",
+   "name": "San Francisco District Attorney",
+   "kind": "elected_office",
+   "level": "municipality",
+   "jurisdiction": "us-ca-san-francisco",
+   "website": "https://sfdistrictattorney.org",
+   "summary": "The city and county prosecutor. Takes consumer complaints through an online form.",
+   "contact": {
+    "email": "consumer.mediation@sfgov.org"
+   },
+   "sources": [
+    {
+     "url": "https://sfdistrictattorney.org/resources/consumer-complaint-form/",
+     "title": "San Francisco District Attorney: Consumer complaint form"
+    }
+   ],
+   "checked": "2026-12-05"
   }
  ],
  "responsibilities": [
@@ -920,15 +960,20 @@
     "person",
     "company"
    ],
-   "what": "State trial court for San Francisco; case information and e-filing online.",
-   "url": "https://sf.courts.ca.gov",
+   "what": "State trial court for San Francisco; case information and e-filing online. Its Small Claims Division takes claims up to $12,500 for a person and $6,250 for a business.",
+   "url": "https://sf.courts.ca.gov/self-help/small-claims",
    "sources": [
     {
      "url": "https://sf.courts.ca.gov/general-information/locations-contact-information",
      "title": "Superior Court of California, County of San Francisco: Locations and contact information"
+    },
+    {
+     "url": "https://sf.courts.ca.gov/self-help/small-claims",
+     "title": "Superior Court of California, County of San Francisco: Small claims"
     }
    ],
-   "checked": "2026-12-03"
+   "checked": "2026-12-05",
+   "how": "Small claims: no one may file more than two claims over $2,500 in a calendar year. File at 400 McAllister St. Help: the ACCESS Center (Room 509) and the helpline, 415-551-0605."
   },
   {
    "authority": "us-ca-san-francisco-dbi",
@@ -1149,14 +1194,28 @@
     "company"
    ],
    "what": "Parking citations and residential parking permits.",
-   "url": "https://www.sfmta.com/getting-around/drive-park/citations",
+   "url": "https://www.sfmta.com/getting-around/drive-park/citations/contest-citation",
    "sources": [
     {
      "url": "https://www.sfmta.com/contact-us",
      "title": "SFMTA: Contact us"
+    },
+    {
+     "url": "https://www.sfmta.com/getting-around/drive-park/citations",
+     "title": "SFMTA: Pay a parking ticket or transit citation"
+    },
+    {
+     "url": "https://www.sfmta.com/getting-around/drive-park/citations/contest-citation",
+     "title": "SFMTA: Contest a citation"
+    },
+    {
+     "url": "https://www.sfmta.com/services/request-administrative-hearing/citation-hearings-parking-violations",
+     "title": "SFMTA: Administrative hearings"
     }
    ],
-   "checked": "2026-12-03"
+   "checked": "2026-12-05",
+   "how": "Pay online, by phone at 415-701-3099 or 800-531-7357, by mail, or at 11 South Van Ness Avenue (weekdays 8 a.m. to 5 p.m.). To contest: protest within 21 days of the ticket (don't pay first); if denied, ask for an administrative hearing within 25 calendar days of the denial letter (a deposit equal to the fine, which can be waived); then appeal to the Superior Court within 30 days of the hearing decision.",
+   "fees": "Online card payments: $2.00 or 2.15%, whichever is greater. Superior Court appeal: $25 per citation."
   },
   {
    "authority": "us-ca-san-francisco-recpark",
@@ -1206,6 +1265,137 @@
     }
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "authority": "us-ca-san-francisco-superior-court",
+   "topic": "traffic",
+   "audience": [
+    "person"
+   ],
+   "what": "Takes payment for traffic tickets issued in San Francisco and hears the ones people contest.",
+   "how": "Pay online, by phone at 415-551-8550 (weekdays 4 a.m. to 9 p.m.), by mail or in person. To contest, go to the Hall of Justice, 850 Bryant St., Room 145, ask for a court trial (pay the bail first), or ask for a trial by written declaration (form TR-205, or online through MyCitations). If unsure, appear by the date at the bottom of the citation. An appeal after trial is due within 30 days of the ruling.",
+   "url": "https://sf.courts.ca.gov/divisions/traffic",
+   "sources": [
+    {
+     "url": "https://sf.courts.ca.gov/divisions/traffic",
+     "title": "Superior Court of California, County of San Francisco: Traffic"
+    },
+    {
+     "url": "https://sf.courts.ca.gov/divisions/traffic/contesting-citation",
+     "title": "Superior Court of California, County of San Francisco: Contesting a citation"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-ca-san-francisco-superior-court",
+   "topic": "parking",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Hears new appeals after an SFMTA hearing on a parking or transit citation.",
+   "how": "File within 30 days of the hearing decision, in person at 850 Bryant Street, Room 145, or by mail with the decision letter and a $25 check per citation, payable to the San Francisco Superior Court.",
+   "fees": "$25 per citation, refunded if the judge rules for you.",
+   "url": "https://www.sfmta.com/services/request-administrative-hearing/citation-hearings-parking-violations",
+   "sources": [
+    {
+     "url": "https://www.sfmta.com/services/request-administrative-hearing/citation-hearings-parking-violations",
+     "title": "SFMTA: Administrative hearings"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-ca-san-francisco-311",
+   "topic": "code_enforcement",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Takes sound complaints about businesses and events and passes them to the Entertainment Commission.",
+   "how": "Call 311, use sf311.org or the SF311 app. Noise from homes, car music or street performers not tied to a venue goes to the police non-emergency line, 415-553-0123.",
+   "url": "https://www.sf.gov/report-venue-or-event-sound-issue",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/report-venue-or-event-sound-issue",
+     "title": "SF.gov: Report a business or event for a sound issue"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-ca-san-francisco-entertainment-commission",
+   "topic": "code_enforcement",
+   "audience": [
+    "person",
+    "company"
+   ],
+   "what": "Its Enforcement Division handles sound complaints about venues, bars and events.",
+   "how": "Report through 311. The division's contact email is entertainment.enforcement@sfgov.org.",
+   "url": "https://www.sf.gov/report-venue-or-event-sound-issue",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/report-venue-or-event-sound-issue",
+     "title": "SF.gov: Report a business or event for a sound issue"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-ca-san-francisco-police",
+   "topic": "code_enforcement",
+   "audience": [
+    "person"
+   ],
+   "what": "Takes noise complaints about homes, car music and street performers not tied to a venue.",
+   "how": "Call the non-emergency line, 415-553-0123.",
+   "url": "https://www.sf.gov/report-venue-or-event-sound-issue",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/report-venue-or-event-sound-issue",
+     "title": "SF.gov: Report a business or event for a sound issue"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-ca-san-francisco-district-attorney",
+   "topic": "consumer_protection",
+   "audience": [
+    "person"
+   ],
+   "what": "Takes consumer complaints in San Francisco.",
+   "how": "Use the online consumer complaint form, with copies of ads, contracts, receipts and letters. Questions: consumer.mediation@sfgov.org.",
+   "url": "https://sfdistrictattorney.org/resources/consumer-complaint-form/",
+   "sources": [
+    {
+     "url": "https://sfdistrictattorney.org/resources/consumer-complaint-form/",
+     "title": "San Francisco District Attorney: Consumer complaint form"
+    }
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "authority": "us-ca-san-francisco-elections",
+   "topic": "elections",
+   "audience": [
+    "person"
+   ],
+   "what": "Runs elections in San Francisco; local elections are in even-numbered years.",
+   "how": "Next: the Presidential Primary on 7 March 2028 and the General Election on 7 November 2028. Office: City Hall, Room 48; 415-558-6100; sfvote@sfgov.org.",
+   "url": "https://www.sf.gov/future",
+   "sources": [
+    {
+     "url": "https://www.sf.gov/future",
+     "title": "SF.gov: Future elections"
+    },
+    {
+     "url": "https://www.sf.gov/departments--department-elections",
+     "title": "SF.gov: Department of Elections"
+    }
+   ],
+   "checked": "2026-12-05"
   }
  ],
  "rates": [
